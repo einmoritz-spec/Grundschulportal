@@ -339,7 +339,7 @@ async function zeigeLehrplan(key, land, ziel) {
   });
   haupt().innerHTML = `
     <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
-      <nav class="seitenleiste baum" id="leiste" style="top:calc(var(--kopf) + var(--unter) + 28px)"></nav>
+      <nav class="seitenleiste baum" id="leiste" style="--lt:28px"></nav>
       <div class="inhalt">
         <div class="lp-kopf"><h1>${esc(plan.titel)}</h1>
           ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
