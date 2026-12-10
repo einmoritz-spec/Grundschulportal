@@ -380,29 +380,73 @@ function zeigeMerkliste() {
   const ts = Z.merk.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean);
   haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : `<div class="leer">Noch nichts gemerkt.</div>`}</div>`;
 }
+/* Lineaturen in mm: Linien je System, Höhe eines Systems (Raster) */
+const LINEATUR = {
+  "1": { name: "1", tip: "Klasse 1 · 4 Linien, je 5 mm", raster: 21, linien: [[0, "h"], [5, "g"], [10, "s"], [15, "h"]], band: [5, 10] },
+  "2": { name: "2", tip: "Klasse 2 · 4 Linien, je 4 mm", raster: 17, linien: [[0, "h"], [4, "g"], [8, "s"], [12, "h"]], band: [4, 8] },
+  "3": { name: "3", tip: "Klasse 3 · Schreibband 3,5 mm, Ober- und Unterlänge gestrichelt", raster: 12.5, linien: [[0, "d"], [3.5, "g"], [7, "s"], [10.5, "d"]] },
+  "4": { name: "4", tip: "Klasse 4 · einfache Linien, 10 mm", raster: 10, linien: [[10, "s"]] },
+  "k7": { name: "▦ 7", tip: "Karo 7 mm · Klasse 1/2", raster: 7, karo: 7 },
+  "k5": { name: "▦ 5", tip: "Karo 5 mm · ab Klasse 2", raster: 5, karo: 5 },
+  "0": { name: "leer", tip: "ohne Linien", raster: 10, linien: [] },
+};
+function lineaturBild(l) {
+  const w = 10, h = l.raster;
+  let s = `<svg xmlns='http://www.w3.org/2000/svg' width='${l.karo ? l.karo : w}mm' height='${h}mm' viewBox='0 0 ${l.karo ? l.karo * 10 : w * 10} ${h * 10}'>`;
+  if (l.karo) s += `<path d='M0 ${h * 10 - .5}H${l.karo * 10}M${l.karo * 10 - .5} 0V${h * 10}' stroke='%2399aab8' stroke-width='1.6' fill='none'/>`;
+  else {
+    if (l.band) s += `<rect x='0' y='${l.band[0] * 10}' width='${w * 10}' height='${(l.band[1] - l.band[0]) * 10}' fill='%23fff4c2'/>`;
+    for (const [y, art] of l.linien) {
+      const yy = Math.min(y * 10, h * 10 - 1) + (y === 0 ? 1 : 0);
+      const farbe = art === "s" ? "%23333" : art === "g" ? "%23777" : "%23aaa";
+      s += `<line x1='0' x2='${w * 10}' y1='${yy}' y2='${yy}' stroke='${farbe}' stroke-width='${art === "s" ? 2.4 : 1.6}' ${art === "d" || art === "h" ? "stroke-dasharray='8 6'" : ""}/>`;
+    }
+  }
+  return `url("data:image/svg+xml;utf8,${(s + "</svg>").replace(/#/g, "%23").replace(/"/g, "'")}")`;
+}
 async function zeigeBlatt() {
   kopf(""); unterleiste("");
   const titel = ls.get("blattTitel", "Arbeitsblatt"), mitLoes = ls.get("blattLoes", false), platz = ls.get("blattPlatz", true);
+  const standard = Z.klassen.size === 1 ? String([...Z.klassen][0]) : "4";
+  const linKey = LINEATUR[ls.get("blattLineatur", "")] ? ls.get("blattLineatur") : standard;
+  const lin = LINEATUR[linKey];
   const eintraege = [];
   for (const b of Z.blatt) {
     const [f, id] = b.t.split("/");
     try { const t = await thema(f, id); const a = t.aufgaben[b.i]; if (a) eintraege.push({ ...a, b, thema: t.titel }); } catch {}
   }
+  const zeilen = b => b.z ?? 2;
   haupt().innerHTML = `<div class="seite">
     <div class="blatt-werkzeug"><input type="text" id="blattTitel" value="${esc(titel)}">
       <label><input type="checkbox" id="blattPlatz" ${platz ? "checked" : ""}>Platz zum Schreiben</label>
+      <div class="lin-wahl ${platz ? "" : "aus"}"><span>Lineatur</span>${Object.entries(LINEATUR).map(([k, l]) => `<button data-lin="${k}" class="${k === linKey ? "an" : ""}" data-tip="${esc(l.tip)}">${l.name}</button>`).join("")}</div>
       <label><input type="checkbox" id="blattLoes" ${mitLoes ? "checked" : ""}>Lösungsblatt</label>
       <span style="margin-left:auto;display:flex;gap:6px"><button class="knopf" id="blattLeeren">${ICON.muell}Leeren</button><button class="knopf primaer" id="blattDruck">${ICON.druck}Drucken</button></span></div>
     ${eintraege.length ? `<div class="a4"><div class="ab-kopf"><h2>${esc(titel)}</h2><div class="linien"><label>Name:<span></span></label><label>Datum:<span style="width:90px"></span></label></div></div>
-      <ol>${eintraege.map(e => `<li>${e.frage}<span class="st">${"★".repeat(e.niveau)}</span>${platz ? `<div class="platz"></div>` : ""}</li>`).join("")}</ol>
+      <ol>${eintraege.map((e, n) => `<li>${e.frage}<span class="st">${"★".repeat(e.niveau)}</span>${platz ? `<div class="platz" data-n="${n}" style="height:${zeilen(e.b) * lin.raster}mm"></div><div class="ziehen" data-n="${n}" data-tip="Ziehen: Platz anpassen"></div>` : ""}</li>`).join("")}</ol>
       ${mitLoes ? `<div class="loes-blatt"><h3>Lösungen</h3><ol>${eintraege.map(e => `<li>${e.loesung || "–"}</li>`).join("")}</ol></div>` : ""}
       </div>`
       : `<div class="blatt-leer">Das Arbeitsblatt ist leer. Über das <b>+</b> an einer Aufgabe kommt sie hierher.</div>`}</div>`;
   $("#blattTitel").oninput = e => { ls.set("blattTitel", e.target.value); const h = $(".a4 h2"); if (h) h.textContent = e.target.value; };
   $("#blattLoes").onchange = e => { ls.set("blattLoes", e.target.checked); zeigeBlatt(); };
   $("#blattPlatz").onchange = e => { ls.set("blattPlatz", e.target.checked); zeigeBlatt(); };
+  $$(".lin-wahl [data-lin]").forEach(b => b.onclick = () => { ls.set("blattLineatur", b.dataset.lin); zeigeBlatt(); });
   $("#blattLeeren").onclick = () => { Z.blatt = []; speichern(); zeigeBlatt(); };
   $("#blattDruck").onclick = () => window.print();
+  const bild = lineaturBild(lin);
+  $$(".platz").forEach(p => { p.style.backgroundImage = bild; p.style.backgroundSize = `${lin.karo || 10}mm ${lin.raster}mm`; });
+  // Platz ziehen: rastet auf ganze Liniensysteme ein
+  const mmPx = $(".a4") ? $(".a4").getBoundingClientRect().width / 210 : 3.78;
+  $$(".ziehen").forEach(g => g.onpointerdown = ev => {
+    ev.preventDefault();
+    const n = +g.dataset.n, e = eintraege[n], feld = $(`.platz[data-n="${n}"]`), start = ev.clientY, z0 = zeilen(e.b);
+    g.setPointerCapture(ev.pointerId); g.classList.add("aktiv");
+    g.onpointermove = m => {
+      const z = Math.max(0, Math.min(40, z0 + Math.round((m.clientY - start) / (lin.raster * mmPx))));
+      if (z !== e.b.z) { e.b.z = z; feld.style.height = z * lin.raster + "mm"; }
+    };
+    g.onpointerup = () => { g.onpointermove = g.onpointerup = null; g.classList.remove("aktiv"); speichern(); };
+  });
 }
 function zeigeGalerie() {
   kopf(""); unterleiste("");
