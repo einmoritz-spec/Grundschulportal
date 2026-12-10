@@ -1,0 +1,67 @@
+---
+titel: Satzglieder und Proben
+bereich: sprache
+klassen: 3, 4
+kurz: Subjekt, Prädikat, Objekte und Ortsangaben – mit Umstell-, Frage- und Ersatzprobe.
+lehrplan: lsa-d34-sprache, he-d-sprachformen, th-d-sprache
+bild: deutsch/satzglieder.svg
+schlagworte: Satzglieder, Subjekt, Prädikat, Satzkern, Objekt, Dativobjekt, Akkusativobjekt, Umstellprobe, Weglassprobe, Erweiterungsprobe, Ersatzprobe, Ortsangabe, Zeitangabe
+---
+## Sachinfo
+Ein Satz besteht aus **Satzgliedern**. Satzglieder erkennt man mit der **Umstellprobe**: Was beim Umstellen zusammenbleibt, ist ein Satzglied.
+
+*Der Igel | frisst | am Abend | einen Wurm.* → *Am Abend | frisst | der Igel | einen Wurm.*
+
+### Die wichtigsten Satzglieder
+- **Subjekt** (Satzgegenstand): Wer oder was? *Der Igel*
+- **Prädikat** (Satzaussage): Was tut …? *frisst* – das Prädikat ist immer ein Verb und steht im Aussagesatz an **2. Stelle**. Prädikat und Subjekt bilden den **Satzkern**.
+- **Akkusativobjekt:** Wen oder was? *einen Wurm*
+- **Dativobjekt:** Wem? *dem Kind*
+- **Orts- und Zeitangaben:** Wo? Wann?
+
+### Proben
+- **Umstellprobe:** Satzglieder finden, Texte abwechslungsreich machen
+- **Weglassprobe:** Was ist unverzichtbar? Texte straffen
+- **Erweiterungsprobe:** Texte anschaulicher machen
+- **Ersatzprobe:** treffendere Wörter finden, Wiederholungen vermeiden
+
+> Das Prädikat kann zweiteilig sein: *Er **hat** den Wurm **gefressen**.* (Satzklammer)
+
+## Typische Fehler
+- Satzglieder werden auseinandergerissen (*Der | Igel*).
+- Subjekt wird immer am Satzanfang vermutet.
+- Zweiteilige Prädikate werden nicht erkannt.
+
+## Für Kinder
+Stell die Wörter im Satz um! Was **zusammenbleibt**, ist ein **Satzglied**.
+
+Frag: **Wer** frisst? → *der Igel* (Subjekt). **Was tut** er? → *frisst* (Prädikat).
+
+## Bilder
+![Satzglieder](deutsch/satzglieder.svg)
+![Satzglieder erfragen](deutsch/satzglieder-gross.svg)
+
+## Aufgaben
+- ★ Stelle um: Die Katze schläft auf dem Sofa. => Auf dem Sofa schläft die Katze.
+- ★ Wer oder was? Die Kinder spielen Fußball. => Die Kinder
+- ★ Was tut …? Der Vogel singt. => singt
+- ★★ Trenne die Satzglieder mit Strichen: Mein Bruder liest heute ein Buch. => Mein Bruder | liest | heute | ein Buch
+- ★★ Bestimme Subjekt und Prädikat: Am Morgen bellt der Hund laut. => Subjekt: der Hund; Prädikat: bellt
+- ★★ Erweitere: Der Hund bellt. (Wo? Wann?) => z. B. Der Hund bellt nachts im Garten.
+- ★★★ Finde das zweiteilige Prädikat: Wir haben gestern Kuchen gebacken. => haben … gebacken
+- ★★★ Wen oder was? Wem? Lea schenkt ihrer Oma eine Blume. => Wem: ihrer Oma; Wen/Was: eine Blume
+- ★★★ Verbessere die Satzanfänge mit der Umstellprobe: Ich ging in den Park. Ich sah einen Hund. Ich streichelte ihn. => z. B. Im Park sah ich einen Hund. Vorsichtig streichelte ich ihn.
+
+## Unterrichtsideen
+- **Satzglieder-Streifen** zerschneiden und umlegen.
+- **Menschensätze:** Kinder halten Satzgliedkarten und tauschen Plätze.
+- **Farbcode:** Subjekt blau, Prädikat rot, Objekte grün.
+
+## Wortschatz
+- Satzglied: Teil des Satzes, der beim Umstellen zusammenbleibt
+- Subjekt: Wer oder was?
+- Prädikat: Was tut …?
+- Umstellprobe: Satzglieder verschieben
+
+## Bücher und Medien
+- ANTON-App: Satzglieder

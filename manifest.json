@@ -1,0 +1,11 @@
+{
+  "name": "Grundschulportal",
+  "short_name": "Grundschule",
+  "description": "Mathematik, Deutsch und Sachunterricht nach den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#2d6cdf",
+  "lang": "de",
+  "icons": [{ "src": "bilder/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

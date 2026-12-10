@@ -1,0 +1,66 @@
+---
+titel: Verben und Zeitformen
+bereich: sprache
+klassen: 2, 3, 4
+kurz: Tunwörter erkennen, Grundform und Personalform, Präsens, Präteritum, Perfekt und Futur.
+lehrplan: lsa-d12-sprache, lsa-d34-sprache, he-d-sprachformen, th-d-sprache
+bild: deutsch/verben.svg
+werkzeug: wortarten
+schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präsens, Präteritum, Perfekt, Futur, Zeitformprobe, starke Verben
+---
+## Sachinfo
+**Verben** drücken aus, was jemand **tut** (laufen), was **geschieht** (regnen) oder in welchem **Zustand** etwas ist (schlafen). Sie werden kleingeschrieben.
+
+### Grundform und Personalform
+Die **Grundform** (Infinitiv) endet auf *-en* oder *-n*: *spielen, wandern*. In Sätzen steht die **Personalform**, die sich nach der Person richtet: *ich spiele, du spielst, er spielt, wir spielen …*
+
+### Zeitformen
+- **Präsens** (Gegenwart): Ich spiele.
+- **Präteritum** (1. Vergangenheit, Erzählzeit): Ich spielte.
+- **Perfekt** (2. Vergangenheit, mündlich): Ich habe gespielt.
+- **Futur** (Zukunft): Ich werde spielen.
+
+**Starke (unregelmäßige) Verben** ändern den Stammvokal: *gehen – ging – gegangen, sehen – sah – gesehen*.
+
+### Zeitformprobe
+Ein Wort ist ein Verb, wenn man es in eine andere Zeit setzen kann: *Er läuft → er lief*.
+
+> Perfekt und Futur werden mit Hilfsverben gebildet (haben/sein bzw. werden).
+
+## Typische Fehler
+- Falsche Präteritumformen starker Verben (*er gehte*).
+- Nominalisierte Verben werden als Verben behandelt (*das Laufen*).
+- Personalform passt nicht zur Person (*du spielt*).
+
+## Für Kinder
+**Verben** sagen, was jemand **tut**: laufen, lachen, lesen.
+
+Mit Verben kannst du sagen, **wann** etwas passiert: *Ich spiele* (jetzt), *ich spielte* (früher), *ich werde spielen* (später).
+
+## Bilder
+![Verben](deutsch/verben.svg)
+
+## Aufgaben
+- ★ Finde 5 Verben zum Thema Sport. => z. B. laufen, springen, werfen, schwimmen, turnen
+- ★ Bilde die Grundform: er singt, du liest, wir tanzen => singen, lesen, tanzen
+- ★ Setze ein: ich ☐, du ☐, er ☐ (malen) => male, malst, malt
+- ★★ Setze ins Präteritum: ich gehe, du siehst, sie läuft => ich ging, du sahst, sie lief
+- ★★ Bilde das Perfekt: wir spielen, ich schwimme => wir haben gespielt, ich bin geschwommen
+- ★★ Welche Zeitform? Morgen werden wir wandern. => Futur
+- ★★★ Schreibe eine Tabelle mit Grundform, Präsens, Präteritum, Perfekt für: essen, fahren, denken => essen – isst – aß – hat gegessen; fahren – fährt – fuhr – ist gefahren; denken – denkt – dachte – hat gedacht
+- ★★★ Finde die Verben mit der Zeitformprobe: Der Wind weht. Das Laufen macht Spaß. => weht (wehte); macht (machte); Laufen ist ein Nomen
+- ★★★ Erzähle einen Text vom Präsens ins Präteritum um. => individuell
+
+## Unterrichtsideen
+- **Verben-Pantomime.**
+- **Zeitreise-Spiel:** Sätze auf Zeitstrahl legen.
+- **Starke-Verben-Quartett.**
+
+## Wortschatz
+- Verb: Tunwort
+- Grundform: Form mit -en am Ende
+- Personalform: Form, die zur Person passt
+- Präteritum: Vergangenheit in Erzählungen
+
+## Bücher und Medien
+- ANTON-App: Verben und Zeitformen
