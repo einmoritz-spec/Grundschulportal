@@ -3,7 +3,7 @@ titel: Schriftliche Subtraktion
 bereich: zahl
 klassen: 3
 kurz: Untereinander subtrahieren mit Ergänzen oder Abziehen und Übertrag.
-lehrplan: lsa-m34-rechnen, he-m-zahl, th-m34-schriftlich
+lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6
 bild: mathe/schriftlich-minus.svg
 werkzeug: rechnen:schriftlich-minus
 schlagworte: schriftlich subtrahieren, Abziehverfahren, Ergänzungsverfahren, Entbündeln, Übertrag, Minuend, Subtrahend

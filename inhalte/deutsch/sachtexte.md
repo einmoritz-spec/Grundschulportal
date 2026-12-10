@@ -3,7 +3,7 @@ titel: Sachtexte, Lexikon und Schaubilder
 bereich: texte
 klassen: 2, 3, 4
 kurz: Informationen aus Sachtexten, Tabellen und Diagrammen entnehmen und nutzen.
-lehrplan: lsa-d12-medien, lsa-d34-medien, lsa-d34-lesen, he-d-textformen, th-d-lesen
+lehrplan: lsa-d34-lesen-verstehen, lsa-d34-erschliessen, lsa-d34-textwissen, he-d-rezipieren, he-d-textformen, th26-d-15, th26-d-mediennutzen, th10-d-6, he-d-schreiben-lernen
 bild: deutsch/sachtext.svg
 schlagworte: Sachtext, Lexikon, Kindersachbuch, Schaubild, Diagramm, Inhaltsverzeichnis, Register, Steckbrief, Informationen entnehmen, Zeitung
 ---

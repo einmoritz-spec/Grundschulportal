@@ -3,7 +3,7 @@ titel: Zahlenmauern, Rechendreiecke und Entdeckerpäckchen
 bereich: muster
 klassen: 1, 2, 3, 4
 kurz: Substanzielle Aufgabenformate: rechnen, Muster entdecken, begründen.
-lehrplan: lsa-m12-funk, lsa-m12-muster, lsa-m34-muster, he-m-muster
+lehrplan: lsa-m12-muster, lsa-m12-funk, lsa-m34-muster, he-m-muster, th26-m-7, th10-m-5
 bild: mathe/zahlenmauer.svg
 werkzeug: zahlenmauer
 schlagworte: Zahlenmauer, Rechendreieck, Entdeckerpäckchen, schöne Päckchen, operatives Üben, Zielzahl, substanzielle Aufgabenformate

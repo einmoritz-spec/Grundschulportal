@@ -7,7 +7,7 @@ import html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FAECHER = ["mathe", "deutsch", "sachunterricht"]
+FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten"]
 ABSCHNITTE = {
     "sachinfo": "Sachinfo",
     "fehler": "Typische Fehler",
@@ -25,6 +25,7 @@ TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "ver
 
 FEHLER = []
 REIHE = {
+    "schulgarten": "gartenarten schulgarten-gestalten gartengeraete blumen-zierpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren ernte-verwertung saatgut-vermehrung nuetzlinge gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
     "sachunterricht": "pflanzen-wachstum fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
@@ -57,9 +58,23 @@ def md(text):
             liste = None
 
     bilder = []
+    tabelle = []
+
+    def flush_tabelle():
+        if not tabelle:
+            return
+        zeilen = [[inline(z.strip()) for z in r.strip().strip("|").split("|")] for r in tabelle if not re.match(r"^\|[\s:|-]+\|$", r.strip())]
+        kopf = zeilen[0]
+        out.append('<table class="tab"><thead><tr>' + "".join(f"<th>{z}</th>" for z in kopf) + "</tr></thead><tbody>" +
+                   "".join("<tr>" + "".join(f"<td>{z}</td>" for z in r) + "</tr>" for r in zeilen[1:]) + "</tbody></table>")
+        tabelle.clear()
+
     for raw in text.split("\n"):
         line = raw.rstrip()
         s = line.strip()
+        if s.startswith("|"):
+            flush_para(); flush_liste(); tabelle.append(s); continue
+        flush_tabelle()
         m_img = re.match(r"^!\[(.*?)\]\((.+?)\)$", s)
         if not s:
             flush_para(); flush_liste(); continue
@@ -87,7 +102,7 @@ def md(text):
         if liste and raw.startswith("  "):
             liste[1][-1] += " " + s; continue
         flush_liste(); para.append(s)
-    flush_para(); flush_liste()
+    flush_para(); flush_liste(); flush_tabelle()
     return "".join(out), bilder
 
 
@@ -177,28 +192,43 @@ def baue_thema(pfad, fach):
 
 def baue_lehrplan(pfad):
     lp = {"gruppen": []}
-    gruppe = bereich = knoten = None
+    gruppe = bereich = knoten = block = None
     for z in pfad.read_text(encoding="utf-8").split("\n"):
         s = z.strip()
         if not s:
             continue
+        ebene = (len(z) - len(z.lstrip(" "))) // 2
         if s.startswith("# "):
             lp["titel"] = s[2:]
         elif s.startswith("#### "):
             teile = [t.strip() for t in s[5:].split("|")]
-            knoten = {"id": teile[0], "titel": teile[1], "seite": teile[2] if len(teile) > 2 else "",
-                      "inhalte": [], "grundwissen": ""}
+            knoten = {"id": teile[0], "titel": teile[1], "seite": teile[2] if len(teile) > 2 else "", "bloecke": []}
+            block = None
             bereich["knoten"].append(knoten)
         elif s.startswith("### "):
-            bereich = {"titel": s[4:], "knoten": []}; gruppe["bereiche"].append(bereich)
+            bereich = {"titel": s[4:], "text": [], "knoten": []}; knoten = None; gruppe["bereiche"].append(bereich)
         elif s.startswith("## "):
-            gruppe = {"stufe": s[3:], "bereiche": []}; lp["gruppen"].append(gruppe)
-        elif s.startswith("- ") and knoten:
-            knoten["inhalte"].append(s[2:])
-        elif s.startswith("Grundwissen:") and knoten:
-            knoten["grundwissen"] = s.split(":", 1)[1].strip()
-        elif re.match(r"^\w+:", s) and gruppe is None:
+            gruppe = {"stufe": s[3:], "bereiche": []}; knoten = bereich = None; lp["gruppen"].append(gruppe)
+        elif gruppe is None and re.match(r"^\w+:", s):
             k, v = s.split(":", 1); lp[k.strip()] = v.strip()
+        elif knoten is not None:
+            if s.startswith("[") and s.endswith("]"):
+                block = {"t": s[1:-1].strip(), "p": [], "l": []}; knoten["bloecke"].append(block)
+            elif s.startswith("Grundwissen:"):
+                knoten["bloecke"].append({"t": "Grundwissen", "p": [], "l": [x.strip() for x in s.split(":", 1)[1].split(";")]})
+                block = None
+            else:
+                if block is None:
+                    block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
+                if s.startswith("- "):
+                    eintrag = re.sub(r"(\bd\. ?h|\bz\. ?B|\bu\. ?a|\bbzw|\busw|\betc)$", r"\1.", s[2:])
+                    block["l"].append("\t" * min(ebene, 3) + eintrag)
+                else:
+                    if block["l"]:
+                        block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
+                    block["p"].append(s)
+        elif bereich is not None:
+            bereich["text"].append(s)
     return lp
 
 
@@ -219,7 +249,8 @@ def main():
     alle_ids = set()
     for p in sorted((ROOT / "lehrplaene").glob("*.md")):
         lp = baue_lehrplan(p)
-        lehrplaene.setdefault(lp["land"], {})[lp["fach"]] = lp
+        schluessel = lp["fach"] + ("~" + lp["variante"] if lp.get("variante") else "")
+        lehrplaene.setdefault(lp["land"], {})[schluessel] = lp
         for g in lp["gruppen"]:
             for b in g["bereiche"]:
                 for k in b["knoten"]:

@@ -3,7 +3,7 @@ titel: Schriftliche Division
 bereich: zahl
 klassen: 4
 kurz: Schrittweise dividieren durch einstellige Zahlen und Zehnerzahlen.
-lehrplan: lsa-m34-rechnen, he-m-zahl, th-m34-schriftlich
+lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6
 bild: mathe/schriftlich-geteilt.svg
 werkzeug: rechnen:schriftlich-geteilt, rechnen:rest
 schlagworte: schriftlich dividieren, teilen, Rest, Probe, Divisor, Dividend, Quotient

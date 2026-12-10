@@ -3,7 +3,7 @@ titel: Demokratie – mitbestimmen in Klasse, Schule und Gemeinde
 bereich: gesellschaft
 klassen: 3, 4
 kurz: Abstimmen, wählen, Klassensprecher, Klassenrat, Gemeinderat, Landtag und Bundestag.
-lehrplan: lsa-s12-kinderrechte, lsa-s34-demokratie, he-s-gesellschaft, th-s34-gemeinschaft
+lehrplan: lsa-s34-demokratie, he-s-gesellschaft, th15-s-17, th15-s-20, he-s-beurteilen
 bild: sachunterricht/wahl.svg
 schlagworte: Demokratie, Wahl, Abstimmung, Mehrheit, Minderheit, Klassensprecher, Klassenrat, Schülerrat, Kinderparlament, Gemeinderat, Bürgermeister, Landtag, Bundestag, geheime Wahl, Wahlgrundsätze
 ---

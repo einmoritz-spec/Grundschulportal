@@ -3,7 +3,7 @@ titel: Schall und Hören
 bereich: phaenomene
 klassen: 1, 2, 3, 4
 kurz: Wie Töne entstehen und sich ausbreiten, wie unser Ohr funktioniert, Lärmschutz.
-lehrplan: lsa-s12-koerper, he-s-natur, th-s12-luft, th-s34-luft
+lehrplan: lsa-s34-energie, he-s-natur, th15-s-11, he-s-erkunden
 bild: sachunterricht/schall.svg
 schlagworte: Schall, Schwingung, Ton, Geräusch, laut, leise, hoch, tief, Ohr, Trommelfell, Lärm, Gehörschutz, Dosentelefon, Echo
 ---

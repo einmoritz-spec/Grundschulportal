@@ -3,7 +3,7 @@ titel: Comics und Bilderbücher
 bereich: texte
 klassen: 1, 2, 3, 4
 kurz: Wie Bild und Text zusammen erzählen: Panels, Sprechblasen, Soundwords – und Bilderbücher verstehen.
-lehrplan: lsa-d12-medien, lsa-d34-medien, he-d-textformen, th-d-lesen
+lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d34-textwissen, he-d-textformen, th26-d-textwissen, th26-d-mediennutzen, th10-d-6
 bild: deutsch/comic.svg
 schlagworte: Comic, Bilderbuch, Panel, Sprechblase, Denkblase, Soundword, Onomatopoesie, Graphic Novel, Manga, Bild-Text-Beziehung, multimodal
 ---

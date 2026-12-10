@@ -3,7 +3,7 @@ titel: Kinderrechte
 bereich: gesellschaft
 klassen: 1, 2, 3, 4
 kurz: Die UN-Kinderrechtskonvention: Rechte auf Schutz, Förderung und Beteiligung.
-lehrplan: lsa-s12-kinderrechte, he-s-gesellschaft, th-s34-gemeinschaft
+lehrplan: lsa-s12-kinderrechte, he-s-gesellschaft, th15-s-20
 bild: sachunterricht/kinderrechte.svg
 schlagworte: Kinderrechte, UN-Kinderrechtskonvention, Recht auf Bildung, Recht auf Spiel, Schutz vor Gewalt, Beteiligung, Gleichheit, Kinder weltweit, 20. November, UNICEF
 ---

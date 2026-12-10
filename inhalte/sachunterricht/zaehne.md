@@ -3,7 +3,7 @@ titel: Zähne und Zahnpflege
 bereich: mensch
 klassen: 1, 2
 kurz: Milchzähne, Zahnwechsel, Zahnarten und richtiges Zähneputzen.
-lehrplan: lsa-s12-koerper, he-s-natur, th-s12-mensch
+lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2
 bild: sachunterricht/zahn.svg
 schlagworte: Zähne, Milchzähne, bleibende Zähne, Zahnwechsel, Schneidezahn, Eckzahn, Backenzahn, Karies, Zähneputzen, KAI-Methode, Zahnarzt, Zucker
 ---

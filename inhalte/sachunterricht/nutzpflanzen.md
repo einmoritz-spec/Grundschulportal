@@ -3,7 +3,7 @@ titel: Nutzpflanzen – Getreide und Kartoffel
 bereich: natur
 klassen: 3, 4
 kurz: Vom Korn zum Brot, von der Knolle auf den Teller – Anbau, Herkunft und Verarbeitung.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th-s34-heimat
+lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th15-s-6
 bild: sachunterricht/getreide.svg
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal
 ---

@@ -3,7 +3,7 @@ titel: Vielfalt, Respekt und gegen Ausgrenzung
 bereich: gesellschaft
 klassen: 1, 2, 3, 4
 kurz: Menschen sind verschieden – Vorurteile erkennen, Mobbing begegnen, Respekt leben.
-lehrplan: lsa-s34-demokratie, he-s-gesellschaft, th-s12-schule, th-s34-heimat
+lehrplan: lsa-s12-koerper, lsa-s34-demokratie, he-s-gesellschaft, th15-s-20
 bild: sachunterricht/vielfalt.svg
 schlagworte: Vielfalt, Respekt, Toleranz, Vorurteile, Stereotype, Ausgrenzung, Mobbing, Rassismus, Diskriminierung, Zivilcourage, Inklusion, Familienformen, Kulturen, Religionen
 ---

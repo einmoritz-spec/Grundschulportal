@@ -3,7 +3,7 @@ titel: Pläne und Karten
 bereich: raum
 klassen: 1, 2, 3, 4
 kurz: Vom Grundriss zur Karte: Draufsicht, Maßstab, Legende und digitale Karten.
-lehrplan: lsa-s12-umgebung, lsa-s34-bundesland, he-s-raum, th-s12-raumzeit, th-s34-raumzeit
+lehrplan: lsa-s12-umgebung, lsa-s34-bundesland, he-s-raum, th15-s-15, th15-s-18, he-s-darstellen
 bild: sachunterricht/karte.svg
 schlagworte: Plan, Grundriss, Draufsicht, Karte, Maßstab, Legende, Kartenzeichen, Stadtplan, Atlas, Globus, Höhenlinien, Relief, digitale Karte, Navigation
 ---

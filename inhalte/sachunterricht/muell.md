@@ -3,7 +3,7 @@ titel: Müll trennen, vermeiden und recyceln
 bereich: phaenomene
 klassen: 1, 2, 3, 4
 kurz: Welche Tonne für welchen Müll? Recycling verstehen und Müll vermeiden.
-lehrplan: lsa-s34-konsum, he-s-natur, th-s12-stoffe, th-s34-stoffe
+lehrplan: lsa-s12-stoffe, lsa-s34-konsum, he-s-natur, he-s-gesellschaft, th15-s-12, he-s-beurteilen
 bild: sachunterricht/muell.svg
 schlagworte: Müll, Abfall, Mülltrennung, gelbe Tonne, blaue Tonne, Biotonne, Restmüll, Glascontainer, Recycling, Pfand, Müll vermeiden, Plastik, Mehrweg, Kompost
 ---

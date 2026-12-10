@@ -3,7 +3,7 @@ titel: Insekten und Bienen
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Körperbau der Insekten, das Bienenvolk, Bestäubung und Insektenschutz.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th-s12-wiese
+lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6
 bild: sachunterricht/biene.svg
 schlagworte: Insekten, sechs Beine, Kopf Brust Hinterleib, Honigbiene, Wildbiene, Hummel, Bienenvolk, Königin, Drohne, Arbeiterin, Bestäubung, Honig, Insektensterben, Insektenhotel, Schmetterling, Metamorphose
 ---

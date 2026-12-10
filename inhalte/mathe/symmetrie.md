@@ -3,7 +3,7 @@ titel: Achsensymmetrie und Spiegeln
 bereich: raum
 klassen: 2, 3, 4
 kurz: Symmetrische Figuren erkennen, Spiegelachsen finden und spiegeln.
-lehrplan: lsa-m12-abb, lsa-m34-abb, he-m-raum, th-m12-flaechen, th-m34-flaechen
+lehrplan: lsa-m12-abb, lsa-m34-abb, he-m-raum, th26-m-18, th10-m-17
 bild: mathe/symmetrie.svg
 schlagworte: Achsensymmetrie, Spiegelachse, Symmetrieachse, spiegeln, Klecksbild, Faltschnitt, Spiegel, deckungsgleich
 ---

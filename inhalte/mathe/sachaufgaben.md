@@ -3,7 +3,7 @@ titel: Sachaufgaben lösen
 bereich: zahl
 klassen: 1, 2, 3, 4
 kurz: Sachsituationen verstehen, mathematisch lösen und das Ergebnis prüfen.
-lehrplan: lsa-m12-kontext, lsa-m34-kontext, he-m-kompetenzen, th-m12-sach, th-m34-sach
+lehrplan: lsa-m12-kontext, lsa-m34-kontext, lsa-m12-gkontext, lsa-m34-gkontext, he-m-zahl, he-m-kompetenzen, th26-m-4, th26-m-13, th10-m-7
 bild: mathe/sachaufgaben.svg
 schlagworte: Textaufgabe, Rechengeschichte, Modellieren, Frage, Rechnung, Antwort, Skizze, Lösungshilfen, Kapitänsaufgabe
 ---

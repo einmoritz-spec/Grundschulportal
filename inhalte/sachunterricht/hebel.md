@@ -3,7 +3,7 @@ titel: Hebel und einfache Maschinen
 bereich: phaenomene
 klassen: 3, 4
 kurz: Wippe, Schere, Zange, Rolle – wie einfache Maschinen Kraft sparen.
-lehrplan: lsa-s34-energie, he-s-technik
+lehrplan: lsa-s34-energie, he-s-technik, th15-s-12, he-s-planen
 bild: sachunterricht/hebel.svg
 schlagworte: Hebel, Wippe, Drehpunkt, Hebelarm, Kraft, Last, Schere, Zange, Schubkarre, Flaschenöffner, Rolle, Flaschenzug, schiefe Ebene, Zahnrad, Kraftübertragung
 ---

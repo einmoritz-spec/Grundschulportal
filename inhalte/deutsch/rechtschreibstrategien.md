@@ -3,7 +3,7 @@ titel: Rechtschreibstrategien
 bereich: rechtschreibung
 klassen: 1, 2, 3, 4
 kurz: Mitsprechen, Verlängern, Ableiten und Merken – Wörter sicher schreiben.
-lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, th-d-schreiben
+lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, he-d-schreiben-texte, th26-d-11, th26-d-einsichten, th10-d-8
 bild: deutsch/strategien.svg
 schlagworte: Rechtschreibstrategien, Mitsprechen, Verlängern, Ableiten, Merkwörter, Auslautverhärtung, ä/äu, Wortstamm, FRESCH
 ---

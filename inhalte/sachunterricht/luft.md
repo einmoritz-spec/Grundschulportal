@@ -3,7 +3,7 @@ titel: Luft
 bereich: phaenomene
 klassen: 1, 2, 3, 4
 kurz: Luft ist nicht nichts – sie braucht Platz, hat Gewicht, dehnt sich aus und erzeugt Druck.
-lehrplan: lsa-s12-natur, he-s-natur, th-s12-luft, th-s34-luft
+lehrplan: lsa-s34-energie, he-s-natur, th15-s-10, he-s-erkunden
 bild: sachunterricht/luft.svg
 schlagworte: Luft, Luft braucht Platz, Luftdruck, Wind, warme Luft steigt, Ausdehnung, Barometer, Atmung, Sauerstoff, Luftverschmutzung
 ---

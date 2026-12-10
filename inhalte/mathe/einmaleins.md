@@ -3,7 +3,7 @@ titel: Einmaleins – Multiplikation
 bereich: zahl
 klassen: 2
 kurz: Malaufgaben verstehen, Kernaufgaben nutzen und das kleine Einmaleins sichern.
-lehrplan: lsa-m12-rechnen, lsa-m12-kontext, he-m-zahl, th-m12-operationen, th-m34-operationen
+lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4
 bild: mathe/einmaleins.svg
 werkzeug: einmaleins, rechnen:mal, hundertertafel
 schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Einmaleinsreihen, Tauschaufgabe, Faktor, Produkt

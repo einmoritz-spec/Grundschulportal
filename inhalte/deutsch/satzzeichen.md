@@ -3,7 +3,7 @@ titel: Satzzeichen und wörtliche Rede
 bereich: rechtschreibung
 klassen: 2, 3, 4
 kurz: Punkt, Frage- und Ausrufezeichen, Komma bei Aufzählungen, Redezeichen.
-lehrplan: lsa-d12-rs, lsa-d34-rs, lsa-d34-sprache, he-d-schreibnormen, th-d-schreiben
+lehrplan: lsa-d12-rs, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-experimentieren, th26-d-fachwortschatz, th10-d-8
 bild: deutsch/satzzeichen.svg
 schlagworte: Satzzeichen, Punkt, Fragezeichen, Ausrufezeichen, Komma, Aufzählung, wörtliche Rede, Redezeichen, Anführungszeichen, Begleitsatz, Doppelpunkt
 ---

@@ -3,7 +3,7 @@ titel: Fahrrad und Radfahrausbildung
 bereich: raum
 klassen: 3, 4
 kurz: Das verkehrssichere Fahrrad, Helm, Regeln der StVO, Abbiegen und Vorfahrt.
-lehrplan: lsa-s34-verkehr, he-s-raum, th-s34-gemeinschaft
+lehrplan: lsa-s34-verkehr, he-s-raum, he-s-technik, th15-s-17
 bild: sachunterricht/fahrrad.svg
 schlagworte: Fahrrad, verkehrssicher, Helm, StVO, Radfahrprüfung, Fahrradführerschein, Vorfahrt, rechts vor links, Abbiegen, Handzeichen, Schulterblick, Verkehrszeichen, Radweg
 ---

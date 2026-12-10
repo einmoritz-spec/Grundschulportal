@@ -3,7 +3,7 @@ titel: Umfang und Flächeninhalt
 bereich: raum
 klassen: 3, 4
 kurz: Flächen vergleichen und auslegen, Umfang messen – zwei verschiedene Größen unterscheiden.
-lehrplan: lsa-m34-figuren, lsa-m34-messen, he-m-raum, th-m34-flaechen
+lehrplan: lsa-m34-figuren, lsa-m34-messen, he-m-raum, he-m-groessen, th26-m-17, th10-m-16
 bild: mathe/flaeche.svg
 schlagworte: Umfang, Flächeninhalt, Einheitsquadrate, Kästchen, Rechteck, auslegen, Zaun, Fliesen, Rauminhalt
 ---

@@ -3,7 +3,7 @@ titel: Märchen
 bereich: texte
 klassen: 1, 2, 3
 kurz: Merkmale von Märchen, Grimms Märchen, Märchen nacherzählen, verändern und spielen.
-lehrplan: lsa-d12-medien, lsa-d34-medien, he-d-textformen, he-d-lesarten, th-d-lesen
+lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, he-d-textformen, he-d-lesarten, th26-d-textwissen, th10-d-6
 bild: deutsch/maerchen.svg
 schlagworte: Märchen, Brüder Grimm, Märchenmerkmale, Es war einmal, Gut und Böse, Zauber, magische Zahlen, Volksmärchen, Kunstmärchen
 ---

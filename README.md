@@ -1,6 +1,6 @@
 # Grundschulportal
 
-Themenportal für **Mathematik, Deutsch und Sachunterricht** in der Grundschule – nach den Lehrplänen von **Hessen, Thüringen und Sachsen-Anhalt**.
+Themenportal für **Mathematik, Deutsch, Sachunterricht und Schulgarten** (Schulgarten nur Thüringen) in der Grundschule – nach den Lehrplänen von **Hessen, Thüringen und Sachsen-Anhalt**.
 
 Jedes Thema hat Sachinfo, typische Fehler, einen Kindertext, Bilder, interaktive Werkzeuge, Aufgaben in drei Niveaus mit Lösungen, Versuche, Unterrichtsideen, Wortschatz, Buch- und Medientipps und den Bezug zu allen drei Lehrplänen (mit Seitenangabe).
 
@@ -12,7 +12,9 @@ Alle Inhalte liegen als Markdown, eine Datei pro Thema:
 inhalte/mathe/einmaleins.md
 inhalte/deutsch/satzglieder.md
 inhalte/sachunterricht/wetter.md
-lehrplaene/lsa-mathe.md      ← Lehrplanpunkte je Land und Fach
+inhalte/schulgarten/kompost.md
+lehrplaene/lsa-mathe.md      ← Lehrplan je Land und Fach
+lehrplaene/th-mathe-2010.md  ← zweite Fassung (Zeile `variante: 2010`)
 ```
 
 Nach dem Bearbeiten die Daten neu bauen:
@@ -22,6 +24,25 @@ python3 tools/build.py
 ```
 
 Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert.
+
+### Aufbau einer Lehrplandatei
+
+```
+# Mathematik · Thüringen
+land: th
+fach: mathe
+fassung: 2026            ← Beschriftung des Umschalters
+## Gruppe                 ← z. B. Grundlagen, Schuleingangsphase
+### Bereich
+Einleitungstext des Bereichs
+#### id | Titel | Seite im PDF
+Absatz
+[Blocktitel]              ← z. B. Schuleingangsphase, Klassenstufe 4, Grundlegende Wissensbestände
+- Spiegelstrich
+  - eingerückter Unterpunkt
+```
+
+Blöcke mit „Schuleingangsphase“ und „Klassenstufe 4“ stehen nebeneinander, „Schuleingangsphase und Klassenstufe 4“ über die volle Breite. Die Zuordnung Thema → Lehrplanpunkte steht gesammelt in `tools/zuordnung.py` (`python3 tools/zuordnung.py` schreibt sie in die Themendateien).
 
 ### Aufbau einer Themendatei
 
@@ -68,4 +89,4 @@ Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `font
 
 ## Quellen
 
-Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen und Thüringen sind sinngemäß zusammengefasst; Seitenangaben verweisen auf die Originale.
+Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch und Schulgarten 2026 und 2010, Heimat- und Sachkunde 2015. Seitenangaben sind PDF-Seiten des jeweiligen Originals.

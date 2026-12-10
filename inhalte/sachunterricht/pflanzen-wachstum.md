@@ -3,7 +3,7 @@ titel: Pflanzen – Aufbau und Wachstum
 bereich: natur
 klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
-lehrplan: lsa-s12-tiere, he-s-natur, th-s12-wiese
+lehrplan: lsa-s12-tiere, he-s-natur, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden
 bild: sachunterricht/keimling.svg
 schlagworte: Pflanze, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---

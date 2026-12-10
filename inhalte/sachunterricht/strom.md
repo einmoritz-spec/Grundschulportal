@@ -3,7 +3,7 @@ titel: Elektrischer Strom und Stromkreis
 bereich: phaenomene
 klassen: 3, 4
 kurz: Einfacher Stromkreis mit Batterie und Lämpchen, Leiter und Nichtleiter, Schalter, Sicherheit.
-lehrplan: lsa-s34-energie, he-s-technik, th-s34-stoffe
+lehrplan: lsa-s34-energie, he-s-technik, th15-s-12, he-s-planen
 bild: sachunterricht/stromkreis.svg
 schlagworte: Strom, Stromkreis, Batterie, Lämpchen, Kabel, Schalter, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Steckdose, Gefahr, Energie sparen
 ---

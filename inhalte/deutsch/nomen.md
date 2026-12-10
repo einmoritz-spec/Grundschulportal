@@ -3,7 +3,7 @@ titel: Nomen und Artikel
 bereich: sprache
 klassen: 1, 2, 3
 kurz: Namenwörter erkennen, Einzahl und Mehrzahl, Begleiter, Fälle spielerisch erkunden.
-lehrplan: lsa-d12-sprache, lsa-d34-sprache, he-d-sprachformen, th-d-sprache
+lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, he-d-strukturen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10
 bild: deutsch/nomen.svg
 werkzeug: wortarten
 schlagworte: Nomen, Substantiv, Hauptwort, Namenwort, Artikel, Begleiter, Einzahl, Mehrzahl, Plural, Singular, Genus, Artikelprobe, zusammengesetzte Nomen, Fälle

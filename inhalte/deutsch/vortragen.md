@@ -3,7 +3,7 @@ titel: Vortragen und Präsentieren
 bereich: sprechen
 klassen: 3, 4
 kurz: Referate und Buchvorstellungen planen, mit Stichwortzettel und Plakat oder digital präsentieren.
-lehrplan: lsa-d34-sprechen, he-d-gespraech, th-d-sprechen
+lehrplan: lsa-d12-sprechen-vor, lsa-d34-sprechen-vor, he-d-redebeitraege, he-d-gespraechsstrategien, th26-d-2, th26-d-praesentieren, th10-d-4
 bild: deutsch/praesentieren.svg
 schlagworte: Vortrag, Referat, Präsentation, Stichwortzettel, Plakat, Buchvorstellung, Gedichtvortrag, Feedback
 ---

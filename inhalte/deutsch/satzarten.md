@@ -3,7 +3,7 @@ titel: Satzarten
 bereich: sprache
 klassen: 1, 2, 3
 kurz: Aussage-, Frage-, Aufforderungs- und Ausrufesatz unterscheiden und richtig abschließen.
-lehrplan: lsa-d12-sprache, lsa-d12-rs, he-d-sprachformen, th-d-sprache
+lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10
 bild: deutsch/satzarten.svg
 schlagworte: Satzarten, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz, W-Fragen, Entscheidungsfrage, Satzschlusszeichen, Stellung des Verbs
 ---

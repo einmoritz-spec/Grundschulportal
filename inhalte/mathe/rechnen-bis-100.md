@@ -3,7 +3,7 @@ titel: Plus und Minus bis 100
 bereich: zahl
 klassen: 2
 kurz: Rechenstrategien im Hunderterraum: schrittweise, stellenweise, Hilfsaufgabe, Rechenstrich.
-lehrplan: lsa-m12-rechnen, lsa-m12-kontext, he-m-zahl, th-m12-operationen
+lehrplan: lsa-m12-rechnen, he-m-zahl, th26-m-3, th10-m-5
 bild: mathe/rechenstrich.svg
 werkzeug: rechnen:plusminus100
 schlagworte: Rechenstrich, schrittweise, stellenweise, Hilfsaufgabe, ergänzen, halbschriftlich, Rechenwege

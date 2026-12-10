@@ -3,7 +3,7 @@ titel: Teilen und Division mit Rest
 bereich: zahl
 klassen: 2, 3
 kurz: Aufteilen und Verteilen, Divisionsaufgaben als Umkehrung des Einmaleins.
-lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th-m12-operationen, th-m34-operationen
+lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4
 bild: mathe/teilen.svg
 werkzeug: rechnen:geteilt, rechnen:rest
 schlagworte: teilen, dividieren, verteilen, aufteilen, Rest, Umkehraufgabe, Quotient, Dividend, Divisor

@@ -12,6 +12,8 @@ const FAECHER = {
   sachunterricht: { name: "Sachunterricht", nameTh: "Heimat- und Sachkunde", bereiche: [
     ["natur", "Tiere und Pflanzen"], ["mensch", "Mensch und Gesundheit"], ["phaenomene", "Natur und Technik"],
     ["raum", "Raum und Mobilität"], ["zeit", "Zeit und Wandel"], ["gesellschaft", "Zusammenleben"], ["medien", "Medien"]] },
+  schulgarten: { name: "Schulgarten", nur: ["th"], bereiche: [
+    ["gestalten", "Garten gestalten"], ["anbau", "Anbau und Pflege"], ["ernte", "Ernte und Verwertung"], ["natur", "Natur erleben und schützen"]] },
 };
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
@@ -51,6 +53,7 @@ const Z = {
   index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); ls.set("blatt", Z.blatt); zaehler(); };
+const faecherSichtbar = () => Object.keys(FAECHER).filter(f => !FAECHER[f].nur || Z.land === "alle" || FAECHER[f].nur.includes(Z.land));
 const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
@@ -66,10 +69,11 @@ function zaehler() {
 async function laden() {
   const [idx, lp] = await Promise.all([fetch("daten/index.json").then(r => r.json()), fetch("daten/lehrplaene.json").then(r => r.json())]);
   Z.index = idx; Z.lp = lp;
-  for (const land in lp) for (const fach in lp[land]) {
-    const plan = lp[land][fach];
+  for (const land in lp) for (const key in lp[land]) {
+    const plan = lp[land][key], fach = key.split("~")[0];
     for (const g of plan.gruppen) for (const b of g.bereiche) for (const k of b.knoten)
-      Z.knoten[k.id] = { land, fach, stufe: g.stufe, bereich: b.titel, k, plan };
+      Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel, k, plan,
+        text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l])].join(" ") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
 }
@@ -82,7 +86,7 @@ async function thema(fach, id) {
 /* ---------- Kopfzeile ---------- */
 function kopf(fach) {
   document.body.dataset.fach = fach || "";
-  $("#reiter").innerHTML = Object.keys(FAECHER).map(f =>
+  $("#reiter").innerHTML = faecherSichtbar().map(f =>
     `<a href="#/${f}" class="${f === fach ? "aktiv" : ""}" data-fach="${f}">${fachName(f)}</a>`).join("");
   $("#landKurz").textContent = Z.land === "alle" ? "" : LAENDER[Z.land][1];
   $("#landMenue").innerHTML = Object.entries(LAENDER).map(([k, v]) =>
@@ -120,10 +124,10 @@ function zeigeStart() {
   haupt().innerHTML = `
     <section class="held"><img class="hg" src="bilder/held.svg" alt="">
       <div class="text"><h1>Grundschulportal</h1>
-      <p>Alle Themen aus Mathematik, Deutsch und Sachunterricht – nach den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt.</p>
+      <p>Alle Themen aus Mathematik, Deutsch, Sachunterricht und Schulgarten – nach den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt.</p>
       <button class="such-start" id="suchStart"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Thema suchen …<kbd>f</kbd></button></div>
     </section>
-    <section class="faecher">${Object.keys(FAECHER).map(f => `
+    <section class="faecher" style="grid-template-columns:repeat(${faecherSichtbar().length},1fr)">${faecherSichtbar().map(f => `
       <a class="fach-karte fk-${f}" href="#/${f}"><div class="bild"><img src="bilder/start-${f}.svg" alt=""></div>
       <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2>
       <div class="bereiche">${FAECHER[f].bereiche.map(b => `<span>${b[1]}</span>`).join("")}</div></div></a>`).join("")}
@@ -167,7 +171,7 @@ async function zeigeThema(fach, id) {
     else if (key === "wortschatz" && t.wortschatz.length)
       teile.push({ key, html: `<div class="wort">${t.wortschatz.map(w => `<div><b>${esc(w.wort)}</b>${w.erkl}</div>`).join("")}</div>` });
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${lpRefs.map(r => `
-        <a class="lp-ref" href="#/lehrplan/${r.fach}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}</span>
+        <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
         <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>` });
     else for (const a of abschnitte.filter(a => a.key === key)) {
       const lang = a.html.length > 1600 && (key === "sachinfo" || key === "ideen");
@@ -290,27 +294,46 @@ function baueLeiste(eintraege) {
 }
 
 /* ---------- Lehrplan ---------- */
-async function zeigeLehrplan(fach, land, ziel) {
-  fach ||= "mathe";
+function blockSpalte(t) {
+  if (/Schuleingangsphase und Klassenstufe/.test(t)) return "s0";
+  if (/Schuleingangsphase$/.test(t)) return "s1";
+  if (/Klassenstufe 4$|Klassenstufen 3\/4$/.test(t)) return "s2";
+  return "s0";
+}
+function listeHtml(l) {
+  return `<ul>${l.map(i => { const e = i.length - i.replace(/^\t+/, "").length; return `<li class="${e ? "e" + e : ""}">${esc(i.replace(/^\t+/, ""))}</li>`; }).join("")}</ul>`;
+}
+function blockHtml(x) {
+  const t = x.t.replace(/ · Schuleingangsphase und Klassenstufe 4$/, "");
+  return `<div class="lp-b ${blockSpalte(x.t)}">${t ? `<div class="lp-bt">${esc(t)}</div>` : ""}${x.p.map(t => `<p>${esc(t)}</p>`).join("")}${x.l.length ? listeHtml(x.l) : ""}</div>`;
+}
+async function zeigeLehrplan(key, land, ziel) {
+  key ||= "mathe";
+  let fach = key.split("~")[0];
   land ||= Z.land !== "alle" ? Z.land : "lsa";
+  if (fach === "schulgarten") land = "th";
   kopf(fach);
-  unterleiste(LAND_REIHE.map(l => `<a href="#/lehrplan/${fach}/${l}" class="ul-l ${l === land ? "aktiv" : ""}">${LAENDER[l][0]}</a>`).join(""));
-  const plan = Z.lp[land]?.[fach];
+  const laender = LAND_REIHE.filter(l => Object.keys(Z.lp[l] || {}).some(k => k.split("~")[0] === fach));
+  unterleiste(laender.map(l => `<a href="#/lehrplan/${fach}/${l}" class="ul-l ${l === land ? "aktiv" : ""}">${LAENDER[l][0]}</a>`).join(""));
+  if (!Z.lp[land]?.[key]) key = fach;
+  const plan = Z.lp[land]?.[key];
   if (!plan) { haupt().innerHTML = `<div class="seite leer">Kein Lehrplan hinterlegt.</div>`; return; }
-  const hatPdf = await pdfHat(land, fach);
+  const varianten = Object.keys(Z.lp[land]).filter(k => k.split("~")[0] === fach).sort((a, b) => a.length - b.length);
+  const hatPdf = await pdfHat(land, key);
   const eintraege = [];
   let html = "";
   plan.gruppen.forEach((g, gi) => {
+    const grund = g.stufe === "Grundlagen" || g.stufe === "Leistungseinschätzung";
     html += `<div class="lp-stufe">${esc(g.stufe)}</div>`;
     g.bereiche.forEach((b, bi) => {
       const id = `lp-${gi}-${bi}`;
       eintraege.push({ id, name: b.titel, stufe: g.stufe });
-      html += `<div class="lp-bereich" id="${id}"><h3>${esc(b.titel)}</h3><div class="lp-knoten">${b.knoten.map(k => {
+      html += `<div class="lp-bereich" id="${id}"><h3>${esc(b.titel)}</h3>${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}<div class="lp-knoten ${grund ? "" : "breit"}">${b.knoten.map(k => {
         const ts = (Z.rueck[k.id] || []).filter(passtLand);
-        return `<div class="lp-k" id="k-${k.id}"><h4>${esc(k.titel)}${k.seite ? seitenLink(land, fach, k.seite) : ""}</h4>
-          ${k.inhalte.length ? `<ul>${k.inhalte.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
-          ${k.grundwissen ? `<div class="gw"><b>Grundwissen:</b> ${esc(k.grundwissen)}</div>` : ""}
-          <div class="themen">${ts.length ? ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("") : `<span class="keins">Noch kein Thema verknüpft</span>`}</div></div>`;
+        const ohne = grund || /Selbst- und Sozial|Methoden-, Selbst|Lernausgangslage|Zum Aufbau|^Kompetenzentwicklung$/.test(k.titel);
+        const themen = ohne && !ts.length ? "" : `<div class="themen">${ts.length ? ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("") : `<span class="keins">Noch kein Thema verknüpft</span>`}</div>`;
+        return `<div class="lp-k" id="k-${k.id}"><h4>${esc(k.titel)}${k.seite ? seitenLink(land, key, k.seite) : ""}</h4>
+          <div class="lp-bl ${k.bloecke.some(b => /Schuleingangsphase|Klassenstufe 4/.test(b.t)) ? "zwei" : "n" + Math.min(k.bloecke.length, 4)}">${k.bloecke.map(blockHtml).join("")}</div>${themen}</div>`;
       }).join("")}</div></div>`;
     });
   });
@@ -318,7 +341,9 @@ async function zeigeLehrplan(fach, land, ziel) {
     <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
       <nav class="seitenleiste baum" id="leiste" style="top:calc(var(--kopf) + var(--unter) + 28px)"></nav>
       <div class="inhalt">
-        <div class="lp-kopf"><h1>${esc(plan.titel)}</h1><div class="rechts">
+        <div class="lp-kopf"><h1>${esc(plan.titel)}</h1>
+          ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
+          <div class="rechts">
           <button class="knopf" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Lehrplan-PDF hochladen"}">${hatPdf ? ICON.haken + "PDF hinterlegt" : ICON.hoch + "PDF hochladen"}</button>
           ${plan.url ? `<a class="knopf" href="${esc(plan.url)}" target="_blank" rel="noopener">Original</a>` : ""}</div></div>
         <div class="lp-stand">${esc(plan.stand)}${plan.lizenz ? " · " + esc(plan.lizenz) : ""}</div>
@@ -329,8 +354,8 @@ async function zeigeLehrplan(fach, land, ziel) {
     if (i === 0 || eintraege[i].stufe !== eintraege[i - 1].stufe) a.insertAdjacentHTML("beforebegin", `<div class="st">${esc(eintraege[i].stufe)}</div>`);
   });
   const erste = $(".seitenleiste .erste"); if (erste) { erste.before($(".seitenleiste .st")); }
-  $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, fach, f.files[0]); zeigeLehrplan(fach, land); } f.value = ""; }; f.click(); };
-  if (ziel) { const el = document.getElementById("k-" + ziel); if (el) { setTimeout(() => { el.scrollIntoView({ block: "center" }); el.classList.add("blink"); }, 60); } }
+  $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, key, f.files[0]); zeigeLehrplan(key, land); } f.value = ""; }; f.click(); };
+  if (ziel) { const el = document.getElementById("k-" + ziel); if (el) { setTimeout(() => { el.scrollIntoView({ block: "start" }); el.classList.add("blink"); }, 60); } }
 }
 function seitenLink(land, fach, seite) { return `<a class="seite-link" href="#" data-pdf="${land}|${fach}|${esc(seite)}">S. ${esc(seite)}</a>`; }
 
@@ -408,6 +433,16 @@ function suchen(q) {
     if (ok) erg.push({ t, s });
   }
   erg.sort((a, b) => b.s - a.s); erg = erg.slice(0, 30);
+  const lpErg = [];
+  if (w.length) for (const id in Z.knoten) {
+    const r = Z.knoten[id];
+    if (Z.land !== "alle" && r.land !== Z.land) continue;
+    const ti = norm(r.k.titel), tx = norm(r.text);
+    let s = 0, ok = true;
+    for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
+    if (ok) lpErg.push({ r, s });
+  }
+  lpErg.sort((a, b) => b.s - a.s);
   suchAuswahl = 0;
   const auszug = t => {
     if (!w.length) return esc(t.kurz);
@@ -419,12 +454,19 @@ function suchen(q) {
   };
   box.innerHTML = erg.length ? erg.map(({ t }, i) => `<a href="#/thema/${t.fach}/${t.id}" class="${i === 0 ? "sel" : ""}">
     <span class="f" style="background:var(--${t.fach})"></span><img src="${esc(t.bild)}" alt=""><span><b>${esc(t.titel)}</b><small>${auszug(t)}</small></span></a>`).join("")
-    : `<div class="nix">${w.length ? "Nichts gefunden." : ""}</div>`;
+    : "";
+  if (lpErg.length) box.innerHTML += `<div class="such-tr">Lehrplan</div>` + lpErg.slice(0, 12).map(({ r }) => {
+    const n = norm(r.text), p = n.indexOf(w[0]);
+    let a = esc(r.text.slice(Math.max(0, p - 40), p + 90));
+    for (const x of w) a = a.replace(new RegExp("(" + x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
+    return `<a href="#/lehrplan/${r.key}/${r.land}/${r.k.id}" class="lp-tr"><span class="f" style="background:var(--${r.fach})"></span><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span><span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)} · … ${a} …</small></span></a>`;
+  }).join("");
+  if (!box.innerHTML) box.innerHTML = `<div class="nix">${w.length ? "Nichts gefunden." : ""}</div>`;
 }
 
 /* ---------- Info ---------- */
 function infoAuf() {
-  const quellen = LAND_REIHE.map(l => Object.keys(FAECHER).map(f => { const p = Z.lp[l]?.[f]; return p ? `<li>${esc(p.titel)}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>` : ""; }).join("")).join("");
+  const quellen = LAND_REIHE.map(l => Object.values(Z.lp[l] || {}).map(p => `<li>${esc(p.titel)}${p.fassung ? " (" + esc(p.fassung) + ")" : ""}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>`).join("")).join("");
   $("#infoInhalt").innerHTML = `<h2>Grundschulportal</h2>
     <h3>Tastatur</h3><table>
     <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Bereich in der Unterleiste wechseln</td></tr>

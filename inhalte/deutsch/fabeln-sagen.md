@@ -3,7 +3,7 @@ titel: Fabeln und Sagen
 bereich: texte
 klassen: 3, 4
 kurz: Tiere mit menschlichen Eigenschaften, eine Lehre – und Sagen aus der Heimat.
-lehrplan: lsa-d34-medien, he-d-textformen, th-d-lesen, th-s12-heimat
+lehrplan: lsa-d34-textwissen, he-d-textformen, th26-d-textwissen, th10-d-6
 bild: deutsch/fabel.svg
 schlagworte: Fabel, Äsop, Lehre, Moral, Fuchs und Rabe, Sage, Heimatsage, Rübezahl, Rattenfänger, Brocken, Kyffhäuser
 ---

@@ -3,7 +3,7 @@ titel: Lebensraum Gewässer
 bereich: natur
 klassen: 3, 4
 kurz: Teich, See, Bach und Fluss – Pflanzen und Tiere am und im Wasser, Gewässerschutz.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th-s34-lebensraeume
+lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6
 bild: sachunterricht/teich.svg
 schlagworte: Teich, See, Bach, Fluss, stehendes Gewässer, fließendes Gewässer, Frosch, Libelle, Wasserläufer, Fisch, Schilf, Seerose, Kaulquappe, Gewässerschutz, Wassergüte
 ---

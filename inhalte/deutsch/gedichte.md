@@ -3,7 +3,7 @@ titel: Gedichte
 bereich: texte
 klassen: 1, 2, 3, 4
 kurz: Reim, Strophe, Vers, Rhythmus – Gedichte hören, lesen, vortragen und verstehen.
-lehrplan: lsa-d12-medien, lsa-d34-medien, he-d-textformen, th-d-lesen
+lehrplan: lsa-d12-textwissen, lsa-d34-textwissen, lsa-d34-sprechen-vor, he-d-textformen, he-d-redebeitraege, th26-d-textwissen, th26-d-praesentieren, th10-d-6
 bild: deutsch/gedicht.svg
 schlagworte: Gedicht, Lyrik, Reim, Strophe, Vers, Rhythmus, Paarreim, Kreuzreim, lyrisches Ich, Ballade, auswendig lernen, Vortrag
 ---

@@ -44,8 +44,8 @@ def held():
     s += g(rect(-34, -34, 68, 68, "#fff", 14) + T("1+1", 0, 10, 26, "#2d6cdf"), "translate(560 90) rotate(-10)")
     s += g(rect(-34, -34, 68, 68, "#fff", 14) + T("Aa", 0, 12, 32, "#e2513b"), "translate(760 200) rotate(8)")
     s += g(rect(-34, -34, 68, 68, "#fff", 14) + BS.blatt(-22, 4, 46, 16, -20, "#23935a"), "translate(120 100) rotate(-6)")
-    s += g(rect(-30, -30, 60, 60, "#fff", 14) + BM.stern(0, 0, 18, "#f6c445"), "translate(860 60) rotate(12)")
-    s += g(rect(-30, -30, 60, 60, "#fff", 14) + poly([(-16, 14), (0, -16), (16, 14)], "#8b5cf6"), "translate(380 70) rotate(-8)")
+    s += g(rect(-30, -30, 60, 60, "#fff", 14) + BM.stern(0, 0, 18, "#f6c445"), "translate(930 150) rotate(12)")
+    s += g(rect(-30, -30, 60, 60, "#fff", 14) + poly([(-16, 14), (0, -16), (16, 14)], "#8b5cf6"), "translate(330 160) rotate(-8)")
     return svg(s, W, H).replace('width="1600" height="560"', 'width="1600" height="560" preserveAspectRatio="xMidYMid slice"')
 
 

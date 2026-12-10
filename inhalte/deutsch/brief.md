@@ -3,7 +3,7 @@ titel: Briefe, Einladungen und Nachrichten
 bereich: schreiben
 klassen: 2, 3, 4
 kurz: Briefe und E-Mails adressatengerecht schreiben: Anrede, Datum, Gruß, Höflichkeitsformen.
-lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreibformen, th-d-schreiben
+lehrplan: lsa-d34-texte, he-d-schreibformen, th26-d-10, th26-d-12, th10-d-8
 bild: deutsch/brief.svg
 schlagworte: Brief, Einladung, E-Mail, Anrede, Gruß, Datum, Briefumschlag, Adresse, Höflichkeitsform, Sie, adressatengerecht
 ---

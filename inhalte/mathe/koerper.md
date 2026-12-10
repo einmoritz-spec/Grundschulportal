@@ -3,7 +3,7 @@ titel: Geometrische Körper
 bereich: raum
 klassen: 1, 2, 3
 kurz: Würfel, Quader, Kugel, Zylinder, Kegel und Pyramide erkennen und beschreiben.
-lehrplan: lsa-m12-figuren, lsa-m34-figuren, he-m-raum, th-m12-koerper, th-m34-raum
+lehrplan: lsa-m12-figuren, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-15
 bild: mathe/koerper.svg
 schlagworte: Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide, Ecken, Kanten, Flächen, Kantenmodell
 ---

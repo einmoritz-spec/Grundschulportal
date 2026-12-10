@@ -3,7 +3,7 @@ titel: Lesestrategien und Leseverstehen
 bereich: lesen
 klassen: 2, 3, 4
 kurz: Vor, während und nach dem Lesen – Texte gezielt erschließen.
-lehrplan: lsa-d12-lesen, lsa-d34-lesen, he-d-lesestrategien, th-d-lesen
+lehrplan: lsa-d12-lesen-verstehen, lsa-d34-lesen-verstehen, he-d-lesestrategien, he-d-rezipieren, th26-d-15, th10-d-6
 bild: deutsch/lesestrategien.svg
 schlagworte: Lesestrategien, Leseverstehen, markieren, Schlüsselwörter, Überschriften, Vorwissen, Fragen an den Text, überfliegen, Lesedetektive
 ---
