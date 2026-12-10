@@ -246,7 +246,7 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 .wz-gut{border-color:#2fa463!important;background:#eefaf2}
 .wz-falsch{border-color:#e2513b!important;background:#fdf0ee}
 .rechen-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 24px;font:700 20px Nunito}
-.rechen-liste div{display:flex;align-items:center;gap:8px}
+.rechen-liste>div{display:grid;grid-template-columns:var(--l,auto) auto;justify-content:start;align-items:center;gap:8px}.rechen-liste span{white-space:nowrap}
 .ht{display:grid;grid-template-columns:repeat(10,44px);gap:3px;user-select:none}
 .ht button{height:40px;border-radius:7px;background:var(--flaeche);font-weight:800;font-size:15px}
 .ht button.an{background:var(--akzent);color:#fff}

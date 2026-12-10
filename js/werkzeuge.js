@@ -53,10 +53,21 @@ function rechnen(box, typ) {
   const [d, inh] = rahmen(box, "Rechentrainer: " + (GEN_NAME[typ] || typ), neuKnopf);
   const fuelle = () => {
     const zahl = typ.startsWith("schriftlich") || typ === "runden" ? 6 : 12;
-    inh.innerHTML = `<div class="rechen-liste">${Array.from({ length: zahl }, () => {
-      const [a, l] = GENERATOREN[typ]();
-      return `<div><span>${a} =</span><input class="wz-eingabe" style="width:${String(l).length > 4 ? 120 : 80}px" data-l="${l}"></div>`;
-    }).join("")}</div>`;
+    const liste = Array.from({ length: zahl }, () => GENERATOREN[typ]());
+    const breit = Math.max(...liste.map(([, l]) => String(l).length)) > 4 ? 120 : 80;
+    inh.innerHTML = `<div class="rechen-liste">${liste.map(([a, l]) =>
+      `<div><span>${a} =</span><input class="wz-eingabe" style="width:${breit}px" data-l="${l}"></div>`).join("")}</div>`;
+    const zeichen = Math.max(...liste.map(([a]) => String(a).length)) + 2;
+    const rl = inh.querySelector(".rechen-liste");
+    rl.style.setProperty("--l", Math.round((zeichen - 1) * 0.9) + "ch");
+    rl.style.gridTemplateColumns = `repeat(auto-fill,minmax(calc(${Math.round((zeichen - 1) * 0.9)}ch + ${breit + 24}px),1fr))`;
+    const messen = () => {
+      const max = Math.max(...[...rl.querySelectorAll("span")].map(x => x.scrollWidth));
+      if (!max) return;
+      rl.style.setProperty("--l", max + "px");
+      rl.style.gridTemplateColumns = `repeat(auto-fill,minmax(${max + breit + 30}px,1fr))`;
+    };
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(messen);
     inh.querySelectorAll("input").forEach(i => pruefFeld(i, v => v.replace(/\s/g, "").toLowerCase() === i.dataset.l.replace(/\s/g, "").toLowerCase()));
   };
   d.querySelector("[data-neu]").onclick = fuelle; fuelle();

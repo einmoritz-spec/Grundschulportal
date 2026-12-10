@@ -371,7 +371,7 @@ async function zeigeBlatt() {
     ${eintraege.length ? `<div class="a4"><div class="ab-kopf"><h2>${esc(titel)}</h2><div class="linien"><label>Name:<span></span></label><label>Datum:<span style="width:90px"></span></label></div></div>
       <ol>${eintraege.map(e => `<li>${e.frage}<span class="st">${"★".repeat(e.niveau)}</span>${platz ? `<div class="platz"></div>` : ""}</li>`).join("")}</ol>
       ${mitLoes ? `<div class="loes-blatt"><h3>Lösungen</h3><ol>${eintraege.map(e => `<li>${e.loesung || "–"}</li>`).join("")}</ol></div>` : ""}
-      <div class="ab-fuss">Grundschulportal</div></div>`
+      </div>`
       : `<div class="blatt-leer">Das Arbeitsblatt ist leer. Über das <b>+</b> an einer Aufgabe kommt sie hierher.</div>`}</div>`;
   $("#blattTitel").oninput = e => { ls.set("blattTitel", e.target.value); const h = $(".a4 h2"); if (h) h.textContent = e.target.value; };
   $("#blattLoes").onchange = e => { ls.set("blattLoes", e.target.checked); zeigeBlatt(); };
