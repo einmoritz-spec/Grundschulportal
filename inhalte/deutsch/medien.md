@@ -26,6 +26,18 @@ Hörspiel, Podcast, Erklärvideo, Fotostory. Dabei wird auch das **Recht am eige
 
 > Sachsen-Anhalt nennt ab Klasse 3 ausdrücklich das Erkennen von Fake News.
 
+### Medien im Alltag
+Kinder wachsen mit **Büchern, Fernsehen, Hörspielen, Videospielen, Apps, Streaming, Social Media** auf. In der Schule lernen sie, Medien **bewusst** zu nutzen: Informationen suchen, Inhalte verstehen, eigene Medien herstellen und **kritisch** prüfen. Medienkompetenz umfasst **Nutzen, Verstehen, Gestalten, Reflektieren**.
+
+### Recherchieren
+Kinder üben, Fragen zu formulieren, **Kindersuchmaschinen** zu nutzen, Suchbegriffe auszuwählen, Ergebnisse zu bewerten und Quellen zu notieren. **Datenschutz** (keine persönlichen Daten angeben) und **Urheberrecht** (Bilder und Texte nicht einfach kopieren) gehören dazu.
+
+### Falschmeldungen erkennen
+Merkmale von **Fake News**: übertriebene Überschriften, fehlende Quellen, Emotionen schüren, Bilder ohne Beleg. Prüfstrategien: **Wer sagt das? Gibt es andere Quellen? Wann wurde es veröffentlicht? Ist das Bild echt?** (z. B. Rückwärts-Bildersuche, Faktencheck-Seiten).
+
+### Selbst produzieren
+Hörspiele, Fotogeschichten, Videos, Klassenzeitung, Blogs, Stop-Motion-Filme. **Medienproduktion** macht erlebbar, wie Medien wirken (Perspektive, Schnitt, Ton).
+
 ## Typische Fehler
 - Erster Suchtreffer wird ungeprüft übernommen.
 - Ganze Sätze werden kopiert, ohne sie zu verstehen.
@@ -53,12 +65,37 @@ Kinder-Suchmaschinen wie **fragFINN** zeigen nur Seiten, die für Kinder geeigne
 - **Hörspielwerkstatt** mit Geräuschekiste.
 - **Fake-News-Detektive** mit Checkliste.
 - **Medientagebuch** eine Woche lang.
+- **Hörspielwerkstatt mit Geräuschekiste.**
+- **Fake-News-Detektive mit Checkliste.**
+- **Medientagebuch eine Woche lang:** Wie lange nutze ich welches Medium?
+- **Stop-Motion-Film:** Mit Tablet und Knete eine kurze Geschichte filmen.
+- **Klassenzeitung:** Texte, Bilder und Layout.
+- **Werbung entlarven:** Anzeigen und Spots untersuchen.
+- **Medienregeln der Klasse:** Gemeinsam Regeln entwickeln.
+- **Interview mit Medienprofis:** Journalistin, Radiomoderator, Eltern.
+
+## Spiele und Methoden
+- **Wahr oder falsch?** Meldungen prüfen.
+- **Bild-Rätsel:** Bildausschnitte erraten, Bearbeitung erkennen.
+- **Quiz „Wer steckt dahinter?“**: Anbieter und Absichten.
+- **Mediencheck-Bingo:** Fragen zur Mediennutzung.
+- **Schlagzeilen-Spiel:** Überschriften passend zu Texten ordnen.
+
+## Differenzierung
+- **Hilfen:** Checklisten, Bildkarten, Videos zum Anschauen, Partnerarbeit.
+- **Fördern:** Erst Vorlesen und Anschauen, dann eigene Produktion.
+- **Fordern:** Quellenprüfung, Faktenchecks, Medienvergleich, Filme schneiden.
+- **Hinweis:** Elternarbeit: Mediennutzung ist Familiensache; Altersfreigaben besprechen.
 
 ## Wortschatz
 - Medien: Mittel zur Information und Unterhaltung
 - Suchmaschine: Programm, das Internetseiten findet
 - Fake News: falsche Nachricht
 - Urheberrecht: Recht der Person, die etwas geschaffen hat
+- Medien: Mittel zur Information (Zeitung, Radio, Internet)
+- Quelle: Ursprung einer Information
+- Datenschutz: Schutz persönlicher Daten
+- Faktencheck: Prüfung, ob etwas stimmt
 
 ## Bücher und Medien
 - fragFINN, Blinde Kuh, Helles Köpfchen (Kindersuchmaschinen)

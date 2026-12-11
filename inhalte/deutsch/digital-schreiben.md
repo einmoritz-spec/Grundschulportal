@@ -21,6 +21,21 @@ Die **Rechtschreibprüfung** findet nicht alle Fehler (z. B. *das/dass*, Groß-/
 
 > Tippen ersetzt die Handschrift nicht – beide Formen werden gebraucht.
 
+### Schreiben am Computer und Tablet
+Digitales Schreiben ergänzt das Handschreiben. Kinder lernen die **Tastatur** kennen (Buchstaben, Umschalttaste, Leertaste, Löschen, Zeilenumbruch), **Texte speichern und wiederfinden**, **formatieren** (Schriftgröße, Fettdruck, Absätze) und mit **Rechtschreibhilfen** umgehen. Dabei lernen sie, Hilfen **kritisch zu nutzen**.
+
+### Grundfertigkeiten
+- Zehn-Finger-Grundstellung, Tippen nach Training
+- Groß- und Kleinschreibung, Satzzeichen eingeben
+- Textverarbeitungsprogramme bedienen (Speichern, Öffnen, Drucken)
+- Bilder einfügen, Layout gestalten
+
+### Digitale Korrekturhilfen
+Rechtschreibprüfung und Autokorrektur **markieren** oder **ändern** Wörter. Sie finden nicht alle Fehler und können falsch korrigieren (Homophone, Eigennamen). Kinder lernen: **Prüfen, nicht blind vertrauen**.
+
+### Medienkompetenz
+Schreiben im Netz (Chat, E-Mail, Blog) verlangt **Umgangsregeln** (Netiquette), **Datenschutz** und **respektvolles Schreiben**. Texte, die online veröffentlicht werden, brauchen die Zustimmung der Eltern und Schutz persönlicher Daten.
+
 ## Typische Fehler
 - Leerzeichen vor Satzzeichen.
 - Großschreibung mit der Feststelltaste.
@@ -49,11 +64,36 @@ Für große Buchstaben drückst du die **Umschalttaste** (⇧) und gleichzeitig 
 - **Tipp-Training** mit kindgerechten Programmen.
 - **Klassenzeitung digital.**
 - **Steckbrief** am Tablet mit Foto.
+- **Tipp-Training:** Mit kindgerechten Programmen üben.
+- **Klassenzeitung digital:** Artikel, Fotos, Layout am Computer gestalten.
+- **Steckbrief am Tablet mit Foto:** Eigene Steckbriefe gestalten.
+- **Geschichten als E-Book:** Mit Bildern und Text ein digitales Buch erstellen.
+- **Fehlerjagd:** Texte mit Rechtschreibprüfung prüfen und besprechen, wo sie irrt.
+- **Briefe und E-Mails:** In geschützter Umgebung versenden.
+- **Blog der Klasse:** Texte veröffentlichen (Datenschutz beachten).
+- **Vorlesefunktion nutzen:** Texte hören, Fehler entdecken.
+
+## Spiele und Methoden
+- **Tipp-Rennen:** Wörter oder Sätze möglichst schnell und genau tippen.
+- **Tastatur-Quiz:** Wo liegt welcher Buchstabe?
+- **Korrektur-Spiel:** Fehler im Text finden, bevor das Programm sie anzeigt.
+- **Layout-Detektive:** Welche Gestaltung ist gut lesbar?
+- **Text-Rallye:** Texte mit Bildern und Formatierungen gestalten.
+
+## Differenzierung
+- **Hilfen:** Tastaturvorlagen, Aufkleber auf den Tasten, Schritt-für-Schritt-Anleitung.
+- **Fördern:** Erst kurze Wörter und Sätze, Grundstellung üben, Spracheingabe testen.
+- **Fordern:** Layout, Formatierung, digitale Texte gestalten, Quellen und Bilder prüfen, Urheberrecht.
+- **Hinweis:** Vor dem Veröffentlichen Datenschutz und Persönlichkeitsrechte besprechen.
 
 ## Wortschatz
 - Umschalttaste: Taste für Großbuchstaben
 - speichern: Datei sichern
 - Rechtschreibprüfung: Programm, das Fehler markiert
+- Umschalttaste: Taste für Großbuchstaben
+- speichern: Datei sichern
+- formatieren: Aussehen von Text verändern
+- Netiquette: Höflichkeitsregeln im Netz
 
 ## Bücher und Medien
 - Kinderseiten: internet-abc.de (Lernmodule zu Computer und Internet)

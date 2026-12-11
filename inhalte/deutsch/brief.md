@@ -25,6 +25,15 @@ Eine Einladung braucht: Wer lädt ein? Wozu? Wann? Wo? Was mitbringen? Bis wann 
 
 > Briefe an echte Empfänger (Autoren, Bürgermeister, Partnerklasse) motivieren besonders.
 
+### Briefe und andere Mitteilungen
+Briefe, Karten, E-Mails und Nachrichten dienen dem **Mitteilen**. Kinder lernen, **Adressat, Anlass und Form** zu beachten: Ein Brief an Oma klingt anders als eine Bewerbung oder eine E-Mail an die Lehrkraft. Textsortenwissen heißt, die **Wirkung** der Sprache zu steuern.
+
+### Aufbau eines Briefs
+Ort und Datum, Anrede („Liebe Oma,“), Haupttext, Gruß („Viele Grüße“, „Deine Mia“), Unterschrift. **Anrede und Gruß** richten sich nach Beziehung (persönlich oder förmlich). Im Brief wird nach der Anrede klein weitergeschrieben (außer Namen und Nomen).
+
+### Einladung und E-Mail im Detail
+Eine **Einladung** nennt Anlass, Zeit, Ort, Wünsche (mitbringen, zusagen). **E-Mails** haben Betreff, Anrede, Text, Gruß. Wichtig: Datenschutz, Höflichkeit, Rechtschreibung, **kein Kettenbrief**.
+
 ## Typische Fehler
 - Anrede ohne Komma oder Textbeginn nach dem Komma großgeschrieben.
 - Höflichkeitsform kleingeschrieben.
@@ -53,12 +62,37 @@ Schreibst du einer Erwachsenen, die du nicht gut kennst, schreibst du **Sie** �
 - **Klassenbriefkasten:** Kinder schreiben sich gegenseitig.
 - **Brieffreundschaft** mit einer anderen Schule.
 - **Briefmarken entwerfen.**
+- **Klassenbriefkasten:** Kinder schreiben sich Briefe, Post wird verteilt.
+- **Brieffreundschaft:** Mit einer anderen Schule oder Klasse Briefe tauschen.
+- **Briefmarken entwerfen:** Eigene Briefmarken mit Motiven gestalten.
+- **Einladungen schreiben:** Für Klassenfest, Elternabend oder Geburtstag.
+- **Briefe an Personen im Alltag:** Danke-Briefe, Briefe an Bürgermeister, Tierheim.
+- **Post-Erkundung:** Besuch bei der Post oder dem Briefkasten, Weg eines Briefes.
+- **Weihnachts- und Grußkarten:** Anlässe nutzen.
+- **E-Mails üben:** In einem geschützten Rahmen (Schulplattform) eine E-Mail schreiben.
+
+## Spiele und Methoden
+- **Briefwechsel in der Klasse:** Kinder schreiben anonyme Briefe an Klassenkameraden (nur Positives).
+- **Adressen-Memory:** Anrede und Gruß zuordnen.
+- **Brief-Puzzle:** Brief in Bausteine zerschneiden und ordnen.
+- **Rollenspiel Post:** Brief schreiben, verpacken, zustellen.
+- **Fehler im Brief:** Fehler suchen (Anrede, Gruß).
+
+## Differenzierung
+- **Hilfen:** Briefvorlagen, Satzanfänge, Anredelisten, Wortspeicher.
+- **Fördern:** Kurze Karten mit Bild, Textbausteine.
+- **Fordern:** Formelle Briefe, E-Mails, Beschwerden, Leserbriefe.
+- **Hinweis:** Anschrift auf Umschlag und Briefmarke zusammen üben.
 
 ## Wortschatz
 - Anrede: Begrüßung am Briefanfang
 - Grußformel: Verabschiedung am Ende
 - Höflichkeitsform: Sie, Ihnen, Ihr
 - Betreff: Thema einer E-Mail
+- Anrede: Wie man den Empfänger anspricht
+- Grußformel: Abschluss des Briefes
+- Adressat: Empfänger
+- Betreff: Überschrift einer E-Mail
 
 ## Bücher und Medien
 - *Post für den Tiger* (Janosch) – Briefe im Bilderbuch

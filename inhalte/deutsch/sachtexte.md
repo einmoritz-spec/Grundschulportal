@@ -25,6 +25,18 @@ Inhaltsverzeichnis, **Register** (Stichwortverzeichnis), Glossar, Kapitelübersc
 
 > Sachtexte eignen sich hervorragend für fächerübergreifendes Arbeiten mit dem Sachunterricht.
 
+### Sachtexte verstehen
+Sachtexte **informieren** über die Welt: Lexikonartikel, Zeitschriften, Sachbücher, Websites, Plakate, Gebrauchsanweisungen. Anders als Geschichten haben sie **Überschriften, Abschnitte, Fachwörter, Bilder, Tabellen und Schaubilder**. Kinder lernen, Informationen **gezielt zu finden, zu ordnen und zu nutzen**.
+
+### Informationen entnehmen
+Schritte: Überschrift und Bilder betrachten → Fragen formulieren → Abschnitte lesen → Schlüsselwörter markieren → Stichwörter notieren → Antworten in eigenen Worten formulieren. **Schaubilder** und **Tabellen** haben eigene Lesweisen (Legende, Achsen, Überschriften).
+
+### Sachtexte nutzen
+**Inhaltsverzeichnis**, **Register**, **Glossar** und **Stichwortsuche** helfen beim Nachschlagen. Digitale Quellen: Kindersuchmaschinen (z. B. Blinde Kuh, Frag Finn), Kinderlexika; **Quellen prüfen** (Wer schreibt? Wann? Wozu?).
+
+### Eigene Sachtexte
+**Steckbrief**, **Lexikoneintrag**, **Plakat**, **Vortrag**, **Wissensblatt**: Kinder fassen Informationen **in eigenen Worten** zusammen, ohne abzuschreiben, und geben Quellen an.
+
 ## Typische Fehler
 - Ganze Sätze werden abgeschrieben statt Stichwörter.
 - Bilder und Diagramme werden übersprungen.
@@ -52,12 +64,37 @@ Im **Register** hinten im Buch findest du schnell, auf welcher Seite etwas steht
 - **Expertenkarten:** Gruppen lesen Sachtexte und informieren sich gegenseitig.
 - **Klassenlexikon** zu einem Sachunterrichtsthema.
 - **Sachtext-Rallye** in der Bücherei.
+- **Expertenkarten:** Kinder werden Experten für ein Thema und stellen eine Karte her.
+- **Klassenlexikon zu einem Sachunterrichtsthema:** Jedes Kind schreibt einen Eintrag.
+- **Sachtext-Rallye in der Bücherei:** Fragen beantworten mit Sachbüchern.
+- **Steckbrief-Werkstatt:** Tiere, Pflanzen, Länder, Berufe.
+- **Schaubilder lesen:** Verlauf, Kreislauf, Tabelle erkunden.
+- **Informationen vergleichen:** Zwei Quellen zum selben Thema.
+- **Fragenkarte:** Zu einem Text Fragen für Mitschüler schreiben.
+- **Sachbuch-Ausstellung:** Bücher zu einem Thema sammeln, Lieblingsinfos vorstellen.
+
+## Spiele und Methoden
+- **Wer weiß es?** Ratespiel mit Fakten.
+- **Schlüsselwörter-Jagd:** Wichtigste Wörter finden.
+- **Sachtext-Puzzle:** Abschnitte ordnen.
+- **Wahr oder falsch?** Aussagen prüfen.
+- **Wissensquiz:** Fragen aus Sachtexten.
+
+## Differenzierung
+- **Hilfen:** Texte mit Bildern, Wortlisten, Leitfragen, Markierungen.
+- **Fördern:** Kurze Sachtexte, Partnerarbeit, Wortklärung.
+- **Fordern:** Mehrere Quellen, Schaubilder, Zusammenfassungen, Quellenkritik.
+- **Hinweis:** Fachwörter gemeinsam erklären und im Glossar sammeln.
 
 ## Wortschatz
 - Sachtext: Text, der informiert
 - Register: alphabetisches Stichwortverzeichnis
 - Steckbrief: kurze Übersicht der wichtigsten Infos
 - Schaubild: Bild, das Zusammenhänge zeigt
+- Register: Alphabetische Liste am Buchende
+- Glossar: Wörterliste mit Erklärungen
+- Quelle: Herkunft einer Information
+- Schaubild: Bild mit Informationen
 
 ## Bücher und Medien
 - *Wieso? Weshalb? Warum?* (Ravensburger)

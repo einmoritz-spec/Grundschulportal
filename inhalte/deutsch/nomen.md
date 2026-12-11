@@ -22,6 +22,21 @@ Konkrete Nomen kann man anfassen (Tisch), abstrakte nicht (Mut, Freude). Abstrak
 
 > Für Kinder mit anderer Herkunftssprache ist der Artikel schwer – er muss mit jedem Nomen gelernt werden.
 
+### Nomen im Überblick
+Nomen (Substantive) benennen **Lebewesen, Dinge, Orte, Gefühle und Gedanken**. Sie haben einen **Artikel** (der, die, das), eine **Zahl** (Einzahl/Mehrzahl) und einen **Fall** (Nominativ, Genitiv, Dativ, Akkusativ). Sie werden **großgeschrieben**.
+
+### Genus
+Das **Genus** (grammatisches Geschlecht) ist oft nicht logisch: **der** Löffel, **die** Gabel, **das** Messer, **das** Mädchen. Kinder merken sich Nomen **immer mit Artikel**. Hilfen: Wortendungen (-ung → die, -chen → das, -er → oft der), Beispiele auf Karten, farbige Artikelkodierung (der blau, die rot, das grün).
+
+### Mehrzahlbildung
+Endungen: -e (Hunde), -n (Blumen), -en (Frauen), -er (Kinder), -s (Autos), Umlaut (Hände), unverändert (Lehrer). Es gibt **keine allgemeine Regel**, Kinder sammeln Beispiele und entdecken Muster.
+
+### Fälle
+In Klasse 3/4: **Vier Fälle** mit Fragen: Wer oder was? (Nom.), Wessen? (Gen.), Wem? (Dat.), Wen oder was? (Akk.). Sie werden an **Satzteilen** und mit **Präpositionen** geübt. Deutsch als Zweitsprache: Hier brauchen Kinder besonders viel Unterstützung.
+
+### Zusammengesetzte Nomen
+Aus zwei oder mehr Nomen entstehen neue: **Schul + Hof = Schulhof**. Das **Grundwort** (hinten) bestimmt das Genus (**die** Schule, **der** Hof → der Schulhof). Sie sind eine Fundgrube für **Wortschatz** und **Rechtschreibung**.
+
 ## Typische Fehler
 - Abstrakte Nomen werden nicht erkannt.
 - Falscher Artikel bei Zusammensetzungen (*das Haustür*).
@@ -50,12 +65,38 @@ Vor einem Nomen kann **der, die** oder **das** stehen. Nomen schreibst du **gro�
 - **Nomen-Sammeltüten** für der/die/das.
 - **Wortarten-Ampel** mit Farben (Nomen blau).
 - **Längstes-Nomen-Wettbewerb.**
+- **Nomen-Sammeltüten für der/die/das:** Gegenstände nach Artikel ordnen.
+- **Wortarten-Ampel mit Farben (Nomen blau):** Wortarten farbig markieren.
+- **Längstes-Nomen-Wettbewerb:** Zusammengesetzte Nomen bilden.
+- **Artikel-Memory mit Farben:** der = blau, die = rot, das = grün.
+- **Mehrzahl-Forscher:** Mehrzahlbildung sammeln und ordnen.
+- **Fälle-Spiel:** Fragen Wer? Wessen? Wem? Wen? mit Satzstreifen.
+- **Beschriftung im Klassenzimmer:** Gegenstände mit Artikel.
+- **Wortkarten für Nomen:** Bild, Nomen, Artikel, Mehrzahl.
+
+## Spiele und Methoden
+- **Der-die-das-Hüpfen:** Auf Farbfeldern springen.
+- **Artikel-Bingo:** Bilder und Artikel.
+- **Mehrzahl-Memory:** Einzahl und Mehrzahl.
+- **Nomen-Staffel:** Gruppen sammeln Nomen zu Kategorien.
+- **Wörterketten:** Letztes Nomen-Wort als Anfang.
+- **Pantomime mit Artikel:** Gegenstand darstellen, Artikel nennen.
+
+## Differenzierung
+- **Hilfen:** Artikel-Kartei, farbige Markierung, Bildwörterbuch, Wortlisten.
+- **Fördern:** Nomen mit Bild und Artikel, kurze Wörter zuerst; Deutsch als Zweitsprache: viele Wiederholungen.
+- **Fordern:** Fälle, zusammengesetzte Nomen, Abstrakta, Wortbildung.
+- **Hinweis:** In der Erstsprache fehlen Artikel oft oder sind anders – Fehler sind Entwicklungsschritte.
 
 ## Wortschatz
 - Nomen: Namenwort
 - Artikel: Begleiter
 - Einzahl/Mehrzahl: eins oder mehrere
 - zusammengesetztes Nomen: aus zwei Wörtern gebaut
+- Genus: Grammatisches Geschlecht
+- Fall (Kasus): Form des Nomens im Satz
+- Grundwort: Letztes Wort im zusammengesetzten Nomen
+- Singular, Plural: Einzahl, Mehrzahl
 
 ## Bücher und Medien
 - ANTON-App: Wortarten

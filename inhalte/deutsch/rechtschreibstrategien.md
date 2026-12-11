@@ -27,6 +27,21 @@ Merkwörter folgen keiner Regel: *Vater, Vogel, Hexe, Saal, Ihr*. Sie werden mit
 
 > In vielen Lehrwerken gibt es Symbole für die Strategien (z. B. FRESCH: Schwingen, Verlängern, Ableiten, Merken).
 
+### Rechtschreiben ist Denken
+Deutsche Rechtschreibung folgt Prinzipien, die Kinder entdecken können: dem **phonologischen** (so wie man spricht), dem **morphologischen** (Wortstamm bleibt gleich: Hand – Hände) und dem **orthografischen** (Besonderheiten wie ie, Doppelkonsonanten, ß). Strategien helfen, **Verfahren statt Auswendiglernen** zu nutzen.
+
+### Die vier Grundstrategien
+- **Mitsprechen:** Wörter in Silben gliedern, deutlich sprechen (Kin-der-gar-ten).
+- **Verlängern:** Wort in die Mehrzahl oder Grundform setzen (Hund – Hunde, Wald – Wälder), damit hörbar wird, ob b oder p, d oder t, g oder k.
+- **Ableiten:** Verwandte Wörter suchen (Bäume ← Baum: ä, weil Baum).
+- **Merken:** Merkwörter (Vogel, Vater, Fahrrad), Ausnahmen, schwierige Stellen farbig markieren.
+
+### Fehler als Lernchancen
+Fehler zeigen, **welche Strategie fehlt**. Wer „Hunt“ schreibt, braucht Verlängern, wer „Beume“ schreibt, braucht Ableiten. Eine Fehleranalyse bildet die Basis für **gezielte Förderung**.
+
+### Lernen im Alltag
+Regelmäßig kurze Übungen, **Wörterkarteien**, **Lernwörter** mit Strategie, **Rechtschreibgespräche** (Warum schreibt man das so?), Selbstkontrolle beim Schreiben (Prüfen mit Wörterbuch).
+
 ## Typische Fehler
 - *Hunt*, *Bärk*, *lept* – Auslautverhärtung nicht beachtet.
 - *Beume* statt *Bäume*.
@@ -56,12 +71,38 @@ Hörst du **e** oder **ä**? Such ein verwandtes Wort mit **a**: *Bäume* kommt 
 - **Strategie-Detektive:** Wörter nach Strategien sortieren.
 - **Wörterkartei** mit Strategiesymbol.
 - **Rechtschreibgespräche:** Kinder begründen Schreibungen.
+- **Strategie-Detektive:** Fehlerwörter suchen, Strategie benennen, korrigieren.
+- **Wörterkartei mit Strategiesymbol:** Karten mit Farbe oder Symbol je Strategie.
+- **Rechtschreibgespräche:** Kinder erklären sich, warum ein Wort so geschrieben wird.
+- **Lernwörter-Plakat:** Wörter nach Strategie ordnen (Mitsprechen, Verlängern, Ableiten, Merken).
+- **Fehlerhefte:** Eigene Fehler sammeln, Strategien notieren.
+- **Wortforscher-Heft:** Wörter, die zusammenpassen (Wortfamilien), sammeln.
+- **Rechtschreibkonferenz:** Zu zweit Texte prüfen.
+- **Strategiekarten im Heft:** Als Merkzettel im Mäppchen.
+
+## Spiele und Methoden
+- **Strategie-Bingo:** Wörter ziehen und Strategie benennen.
+- **Verlängerungs-Memory:** Wort und Verlängerung (Hund – Hunde).
+- **Silbenpuzzle:** Wörter aus Silben zusammensetzen.
+- **Fehlerjäger:** Texte mit absichtlichen Fehlern korrigieren.
+- **Ableitungs-Quartett:** Wortfamilien sammeln.
+- **Schreibwettlauf:** Wörter mit einer Strategie in einer Minute sammeln.
+
+## Differenzierung
+- **Hilfen:** Strategiekarten am Platz, Wörterbuch, Wortlisten, Anlauttabelle.
+- **Fördern:** Eine Strategie nach der anderen einführen; mit häufigen Wörtern üben; mündliche Vorbereitung.
+- **Fordern:** Seltene Wörter, Fremdwörter, eigene Regeln entdecken, Fehler von Mitschülern analysieren.
+- **Hinweis:** Bei Lese-Rechtschreib-Schwäche gezielte Förderung und Nachteilsausgleich prüfen.
 
 ## Wortschatz
 - Strategie: kluger Weg, um etwas zu lösen
 - verlängern: Wort länger machen, um das Ende zu hören
 - ableiten: von einem verwandten Wort herleiten
 - Merkwort: Wort, das man sich merken muss
+- Silbe: Sprecheinheit
+- Wortstamm: Kern eines Wortes
+- Wortfamilie: Wörter mit gleichem Stamm
+- Merkwort: Wort, dessen Schreibung man sich merken muss
 
 ## Bücher und Medien
 - FRESCH-Methode (Freiburger Rechtschreibschule)

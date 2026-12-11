@@ -23,6 +23,18 @@ Nach einem kurzen betonten Vokal folgen meist **zwei Konsonanten**. Hört man nu
 
 > Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*).
 
+### Kurz oder lang?
+Die Schreibung hängt von der **Vokallänge** ab. Nach **kurzem Vokal** folgt meist ein **Doppelkonsonant** (Sonne, kommen, Mutter) oder zwei verschiedene Konsonanten (Hand, Hund). Nach **langem Vokal** steht ein einfacher Konsonant (Rose, Hase, Nase), manchmal mit **Dehnungs-h** (Zahl, Bahn, wohnen) oder **Doppelvokal** (Boot, Haar, Meer) oder **ie** (Liebe, Tier).
+
+### Silbenmodell
+Wörter bestehen aus **Silben**. Ist die erste Silbe **offen** (endet auf Vokal: Ha-se), ist der Vokal lang. Ist sie **geschlossen** (endet auf Konsonant: Son-ne, Kat-ze), ist er kurz. Die Silbenregel hilft: Wo zwei Konsonanten gesprochen werden oder der Konsonant „doppelt wirkt“, schreibt man ihn doppelt.
+
+### Ausnahmen
+Dehnungs-h, ie und Doppelvokal sind **Merkschreibungen**. **ck** und **tz** ersetzen **kk** und **zz** (Zucker, Katze). Auch einsilbige Wörter (mit, ab, an, in) schreiben ohne Doppelung. Die Ableitung hilft: Bälle ← Ball, Hände ← Hand.
+
+### Lernen
+**Vokallängen hören**, Silbenbögen markieren, Reimwörter mit gleicher Schreibung sammeln, Regelkarten nutzen.
+
 ## Typische Fehler
 - *Sone, Bal* – Verdopplung vergessen.
 - *Kaze, Zuker* – tz und ck nicht angewendet.
@@ -53,11 +65,36 @@ Langes **i** schreibst du meistens **ie**: Bi**e**ne, Sp**ie**l.
 - **Vokallängen-Hüpfen:** kurzer Vokal = kleiner Hüpfer, langer = großer Schritt.
 - **Silbenbögen** malen und Doppelkonsonanten einfärben.
 - **Reimwort-Ketten** mit gleicher Schreibung.
+- **Vokallängen-Hüpfen:** Lange Vokale ein Sprung, kurze Vokale kurz.
+- **Silbenbögen malen:** Doppelkonsonanten einfärben.
+- **Reimwort-Ketten:** Wörter mit gleicher Schreibung sammeln (Mitte, Bitte, Kitte).
+- **Wortfamilien:** Fall, fallen, Fälle, Fallobst.
+- **Dehnungs-h-Detektive:** Wörter mit Dehnungs-h suchen.
+- **Rhythmus klatschen:** Kurze Vokale klatschen, lange Vokale dehnen.
+- **Lauschspiel:** Wörter laut sprechen und Vokallänge bestimmen.
+- **Regelplakat gestalten:** Beispiele mit Bildern.
+
+## Spiele und Methoden
+- **Memory:** Wort und Silbenbild.
+- **Kurz-lang-Sortierspiel:** Wörter sortieren.
+- **Lückentext-Rallye:** Doppelkonsonanten einsetzen.
+- **Wörterdomino:** Wörter mit gleicher Schreibung verbinden.
+- **Würfeln und schreiben:** Würfelzahl bestimmt die Silbenzahl des Wortes.
+
+## Differenzierung
+- **Hilfen:** Regelkarte, Wörterbuch, Silbenmarkierung, Anlauttabelle.
+- **Fördern:** Erst Doppelkonsonanten, später Dehnung.
+- **Fordern:** Ausnahmen, Fremdwörter, Satzdiktate, Wörter mit ck/tz, Rechtschreibgespräch.
+- **Hinweis:** Dialekte beachten; Aussprache variiert regional.
 
 ## Wortschatz
 - Vokal: Selbstlaut
 - Doppelkonsonant: zwei gleiche Mitlaute
 - Dehnungs-h: stummes h nach langem Vokal
+- Vokal: Selbstlaut (a, e, i, o, u)
+- Konsonant: Mitlaut
+- Dehnung: Verlängerung des Vokals
+- Schärfung: Verkürzung des Vokals durch Doppelkonsonanten
 
 ## Bücher und Medien
 - FRESCH-Materialien: Schwingen und Silbentrennung

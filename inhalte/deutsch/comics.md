@@ -26,6 +26,19 @@ Comics lesen und ordnen, Sprechblasen ergänzen, Geschichte in Comic umsetzen od
 
 > Gute Einstiege: kurze Comics mit wenig Text, stumme Bilderbücher, Comic-Apps.
 
+### Comics als Literatur
+Comics und Bilderbücher verbinden **Bild und Text** zu eigenen Erzählformen. Sie fördern **visuelles Lesen**, Interpretation und Erzählverständnis und sprechen viele Kinder an, auch Leseschwächere. Auch Rollenbilder und Figurendarstellungen lassen sich an Comics gut untersuchen.
+
+### Comic-Elemente
+- **Panels** (Bildfelder), **Rinnstein** (Zwischenraum), **Sprechblase**, **Denkblase**, **Erzählkasten (Textkasten)**, **Soundwords** (Onomatopoesie: „Bumm!“, „Klirr!“), **Speedlines**, **Perspektive** und **Farbe** als Stimmungsträger.
+- **Lesen von links nach rechts, oben nach unten** (Manga: von rechts nach links!).
+
+### Bilderbücher
+Bilderbücher erzählen durch **Text und Bild**, manchmal auch **nur durch Bilder** (stumme Bilderbücher). Bild und Text können sich ergänzen, widersprechen oder ironisch kommentieren. Das Betrachten fördert **Genauigkeit, Fantasie und Deutung**.
+
+### Im Unterricht
+Comics lesen, Sprechblasen ergänzen, Comics selbst zeichnen (Storyboard), Comic → Text und Text → Comic, **Medienvergleich** (Buch/Film/Comic), **Rollenbilder reflektieren** („Wer ist stark? Wer rettet wen?“).
+
 ## Typische Fehler
 - Panels werden in falscher Reihenfolge gelesen.
 - Nur der Text wird gelesen, Bildinformationen werden übersehen.
@@ -53,12 +66,37 @@ Was eine Figur sagt, steht in der **Sprechblase**. Was sie denkt, steht in der *
 - **Comic-Werkstatt** mit Vorlagen und Sprechblasen-Stickern.
 - **Stumme Bilderbücher** gemeinsam erzählen.
 - **Comic-Ausstellung** in der Schule.
+- **Comic-Werkstatt mit Vorlagen und Sprechblasen-Stempeln:** Eigene Comics zeichnen.
+- **Stumme Bilderbücher gemeinsam erzählen:** Bilder lesen, Geschichten erfinden.
+- **Comic-Ausstellung in der Schule.**
+- **Comic-Tagebuch:** Einen Tag in vier Panels.
+- **Mangaseite lesen:** Leserichtung erkunden, Unterschiede zu westlichen Comics.
+- **Figuren-Analyse:** Wie sehen Mädchen und Jungen im Comic aus? Was machen sie?
+- **Comic nach Text:** Eine Szene aus einem Buch als Comic zeichnen.
+- **Soundwords sammeln:** Lautmalerei im Comic und in der Umgebung.
+
+## Spiele und Methoden
+- **Sprechblasen-Tausch:** Texte in Sprechblasen austauschen und lustige Wirkung testen.
+- **Comic-Puzzle:** Panels in die richtige Reihenfolge legen.
+- **Fehlende Panels ergänzen.**
+- **Wer sagt das?** Sprechblasen und Figuren zuordnen.
+- **Pantomime-Comic:** Panels nachspielen.
+
+## Differenzierung
+- **Hilfen:** Comic-Vorlagen, Bildkarten, Wortspeicher für Sprechblasen.
+- **Fördern:** Bildgeschichten, kurze Comics, Bilderbücher.
+- **Fordern:** Eigene Comics mit mehreren Seiten, Medienvergleich, Rollenbilder analysieren.
+- **Hinweis:** Comics sind kein „Leseersatz“, sondern ein eigenes Lesemedium.
 
 ## Wortschatz
 - Panel: einzelnes Comicbild
 - Sprechblase: zeigt, was jemand sagt
 - Soundword: Wort für ein Geräusch
 - Bilderbuch: Buch, in dem Bilder mit erzählen
+- Panel: Einzelnes Bild im Comic
+- Sprechblase: Blase mit gesprochenem Text
+- Soundword: Lautmalendes Wort (Peng!)
+- Storyboard: Skizzenfolge einer Geschichte
 
 ## Bücher und Medien
 - *Die Torte ist weg!* (Thé Tjong-Khing) – Bilderbuch ohne Worte

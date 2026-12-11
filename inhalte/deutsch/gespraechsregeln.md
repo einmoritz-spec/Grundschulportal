@@ -26,6 +26,22 @@ In Konflikten helfen Ich-Botschaften: „Ich ärgere mich, wenn du mein Lineal n
 
 > Feedback-Regel: erst etwas Gelungenes nennen, dann einen Tipp geben.
 
+### Gespräche als Lerngegenstand
+Sprechen und Zuhören sind nicht nur Mittel, sondern **eigener Lernbereich**. Kinder lernen, einander zuzuhören, sich zu beteiligen, Beiträge aufzugreifen und Konflikte sprachlich zu lösen. Gesprächsregeln entstehen am wirksamsten **gemeinsam**: Die Klasse sammelt, was ein gutes Gespräch braucht, und hängt die Regeln sichtbar auf.
+
+### Typische Regeln
+Aussprechen lassen, einander anschauen, beim Thema bleiben, sich melden, auf Beiträge eingehen, freundlich bleiben, keine Auslachen oder Abwerten. Besser als Verbote sind **positiv formulierte Regeln** („Ich höre zu, wenn andere sprechen“).
+
+### Gesprächsformen
+- **Erzählkreis:** freier Austausch, jeder kommt dran.
+- **Klassenrat:** Anliegen, Lob, Konflikte, Beschlüsse mit Protokoll.
+- **Partner- und Gruppengespräch:** Austausch zu Aufgaben (Think – Pair – Share).
+- **Diskussion:** Argumente austauschen, Meinungen begründen.
+- **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet.
+
+### Ich-Botschaften und Feedback
+Statt Vorwürfen („Du nervst!“) sagen Kinder, was sie **fühlen und brauchen** („Ich bin verärgert, weil ich nicht ausreden durfte. Ich möchte, dass du mich ausreden lässt.“). Feedback folgt der Reihenfolge: **Positives – Verbesserungsvorschlag**.
+
 ## Typische Fehler
 - Beiträge werden aneinandergereiht, ohne aufeinander einzugehen.
 - Regeln werden genannt, aber nicht eingehalten – sie brauchen ständige Übung und Rückmeldung.
@@ -55,12 +71,38 @@ Sag, was **du** fühlst: „**Ich** bin traurig, weil …“ Das hilft beim Stre
 - **Redestein / Redeball:** Nur wer ihn hält, spricht.
 - **Klassenrat** wöchentlich mit Wandzeitung (Ich lobe …, Ich kritisiere …, Ich wünsche mir …).
 - **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet.
+- **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten.
+- **Redestein oder Redeball:** Nur wer den Gegenstand hat, darf sprechen.
+- **Klassenrat einführen:** Wöchentlich mit Wandzeitung (Ich lobe / Ich kritisiere / Ich wünsche); Rollen (Leitung, Protokoll, Zeitwächter) wechseln.
+- **Streitschlichter:** Kinder ausbilden, die Konflikte in der Pause begleiten.
+- **Gefühlskarten:** Gefühle benennen und passende Ich-Botschaften formulieren.
+- **Rollenspiele:** Schwierige Gesprächssituationen (Entschuldigung, Nein-Sagen, Bitte) spielen.
+- **Meinungslinie:** Kinder stellen sich zu einer Aussage (stimme zu – stimme nicht zu) auf einer Linie auf und begründen.
+- **Fishbowl-Diskussion:** Zu Themen wie Handy in der Schule, Schulhofregeln oder Klassenfahrt.
+
+## Spiele und Methoden
+- **Stille Post:** Wie verändert sich eine Nachricht beim Weitergeben? Was bedeutet das für gutes Zuhören?
+- **Wer hat’s gesagt?** Kinder fassen den vorherigen Beitrag zusammen, bevor sie ihren sagen.
+- **Ja-Nein-Spiel:** Ein Gespräch führen, ohne „ja“ oder „nein“ zu sagen.
+- **Standpunkte wechseln:** Ein Kind vertritt in der Diskussion die Gegenmeinung.
+- **Ampelkarten:** Rot = ich möchte unterbrechen, Gelb = ich habe eine Frage, Grün = ich stimme zu.
+- **Sprechblasen-Würfel:** Ein Würfel mit Satzanfängen („Ich finde, …“, „Mir ist aufgefallen, …“).
+
+## Differenzierung
+- **Hilfen:** Satzanfänge als Karten („Ich möchte …“, „Ich bin nicht einverstanden, weil …“), Bildkarten zu Regeln, kleine Gruppen statt großer Runde.
+- **Fördern:** Zuhören üben mit Partner (Wiederholen, was das Gegenüber gesagt hat), sprechen vor wenigen Kindern.
+- **Fordern:** Moderationsrolle, Diskussionsleitung, Protokoll führen, begründete Stellungnahmen.
+- **Mehrsprachigkeit:** Mehrsprachige Begrüßungen und Regelplakate wertschätzen; Gesprächsanlässe bieten, in denen Kinder sicher beitragen können.
 
 ## Wortschatz
 - Gesprächsregel: Abmachung, wie wir miteinander sprechen
 - Ich-Botschaft: sagen, wie es mir geht, ohne anzuklagen
 - Feedback: Rückmeldung
 - moderieren: ein Gespräch leiten
+- Redestein: Gegenstand, der zum Sprechen berechtigt
+- Argument: Begründung für eine Meinung
+- Protokoll: Schriftliche Zusammenfassung
+- Streitschlichter: Kind, das bei Konflikten vermittelt
 
 ## Bücher und Medien
 - *Das kleine Ich bin ich* (Mira Lobe) – Gesprächsanlass zu Identität

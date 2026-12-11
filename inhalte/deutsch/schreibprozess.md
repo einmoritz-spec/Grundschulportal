@@ -24,6 +24,18 @@ Kriterien sollten vorher feststehen und zum Text passen (bei einer Erzählung z.
 
 > Überarbeiten ist kein Strafarbeit, sondern was echte Autorinnen und Autoren auch tun.
 
+### Schreiben als Prozess
+Gutes Schreiben entsteht in Phasen: **Planen** (Ideen sammeln, Thema wählen), **Entwerfen** (ersten Text aufschreiben), **Überarbeiten** (Inhalt, Aufbau, Sprache verbessern), **Korrigieren** (Rechtschreibung, Zeichensetzung), **Veröffentlichen** (Reinschrift, Vorlesen, Ausstellen). Kinder erleben, dass Texte **wachsen** und verbessert werden dürfen.
+
+### Schreibkonferenz und Textlupe
+In der **Schreibkonferenz** lesen Kinder ihren Text vor, andere geben Rückmeldung: Was gefällt mir? Was habe ich nicht verstanden? Was könnte der Autor ändern? Die **Textlupe** prüft einzelne Kriterien (Anfang, Spannung, Satzanfänge, wörtliche Rede). So lernen Kinder, **Texte kritisch und freundlich** zu beurteilen.
+
+### Kriterien
+Für Texte gelten klare Kriterien: Inhalt (roter Faden), Aufbau (Anfang, Mitte, Schluss), Sprache (abwechslungsreiche Wörter, passende Zeit), Rechtschreibung, Form (Überschrift, Absätze). Kriterienlisten helfen beim Überarbeiten und Bewerten.
+
+### Motivation
+Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Briefe, Blogs. Wertschätzung und echter Anlass sind wichtiger als Perfektion.
+
 ## Typische Fehler
 - Ohne Planung losschreiben – der Text verliert den roten Faden.
 - Überarbeiten bedeutet nur Rechtschreibfehler verbessern.
@@ -52,12 +64,37 @@ Echte Schriftsteller überarbeiten ihre Texte auch oft!
 - **Autorenstuhl:** Ein besonderer Stuhl, auf dem fertige Texte vorgelesen werden.
 - **Schreibkonferenz-Karten** mit Satzanfängen („Mir gefällt …“, „Ich wünsche mir …“).
 - **Klassenbuch** mit Texten aller Kinder.
+- **Autorenstuhl:** Ein besonderer Stuhl, auf dem Kinder ihre Texte vorlesen.
+- **Schreibkonferenz-Karten:** Mit Satzanfängen („Mir gefällt, dass …“, „Ich verstehe nicht, …“).
+- **Klassenbuch mit Texten aller Kinder:** Gemeinsame Sammlung.
+- **Textlupe:** Mit Farben Anfänge, wörtliche Rede, Verben markieren.
+- **Schreibplan:** Ideen sammeln mit Mindmap oder Cluster.
+- **Überarbeiten mit Schere und Kleber:** Textteile umstellen.
+- **Textausstellung:** Eine Galerie mit Texten und Bildern.
+- **Veröffentlichung:** Klassenzeitung, Schulhomepage, Bücherei.
+
+## Spiele und Methoden
+- **Schreibwürfel:** Würfel mit Wörtern, Orten, Figuren als Impuls.
+- **Textdetektive:** Fehler in einem Text finden.
+- **Zwei Minuten Blitzschreiben:** Ohne Absetzen schreiben.
+- **Gemeinsame Geschichte:** Jeder schreibt einen Satz, gibt weiter.
+- **Wortbilder:** Aus einem Wort viele Ideen sammeln.
+
+## Differenzierung
+- **Hilfen:** Satzanfänge, Wortspeicher, Bildkarten, Schreibpläne, Diktier-Möglichkeit.
+- **Fördern:** Kurze Texte, Partnerarbeit, Rückmeldung nur zu einem Kriterium.
+- **Fordern:** Längere Texte, Perspektivwechsel, stilistische Mittel, Lektorat für Mitschüler.
+- **Hinweis:** Rechtschreibfehler beim Entwurf nicht überbetonen; zuerst Inhalt, später Korrektur.
 
 ## Wortschatz
 - Entwurf: erste Fassung eines Textes
 - überarbeiten: einen Text verbessern
 - Schreibkonferenz: Kinder besprechen gemeinsam einen Text
 - Reinschrift: sauber abgeschriebene Endfassung
+- Entwurf: Erste Fassung eines Textes
+- Textlupe: Prüfen nach Kriterien
+- überarbeiten: Text verbessern
+- Reinschrift: Saubere Endfassung
 
 ## Bücher und Medien
 - Grundschulverband: Materialien „Schreiben im Prozess“

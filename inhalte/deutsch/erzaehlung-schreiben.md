@@ -24,6 +24,18 @@ Erzählungen sind die häufigste Textsorte im Grundschulunterricht. Kinder schre
 
 > Eine passende Überschrift verrät nicht das Ende.
 
+### Aufbau einer Erzählung
+Eine Erzählung hat **Einleitung** (Wer? Wo? Wann?), **Hauptteil** mit **Höhepunkt** (Problem, Spannung) und **Schluss** (Lösung, Ausklang). Die **Spannungskurve** zeigt, wie die Spannung steigt und nach dem Höhepunkt wieder fällt. Kinder lernen, an der richtigen Stelle auszuführen und zu raffen.
+
+### Sprachliche Mittel
+Treffende **Verben** (flüstern, schleichen, stürmen), **Adjektive**, **wörtliche Rede** mit Redebegleitsätzen, **Vergleiche**, abwechslungsreiche **Satzanfänge**. Erzählt wird meist im **Präteritum** („Er ging, sie sah“). Ich-Erzählungen und Fantasiegeschichten erlauben unterschiedliche Perspektiven.
+
+### Schreibanlässe
+Bildergeschichten, Reizwörter, Geschichtenwürfel, Erlebnisse, Fortsetzungen, Märchenabwandlungen, Geschichten mit vorgegebenem Anfang. Gemeinsame Wortspeicher und Schreibkonferenzen unterstützen.
+
+### Gütekriterien
+Roter Faden, Zusammenhang, Spannung, **Show, don’t tell** (Gefühle zeigen: „Ihre Knie zitterten.“ statt „Sie hatte Angst.“), passende Überschrift.
+
 ## Typische Fehler
 - Der Höhepunkt fehlt oder kommt zu schnell.
 - Zeitform wechselt zwischen Präsens und Präteritum.
@@ -52,12 +64,37 @@ Lass deine Figuren **sprechen**: „Hilfe!“, rief Lea. So wird deine Geschicht
 - **Spannungskurve** an der Tafel: Wo ist der Höhepunkt?
 - **Geschichtenwürfel** und Reizwortkarten.
 - **Wortschatzkisten** für Verben, Adjektive und Gefühlswörter.
+- **Spannungskurve an der Tafel:** Gemeinsam eine Geschichte zeichnen und markieren.
+- **Geschichtenwürfel und Reizwortkarten:** Drei Wörter, die in der Geschichte vorkommen müssen.
+- **Wortschatzkisten:** Verben, Adjektive und Gefühle sammeln.
+- **Bildergeschichten:** Mit Bildfolgen Geschichten schreiben (z. B. e.o. plauen).
+- **Märchenabwandlung:** Rotkäppchen im Weltall, Hänsel und Gretel heute.
+- **Erzählanfänge:** Kinder schreiben die Geschichte fort.
+- **Geschichten verändern:** Aus Ich-Erzählung Er-Erzählung machen.
+- **Geschichtenwerkstatt:** Stationen mit Orten, Figuren, Problemen, Lösungen.
+
+## Spiele und Methoden
+- **Geschichtenbaukasten:** Karten für Figur, Ort, Problem, Lösung; zufällig ziehen.
+- **Satzanfangskette:** Jeder schreibt einen Satz mit anderem Anfang.
+- **Gefühlswörter-Bingo:** Gefühlswörter sammeln und einbauen.
+- **Wortspiele:** Eine Geschichte mit vorgegebenen Buchstaben.
+- **Zeitmaschine:** Eine Geschichte in anderer Zeit (Steinzeit, Zukunft) erzählen.
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Satzbausteine, Wortspeicher, Erzählschablone (Einleitung – Hauptteil – Schluss).
+- **Fördern:** Kurze Erzählungen mit klarem Bild, Satzanfänge vorgeben, mündlich vorbereiten.
+- **Fordern:** Wörtliche Rede, Perspektivwechsel, Spannungsaufbau, Überschriften variieren.
+- **Hinweis:** Kinder mit Schreibhemmungen zunächst mündlich erzählen lassen oder Diktierfunktion nutzen.
 
 ## Wortschatz
 - Einleitung: Anfang einer Geschichte
 - Höhepunkt: spannendste Stelle
 - Präteritum: Vergangenheitsform zum Erzählen
 - wörtliche Rede: was eine Figur genau sagt
+- Spannungskurve: Verlauf der Spannung in einer Geschichte
+- Redebegleitsatz: Satz, der sagt, wer spricht („sagte Anna“)
+- Präteritum: Vergangenheitsform (ging, sah)
+- Perspektive: Blickwinkel des Erzählers
 
 ## Bücher und Medien
 - *Das Sams* (Paul Maar) – Fantasie als Schreibanlass

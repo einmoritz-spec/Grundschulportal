@@ -22,6 +22,22 @@ Die Schreibung der s-Laute folgt klaren Regeln:
 
 > In der Schweiz wird kein ß verwendet – dort schreibt man immer ss.
 
+### s, ss, ß
+Das Deutsche kennt **stimmhaftes s** (Rose, summen) und **stimmloses s** (Haus, Fuß, Gras). Geschrieben wird s, ss oder ß:
+- **s:** stimmhaft vor Vokal (Rose, Hase) oder im Wortstamm (Haus – Häuser).
+- **ss:** nach **kurzem** Vokal (Wasser, essen, Fluss).
+- **ß:** nach **langem** Vokal und Zwielaut (Fuß, Straße, groß, Maß, heiß).
+Die Verlängerung hilft: Haus → Häuser (s), Fluss → Flüsse (ss), Fuß → Füße (ß).
+
+### Wechsel im Wortstamm
+Der Laut kann im Wortstamm wechseln: **lesen – las**, **essen – aß**, **fließen – floss**. Die Schreibung richtet sich nach Vokallänge: lang (aß – ß), kurz (floss – ss).
+
+### das oder dass?
+**das** (Artikel, Pronomen): ersetzbar durch **dieses/welches/jenes**. **dass** (Konjunktion, leitet Nebensatz ein): nicht ersetzbar, steht nach Verben wie wissen, glauben, sagen. Hilfreich: **Ersatzprobe** („dieses/welches“ passt – das, sonst dass).
+
+### In der Schweiz
+Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt man immer ss. In Deutschland gilt die Regel mit ß. Das ist ein guter Anlass, über **Sprachunterschiede** zu sprechen.
+
 ## Typische Fehler
 - *Strasse, Fuss* – ß nach langem Vokal vergessen.
 - *Waßer* – ß nach kurzem Vokal.
@@ -52,11 +68,36 @@ Die Schreibung der s-Laute folgt klaren Regeln:
 - **s-Laut-Ampel:** Wörter nach Klang sortieren.
 - **Summ-Zisch-Spiel:** Kinder summen oder zischen beim Hören.
 - **das/dass-Ersatzprobe** als Detektivkarte.
+- **s-Laut-Ampel:** Wörter in Gruppen s, ss, ß sortieren.
+- **Summ-Zisch-Spiel:** Hören, ob s summt oder zischt.
+- **das/dass-Ersatzprobe:** Detektivkarte mit „dieses/welches“.
+- **Verlängern und prüfen:** Wörter in Mehrzahl setzen.
+- **Wortfamilien:** Wasser, wässern, Wässerchen; groß, größer, Größe.
+- **Schreibrätsel:** Lückentexte mit s, ss, ß.
+- **Wortlisten:** Wörter mit ß sammeln und Merkregeln finden.
+- **Schweizer Rechtschreibung:** Unterschiede kennenlernen.
+
+## Spiele und Methoden
+- **s-Laut-Memory:** Wort und Laut.
+- **Satzbau-Spiel:** Sätze mit das und dass bilden.
+- **Ersatzprobe-Duell:** Wer findet zuerst die richtige Schreibung?
+- **Lautjagd:** Texte nach s-Lauten durchsuchen.
+- **Bingo mit s-Wörtern.**
+
+## Differenzierung
+- **Hilfen:** Regelkarte, Ersatzprobe auf Karte, Beispiele mit Verlängerung.
+- **Fördern:** Erst s/ss/ß nach Vokallänge, später das/dass.
+- **Fordern:** Ausnahmen, Fremdwörter, Texte mit das/dass schreiben.
+- **Hinweis:** Rechtschreibregeln mit eigenen Fehlern verknüpfen.
 
 ## Wortschatz
 - stimmhaft: summend, die Stimme schwingt
 - stimmlos: zischend
 - ß (Eszett): scharfes s
+- stimmhaft: Laut mit Summen
+- stimmlos: Laut ohne Summen
+- Konjunktion: Bindewort
+- Ersatzprobe: Probe mit Ersatzwort
 
 ## Bücher und Medien
 - ANTON-App: s-Laute

@@ -25,6 +25,18 @@ Treffende Adjektive machen Beschreibungen und Erzählungen anschaulich. Wortfeld
 
 > Nicht jedes Adjektiv lässt sich steigern: *tot, schwanger, rund* (eigentlich).
 
+### Adjektive beschreiben
+Adjektive (Wiewörter, Eigenschaftswörter) sagen, **wie etwas ist**: groß, rot, freundlich, kalt. Sie werden **kleingeschrieben**, **gesteigert** (Positiv, Komparativ, Superlativ) und **dekliniert** (ein großer Hund, einem großen Hund).
+
+### Steigerung
+**Grundstufe** (schnell), **Höherstufe** (schneller), **Höchststufe** (am schnellsten). Unregelmäßig: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten. **Umlaute** (groß – größer – am größten). Nicht alle Adjektive lassen sich steigern (tot, schwanger, einzig).
+
+### Adjektive beim Schreiben
+Treffende Adjektive machen Beschreibungen **genau** und Geschichten **lebendig**. Aber: **Nicht zu viele**, sondern **passende**. **Wortfelder** (schön – hübsch, prächtig, reizend; kalt – eisig, kühl, frostig) bereichern Sprache.
+
+### Adjektive und Vergleich
+Mit **wie** (so groß wie) und **als** (größer als) werden Vergleiche gebildet. Dichterische Vergleiche („schnell wie der Blitz“) fördern Kreativität.
+
 ## Typische Fehler
 - *größer wie* statt *größer als*.
 - *am besten* falsch gebildet (*am gutesten*).
@@ -53,10 +65,35 @@ Du kannst sie **steigern**: schnell – schneller – am schnellsten.
 - **Adjektiv-Fühlkiste:** Gegenstände ertasten und beschreiben.
 - **Steigerungs-Treppe** mit Wortkarten.
 - **Elfchen** mit vielen Adjektiven.
+- **Adjektiv-Fühlkiste:** Gegenstände fühlen und beschreiben (rau, weich, spitz).
+- **Steigerungs-Treppe mit Wortkarten:** Stufen von Positiv bis Superlativ.
+- **Elfchen mit vielen Adjektiven.**
+- **Adjektiv-Sammlung für Gefühle:** Wortfeld Freude, Angst, Wut.
+- **Gegenteile-Memory:** groß – klein, warm – kalt.
+- **Wetterbericht:** Adjektive zum Wetter sammeln.
+- **Personenbeschreibungen:** Adjektive für Aussehen und Charakter.
+- **Tiervergleiche:** „So stark wie ein Bär.“
+
+## Spiele und Methoden
+- **Gegenteile-Spiel:** Ein Kind nennt ein Adjektiv, das andere das Gegenteil.
+- **Steigern-Staffel:** Gruppen steigern Adjektive.
+- **Adjektiv-Pantomime:** Eigenschaften zeigen.
+- **Wortfeld-Bingo.**
+- **Raten:** „Ich bin rund, rot und lecker.“
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Wortschatzlisten, Steigerungstabellen.
+- **Fördern:** Gegensatzpaare, einfache Steigerung, Beschreiben mit Bild.
+- **Fordern:** Unregelmäßige Steigerung, Deklination, Wortfelder, Vergleichssätze.
+- **Hinweis:** Bei Deutsch als Zweitsprache auf Endungen (-er, -e, -es) achten.
 
 ## Wortschatz
 - Adjektiv: Wiewort, Eigenschaftswort
 - steigern: Vergleichsstufen bilden
+- Wortfeld: Wörter mit ähnlicher Bedeutung
+- Adjektiv: Eigenschaftswort
+- Komparativ: Höherstufe (größer)
+- Superlativ: Höchststufe (am größten)
 - Wortfeld: Wörter mit ähnlicher Bedeutung
 
 ## Bücher und Medien

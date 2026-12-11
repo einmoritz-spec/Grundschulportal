@@ -23,6 +23,24 @@ Szenisches Spiel ist eine Methode, um literarische Texte zu erschließen: Welche
 
 > Begriffe: **Kulisse** (Hintergrund), **Requisit** (Gegenstand im Spiel), **Regieanweisung** (steht in Klammern im Text).
 
+### Spielen, um zu verstehen
+Szenisches Spiel verbindet **Sprache, Körper und Fantasie**. Kinder erproben Rollen, spüren Gefühle, verstehen Texte besser und üben Sprechen vor anderen. Es ist eine Form des handelnden Lernens, die alle Kinder einbezieht – auch jene, die sonst wenig sprechen.
+
+### Formen
+- **Pantomime:** ohne Worte, mit Körper und Mimik.
+- **Standbilder:** Szenen „einfrieren“.
+- **Stegreifspiel (Improvisation):** frei spielen.
+- **Rollenspiel:** Situationen aus dem Alltag.
+- **Theaterstück:** geprobtes Spiel mit Text.
+- **Puppen- und Schattentheater:** auch für schüchterne Kinder gut.
+- **Hörspiel und Sprechchor:** Stimme ohne Bühne.
+
+### Bezug zu Texten
+Märchen, Gedichte, Bilderbücher und Fabeln lassen sich **szenisch erschließen**: Welche Gefühle hat die Figur? Was denkt sie? Wie bewegt sie sich? So wird Textverständnis **erlebt** statt abgefragt.
+
+### Sicherer Rahmen
+Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwärmspiele, Rollenwechsel. Auch **Beobachtung** und **Feedback** (Was hat mir gefallen?) sind Teil des Lernens.
+
 ## Typische Fehler
 - Mit dem Rücken zum Publikum spielen.
 - Zu leise sprechen.
@@ -49,12 +67,38 @@ Beim **Standbild** frierst du ein – wie auf einem Foto!
 - **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab.
 - **Märchen-Theater** zum Schulfest.
 - **Hörspiel-Variante** mit Geräuschen.
+- **Aufwärmspiele:** Raumlauf, Spiegeln, Bewegungsgeschichten.
+- **Märchen-Theater zum Schulfest:** Gemeinsam ein Märchen einstudieren, Kostüme und Kulissen bauen.
+- **Standbilder bauen:** Szenen aus Geschichten als Bilder darstellen und mit Gedanken versehen.
+- **Hörspiel-Variante:** Statt Bühne ein Hörspiel mit Geräuschen.
+- **Handpuppen und Schattentheater:** Figuren bauen, kleine Szenen spielen.
+- **Heißer Stuhl:** Ein Kind sitzt in der Rolle einer Figur und beantwortet Fragen der Klasse.
+- **Rollenkarten:** Alltagssituationen (Einkauf, Streit, Arztbesuch) spielen.
+- **Theaterbesuch:** Kindertheater erleben und anschließend darüber sprechen.
+
+## Spiele und Methoden
+- **Spiegelspiel:** Ein Kind führt, das andere folgt wie ein Spiegel.
+- **Raumlauf:** Gehen in verschiedenen Stimmungen (müde, fröhlich, ängstlich).
+- **Pantomime-Raten:** Tätigkeiten vorspielen.
+- **Zip-Zap:** Konzentrations- und Reaktionsspiel.
+- **Emotionsstatuen:** Gefühle als Standbild darstellen.
+- **Gruppenbild:** In 10 Sekunden ein Bild aus Körpern bauen (Schiff, Haus, Baum).
+
+## Differenzierung
+- **Hilfen:** Rollenkarten mit Text, Souffleur, Bildvorlagen, Rollen mit wenig Text.
+- **Fördern:** Pantomime und Chorsprechen vor Einzelauftritten.
+- **Fordern:** Eigene Szenen schreiben, Regie führen, Sprechweisen variieren, Stimmung durch Licht und Musik gestalten.
+- **Hinweis:** Zurückhaltende Kinder nicht drängen; Aufgaben im Hintergrund (Kulissen, Technik) sind ebenso wichtig.
 
 ## Wortschatz
 - Rolle: Figur, die man spielt
 - Kulisse: Hintergrund auf der Bühne
 - Requisit: Gegenstand, der im Spiel benutzt wird
 - Regieanweisung: Hinweis, wie gespielt werden soll
+- Standbild: Eingefrorene Szene
+- Improvisation: Spiel ohne festen Text
+- Mimik: Gesichtsausdruck
+- Gestik: Bewegungen der Hände und Arme
 
 ## Bücher und Medien
 - *Die Konferenz der Tiere* (Erich Kästner) – szenisch umsetzbar

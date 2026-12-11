@@ -27,6 +27,18 @@ Was jemand **wörtlich** sagt, steht in **Redezeichen** („…“). Der **Begle
 
 > Im Deutschen beginnen die Redezeichen unten („) und enden oben (“).
 
+### Satzzeichen gliedern Texte
+Satzzeichen zeigen, wo ein Satz endet, welche Satzart vorliegt (Aussage, Frage, Aufforderung) und wann jemand spricht. Sie sind **Lesehilfen**: Wer vorliest, braucht Punkt, Frage- und Ausrufezeichen, Komma.
+
+### Satzschlusszeichen
+Punkt (Aussage), Fragezeichen (Frage), Ausrufezeichen (Aufforderung, Ausruf). Nach dem Satzzeichen beginnt der nächste Satz mit einem **Großbuchstaben**.
+
+### Komma (Grundschule)
+Das Komma steht bei **Aufzählungen** („Ich esse Äpfel, Birnen und Pflaumen.“), vor **aber, sondern, denn**, bei **Nebensätzen** (dass, weil, wenn, als, ob) und in **Anrede und Ausruf**. In der Grundschule steht das Verständnis von Aufzählung und Nebensatz im Vordergrund.
+
+### Wörtliche Rede
+Die **Redezeichen** („…“) schließen das Gesprochene ein. Der **Begleitsatz** sagt, wer spricht. Beispiele: „Komm her!“, rief Anna. – Anna rief: „Komm her!“ – „Ich komme“, sagte Ben, „sofort.“ Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **Comics** (Sprechblasen → Text) gut geübt.
+
 ## Typische Fehler
 - Satzschlusszeichen fehlen, Texte werden zu „Bandwurmsätzen“.
 - Redezeichen beide oben.
@@ -55,12 +67,37 @@ Wenn jemand spricht, setzt du die Worte in **Redezeichen**: Mia ruft: **„**Hal
 - **Satzzeichen-Theater:** Kinder sind Satzzeichen und stellen sich in den Satz.
 - **Comic → Text:** Sprechblasen in wörtliche Rede umschreiben.
 - **Vorlesen mit Satzzeichen:** Stimme hebt sich beim Fragezeichen.
+- **Satzzeichen-Theater:** Kinder sprechen Sätze und führen Satzzeichen als Gesten ein.
+- **Comic → Text:** Sprechblasen in wörtliche Rede umschreiben.
+- **Vorlesen mit Satzzeichen:** Lesen mit Pausen und Betonung.
+- **Satzzeichen-Detektive:** Texte ohne Zeichen ergänzen.
+- **Satzzeichen-Plakat:** Zeichen, Namen, Beispiele.
+- **Textlupe:** Satzzeichen in eigenen Texten prüfen.
+- **Punkt-und-Komma-Spiel:** Die Bedeutung ändert sich („Komm, wir essen, Oma.“).
+- **Wörtliche Rede im Märchen:** Märchen aus dem Buch als Dialog umschreiben.
+
+## Spiele und Methoden
+- **Satzzeichen-Würfel:** Würfel mit Zeichen, Sätze bilden.
+- **Satzzeichen-Bingo:** Karten mit Sätzen und Zeichen.
+- **Rote Karten:** Falsche Zeichensetzung markieren.
+- **Wörtliche-Rede-Theater:** Dialoge aufschreiben und vorspielen.
+- **Satzzeichen-Puzzle:** Sätze und Zeichen ordnen.
+
+## Differenzierung
+- **Hilfen:** Satzzeichenkarte, Beispielsätze mit Farben, Pfeile für Redezeichen.
+- **Fördern:** Erst Punkt, Fragezeichen, Ausrufezeichen; dann Komma bei Aufzählungen.
+- **Fordern:** Nebensatzkommas, Kommas bei Anrede, Redebegleitsätze nachgestellt.
+- **Hinweis:** Wörtliche Rede im Alltag (Bücher) entdecken.
 
 ## Wortschatz
 - Satzzeichen: Zeichen, die Sätze gliedern
 - wörtliche Rede: genau, was jemand sagt
 - Begleitsatz: sagt, wer spricht
 - Redezeichen: Anführungszeichen „ “
+- Satzschlusszeichen: Zeichen am Satzende
+- Redezeichen: Anführungszeichen
+- Begleitsatz: Satz, der sagt, wer spricht
+- Aufzählung: Mehrere Dinge nebeneinander
 
 ## Bücher und Medien
 - Comics (z. B. *Tim und Struppi*) als Material zum Umschreiben

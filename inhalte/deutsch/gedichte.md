@@ -27,6 +27,18 @@ Gedichte werden auswendig gelernt und vorgetragen – mit Pausen, Betonung und A
 
 > Nicht jedes Gedicht reimt sich!
 
+### Gedichte hören, lesen, sprechen
+Gedichte sind **Sprache in verdichteter Form**: Rhythmus, Reim, Klang und Bilder. Kinder erleben sie über **Sprechen, Bewegen und Auswendiglernen** und lernen dabei Sprachgefühl, Wortschatz und Ausdruck. Viele Gedichte eignen sich für **Vortrag**, **Chorsprechen** und **szenisches Spiel**.
+
+### Fachbegriffe
+**Vers** (Zeile), **Strophe** (Abschnitt), **Reim** (Gleichklang am Ende), **Reimschema** (Paarreim aabb, Kreuzreim abab, umarmender Reim abba), **Rhythmus** (Betonungsmuster), **Metapher/Vergleich** als Ausblick. Sie werden handelnd entdeckt, nicht nur benannt.
+
+### Formen
+Reimgedichte, Kinderreime, Abzählreime, Zungenbrecher, **Naturgedichte**, **Gedichte aus der Klassenstufe** (Jahreszeiten, Tiere), **Elfchen, Haiku, Akrostichon** (kreatives Schreiben), **Gedichte aus anderen Sprachen**.
+
+### Vortragen und Gestalten
+Vortragsweise: Betonen, Pausen, Lautstärke, Tempo. **Gedichtvortrag** mit Kerze und Lesepult; **Chorsprechen** mit verteilten Zeilen; Bewegung zu Versen; Gedicht **illustrieren**. Auswendiglernen geht leichter in **kleinen Schritten** und mit Hilfsmitteln (Bilder, Gesten).
+
 ## Typische Fehler
 - Augenreime werden für Reime gehalten (*Mond – Sohn*? nur ähnlich).
 - Vers und Strophe werden verwechselt.
@@ -55,12 +67,37 @@ Eine Zeile im Gedicht heißt **Vers**. Mehrere Verse bilden eine **Strophe**.
 - **Gedichte-Ausstellung** mit Bildern.
 - **Gedichtvortrag** mit Kerze und Lesepult.
 - **Reimmaschine:** Wörterkarten reimen.
+- **Gedichte-Ausstellung mit Bildern:** Gedichte schön schreiben und illustrieren.
+- **Gedichtvortrag mit Kerze und Lesepult:** Besondere Atmosphäre.
+- **Reimmaschine:** Wörter und Reimwörter sammeln.
+- **Gedicht-Tagebuch:** Lieblingsgedichte und eigene sammeln.
+- **Gedichtwerkstatt:** Gedichte verändern, ergänzen, umdichten.
+- **Gedichte vertonen:** Mit Instrumenten und Klängen.
+- **Auswendiglernen:** Mit Gesten, Bildern, Zeilenkarten.
+- **Gedichtekoffer:** Gedichte zu Jahreszeiten und Themen.
+
+## Spiele und Methoden
+- **Reimspiele:** Wer findet das passende Reimwort?
+- **Lückengedichte:** Reimwort fehlt, Kinder ergänzen.
+- **Gedichte-Puzzle:** Verse in die richtige Reihenfolge bringen.
+- **Rhythmus klatschen:** Gedichte rhythmisch sprechen.
+- **Gedichte raten:** Titel aus Bildern erschließen.
+
+## Differenzierung
+- **Hilfen:** Gedichte mit Bildern, Zeilenkarten, Hörfassungen.
+- **Fördern:** Kurze Reime, Chorsprechen, Gedichte mit Bewegung.
+- **Fordern:** Längere Gedichte, Betonung, eigene Gedichte, Reimschemata erkennen.
+- **Hinweis:** Auswendiglernen ohne Zwang; Alternative: Gedicht vorlesen.
 
 ## Wortschatz
 - Vers: Zeile in einem Gedicht
 - Strophe: Abschnitt aus mehreren Versen
 - Reim: gleicher Klang am Wortende
 - Reimschema: Muster der Reime
+- Vers: Zeile im Gedicht
+- Strophe: Abschnitt mit mehreren Versen
+- Reimschema: Reihenfolge der Reime
+- Rhythmus: Wechsel von betonten und unbetonten Silben
 
 ## Bücher und Medien
 - *Überall und neben dir* (Hrsg. Hans-Joachim Gelberg)

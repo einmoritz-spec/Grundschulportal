@@ -24,6 +24,21 @@ Häufige Wörter (*und, der, ist, ich*) sollen schnell und ohne Erlesen erkannt 
 
 > Lautes, wiederholtes Lesen kurzer Texte ist für Leseanfänger besonders wirksam.
 
+### Vom Buchstaben zum Text
+Lesen lernen braucht **Dekodieren** (Buchstaben in Laute übersetzen), **Verschleifen** (zu Silben und Wörtern verbinden), **automatisiertes Erkennen** häufiger Wörter (**Sichtwortschatz**) und **Sinn entnehmen**. Silben sind die **Leseeinheiten**: Wer in Silben liest (Ba-na-ne), liest schneller und sicherer.
+
+### Phasen
+- **Logografisches Lesen:** Wörter als Bild (Logos).
+- **Alphabetisches Lesen:** Laut für Laut.
+- **Orthografisches Lesen:** Silben, Morpheme, Wortbausteine.
+Kinder durchlaufen sie unterschiedlich schnell. Entscheidend sind **Übung, Zeit und Freude**.
+
+### Leseförderung
+Lesen entsteht durch **Lesen**: täglich lesen, laut und leise, mit Partnern, mit Büchern im eigenen Niveau. **Lautleseverfahren** (Lesetandem, Wiederholtes Lesen) fördern Flüssigkeit. Vorlesen weckt Interesse und Wortschatz.
+
+### Frühe Hinweise auf Schwierigkeiten
+Wenn Kinder nach mehreren Monaten **sehr langsam** lesen, Buchstaben verwechseln oder Wörter raten, sollte frühzeitig Diagnostik und Förderung erfolgen, auch in Kooperation mit Eltern, Förderlehrkräften und Beratungsstellen.
+
 ## Typische Fehler
 - Buchstaben werden einzeln benannt, aber nicht zusammengeschleift.
 - Raten nach dem Anfangsbuchstaben.
@@ -53,11 +68,37 @@ Lies das Wort dann noch einmal **ganz** – verstehst du es?
 - **Lesehaus** mit Lesekarten in Stufen.
 - **Lesepaten** aus höheren Klassen.
 - **Lese-Mal-Blätter.**
+- **Silbenteppich:** Silben auf einem Teppich, Kinder hüpfen und lesen Wörter.
+- **Lesehaus mit Lesekarten in Stufen:** Karten für verschiedene Niveaus.
+- **Lesepaten aus höheren Klassen:** Regelmäßig mit jüngeren Kindern lesen.
+- **Lese-Mal-Blätter:** Text lesen, Bild malen.
+- **Lesekiste:** Gegenstände zu Wörtern zuordnen.
+- **Leseecke:** Bequem, mit vielen Büchern (Bilderbücher, Leichtleser, Comics).
+- **Vorlesetag:** Bekannte Personen kommen und lesen vor.
+- **Lesetagebuch:** Gelesene Seiten notieren, Lieblingssätze sammeln.
+
+## Spiele und Methoden
+- **Silbendomino:** Silben zu Wörtern verbinden.
+- **Leseraupe:** Wörter lesen und aufkleben.
+- **Wortbahnhof:** Wörter auf Zugkarten lesen.
+- **Blitzlesen:** Wortkarten kurz zeigen, Kinder lesen.
+- **Leserennen:** Wer liest die meisten Wörter richtig?
+- **Lesedetektive:** Im Raum versteckte Wörter lesen.
+
+## Differenzierung
+- **Hilfen:** Silbenfarben, Leselineal, Bildwörter, Lesetandem.
+- **Fördern:** Silbentraining, tägliches Lesen mit Erwachsenem, Texte auf passendem Niveau.
+- **Fordern:** Längere Texte, Bücher, Rätseltexte, Vorlesen vor anderen.
+- **Hinweis:** Leseförderung beginnt zu Hause; Eltern informieren und einbinden.
 
 ## Wortschatz
 - Silbe: Sprecheinheit eines Wortes
 - zusammenschleifen: Laute verbinden
 - Sichtwort: Wort, das man sofort erkennt
+- Silbe: Leseeinheit
+- Sichtwort: Wort, das man sofort erkennt
+- verschleifen: Laute zu Wörtern verbinden
+- Lesefluss: Zügiges, sinnvolles Lesen
 
 ## Bücher und Medien
 - Erstlesebücher mit Silbenfärbung (z. B. Reihen „Lesemaus“, „Leselöwen“, „Leserabe“)

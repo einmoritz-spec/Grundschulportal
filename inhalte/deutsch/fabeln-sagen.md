@@ -21,6 +21,22 @@ Sagen beziehen sich auf **reale Orte, Personen oder Naturerscheinungen** und ent
 
 > Fabel = Tiere + Lehre; Sage = wahrer Kern + bestimmter Ort; Märchen = Zauber + irgendwo, irgendwann.
 
+### Fabeln
+Fabeln sind **kurze Tiergeschichten** mit einer **Lehre**: Die Tiere verhalten sich wie Menschen (Fuchs = schlau, Rabe = eitel, Löwe = mächtig). Bekannte Fabeln: *Der Fuchs und der Rabe*, *Der Hase und der Igel*, *Der Wolf und das Lamm*. Autoren: Äsop, Jean de La Fontaine, Gotthold Ephraim Lessing. Fabeln regen an, über **Gerechtigkeit und Verhalten** nachzudenken.
+
+### Sagen
+Sagen sind **mündlich überlieferte Erzählungen** über Orte, Personen, Burgen, Naturerscheinungen oder Ereignisse. Sie haben oft einen **wahren Kern** (Ort, Person), sind aber ausgeschmückt. Beispiele aus Deutschland: *Die Loreley*, *Der Rattenfänger von Hameln*, *Dr. Faust*, *Die Heinzelmännchen von Köln*. Regionale Sagen verbinden **Heimat und Geschichte**.
+
+### Unterschiede
+| Fabel | Sage | Märchen |
+|---|---|---|
+| Tiere handeln wie Menschen | Menschen, Orte, Ereignisse | Zauber, Feen, Helden |
+| Lehre am Ende | Erklärung eines Ortes oder Ereignisses | gerechter Schluss |
+| meist kurz | mit wahrem Kern | unbestimmter Ort |
+
+### Methoden
+Fabeln szenisch spielen, Lehren formulieren, **Tiereigenschaften** sammeln, Sagen am Ort erkunden (Burg, Brunnen, Felsen), Sagenwanderung, Sagenbuch der Region erstellen.
+
 ## Typische Fehler
 - Die Lehre wird nacherzählt statt verallgemeinert.
 - Fabel, Märchen und Sage werden verwechselt.
@@ -48,11 +64,36 @@ Eine **Sage** erzählt von einem echten Ort – vielleicht sogar in deiner Nähe
 - **Fabel-Tierkartei** mit Eigenschaften.
 - **Sagenwanderung** zu einem Ort aus der Region.
 - **Lehren-Memory:** Fabel und Lehre zuordnen.
+- **Fabel-Tierkartei mit Eigenschaften:** Welches Tier steht für welche Eigenschaft?
+- **Sagenwanderung zu einem Ort aus der Region:** Gemeinsam hingehen und die Sage erzählen.
+- **Lehren-Memory:** Fabel und Lehre zuordnen.
+- **Fabeln spielen:** Szenisch mit Masken und Kostümen.
+- **Fabel umschreiben:** Mit anderen Tieren oder heutigen Situationen.
+- **Sagenbuch der Region:** Kinder sammeln Sagen von Eltern und Großeltern.
+- **Sagen illustrieren:** Plakate und Bilder.
+- **Vergleich Fabel – Märchen – Sage:** Merkmale in einer Tabelle sammeln.
+
+## Spiele und Methoden
+- **Wer bin ich?** Tiere raten (aus Eigenschaften).
+- **Fabel-Puzzle:** Abschnitte ordnen.
+- **Lehren-Würfel:** Würfelwurf bestimmt eine Lehre, Kinder erfinden dazu eine Fabel.
+- **Sagen-Quiz:** Fragen zu Orten und Figuren.
+- **Pantomime:** Tiere und Eigenschaften zeigen.
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Tierlisten mit Eigenschaften, Fabeln in einfacher Sprache.
+- **Fördern:** Kurze Fabeln, szenisches Spiel, Lehren mit Beispielen.
+- **Fordern:** Fabeln vergleichen, eigene Fabeln schreiben, Sagen im Wortlaut und Nacherzählung, regionale Sagen recherchieren.
+- **Hinweis:** Lehren kritisch hinterfragen („Stimmt das immer?“).
 
 ## Wortschatz
 - Fabel: Tiergeschichte mit Lehre
 - Lehre/Moral: was man aus der Geschichte lernen soll
 - Sage: Geschichte mit wahrem Kern, an einem bestimmten Ort
+- Lehre, Moral: Aussage am Ende einer Fabel
+- Fabel: Tiergeschichte mit Lehre
+- Sage: Überlieferte Erzählung mit wahrem Kern
+- überliefert: von Generation zu Generation weitergegeben
 
 ## Bücher und Medien
 - *Fabeln* von Äsop, La Fontaine, Lessing (Kinderausgaben)

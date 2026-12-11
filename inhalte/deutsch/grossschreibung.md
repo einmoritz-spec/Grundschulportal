@@ -22,6 +22,18 @@ Verben und Adjektive werden zu Nomen, wenn ein Begleiter davorsteht: *das Laufen
 
 > Großschreibung ist eine Besonderheit des Deutschen – andere Sprachen schreiben Nomen klein.
 
+### Nomen erkennen
+Nomen werden großgeschrieben. Man erkennt sie am **Artikel** (der, die, das, ein), an der **Mehrzahlbildung** (Tisch – Tische) und an der Frage **„Kann man es sehen, anfassen oder fühlen?“** – aber Vorsicht: Auch **Abstrakta** (Freude, Mut, Zeit) sind Nomen, obwohl man sie nicht anfassen kann.
+
+### Wortarten unterscheiden
+Nur Nomen schreibt man groß. Verben (laufen) und Adjektive (schön) bleiben klein. Wenn ein Verb oder Adjektiv als **Nomen gebraucht** wird (das Laufen, das Schöne), schreibt man es groß: **Nominalisierung**. Erkennungszeichen: Artikel, Präposition + Artikel (beim Laufen), Mengenwörter (viel, etwas, nichts, alles).
+
+### Satzanfänge und Namen
+Das erste Wort im Satz und **Namen** schreibt man groß. Höflichkeitsform **Sie** ebenfalls. Das **ß/ss** und die **Satzzeichen** werden getrennt geübt.
+
+### Gedankenstützen
+Artikelprobe: Man kann **einen Artikel davorsetzen** (Der Hund). Mehrzahlprobe. Fragen: Wer oder was? Hilfreich sind **Großschreib-Ampel**, Wortarten-Symbole und **Nomen-Detektive**.
+
 ## Typische Fehler
 - Abstrakte Nomen klein (*die angst*).
 - Adjektive vor Nomen groß (*der Große Hund*).
@@ -50,12 +62,37 @@ Auch Gefühle sind Nomen: **die Freude**, **die Wut**, **die Angst**.
 - **Nomen-Detektive:** Nomen im Klassenraum mit Artikelkarten beschriften.
 - **Großschreib-Ampel:** grün = groß, rot = klein.
 - **Nomen-Bingo.**
+- **Nomen-Detektive:** Im Text alle Nomen suchen und markieren.
+- **Großschreib-Ampel:** Rot für Nomen (groß), grün für andere (klein).
+- **Nomen-Bingo:** Bilder und Wörter, Nomen werden erkannt.
+- **Wortarten-Symbole:** Nomen = Dreieck, Verb = Kreis, Adjektiv = Quadrat.
+- **Nominalisierung entdecken:** Satzpaare vergleichen („Wir laufen.“ – „Das Laufen macht Spaß.“).
+- **Nomen-Spaziergang:** Im Klassenzimmer alles beschriften (Schild mit Artikel).
+- **Nomen-Plakat:** Nomen aus der Umgebung (Tiere, Pflanzen, Gegenstände).
+- **Abstrakta sammeln:** Gefühle und Gedanken (Angst, Freude, Mut) und ihre Artikel.
+
+## Spiele und Methoden
+- **Nomen-Pantomime:** Gegenstand zeigen, Artikel nennen.
+- **Stadt-Land-Fluss mit Nomen:** Nur Nomen zulässig.
+- **Wortarten-Memory:** Wort und Wortart zuordnen.
+- **Großschreib-Staffel:** Texte in Groß- und Kleinschreibung umwandeln.
+- **Fehlerjagd:** Text mit falscher Großschreibung korrigieren.
+
+## Differenzierung
+- **Hilfen:** Artikelkarten, Wortartentabelle, Beispieltexte mit Markierungen.
+- **Fördern:** Nomen mit Bild und Artikel, später Abstrakta.
+- **Fordern:** Nominalisierungen, Mengenwörter, Texte mit Zeitangaben („am Abend“, „heute Morgen“), Ausnahmen.
+- **Hinweis:** „Nomen sind Dinge“ greift zu kurz – Abstrakta ausdrücklich behandeln.
 
 ## Wortschatz
 - Nomen: Namenwort, Hauptwort
 - Artikel: Begleiter (der, die, das, ein, eine)
 - Nominalgruppe: Nomen mit Begleitern
 - Nominalisierung: Verb oder Adjektiv als Nomen
+- Nomen: Wort für Lebewesen, Dinge, Gedanken und Gefühle
+- Artikel: Begleiter des Nomens
+- Nominalisierung: Verb/Adjektiv wird zum Nomen
+- Abstraktum: Nomen für Unsichtbares (Freude, Zeit)
 
 ## Bücher und Medien
 - ANTON-App, Bereich Groß- und Kleinschreibung
