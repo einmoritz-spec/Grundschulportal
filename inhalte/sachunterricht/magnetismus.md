@@ -26,6 +26,21 @@ Streicht man eine Nähnadel oft in einer Richtung über einen Magneten, wird sie
 
 > Magnete von Handys, Bankkarten und Computern fernhalten.
 
+### Magnete und ihre Kräfte
+Magnete ziehen **Eisen, Stahl, Nickel und Kobalt** an. Andere Stoffe (Holz, Papier, Kupfer, Aluminium, Kunststoff, Gold) werden nicht angezogen. Magnete haben zwei **Pole**: **Nordpol** und **Südpol**. **Gleiche Pole stoßen sich ab, ungleiche ziehen sich an.** Die Kraft ist an den Polen am stärksten.
+
+### Magnetkraft wirkt durch Stoffe
+Die Kraft wirkt **durch Papier, Holz, Glas, Wasser, Kunststoff**, nimmt aber mit dem **Abstand** ab. Dünne Stoffe lassen sie fast ungemindert durch. Das kann für **Spiele und Technik** genutzt werden (Magnetlabyrinth, Magnetverschlüsse, Kühlschrankmagneten).
+
+### Erde und Kompass
+Die **Erde** ist wie ein riesiger Magnet. Die **Kompassnadel** richtet sich nach dem **Magnetfeld der Erde** aus und zeigt nach Norden. Das ist für die Orientierung wichtig (siehe Kompass).
+
+### Magnetisieren
+Eisenstücke (Nägel, Büroklammern) kann man **magnetisieren**, indem man sie mehrfach in **eine Richtung** mit einem Magneten streicht. Hitze oder Schläge können Magnetismus schwächen. **Elektromagnete** entstehen mit Strom und Eisenkern.
+
+### Magnete im Alltag
+Kompass, Lautsprecher, Kühlschrank, Türschließer, Schrottplatz-Kran, Magnetschwebebahn. **Vorsicht:** Magnete von **Handys, Kreditkarten, Herzschrittmachern** fernhalten; kleine Magnete nicht verschlucken (Verletzungsgefahr).
+
 ## Typische Fehler
 - „Magnete ziehen alle Metalle an.“
 - „Magnetkraft wirkt nur bei Berührung.“
@@ -53,15 +68,48 @@ Fische aus Papier mit Büroklammern, Angel mit Magnet.
 
 ### Schwimmender Kompass
 Nähnadel 30-mal in einer Richtung über einen Magneten streichen, auf eine Korkscheibe legen, in eine Schale Wasser setzen.
+### Magnet-Forscherkiste
+Gegenstände sortieren: magnetisch – nicht magnetisch. Kinder vermuten und prüfen.
+
+### Magnetkraft messen
+Magnet in verschiedener Entfernung zur Büroklammer: Wann zieht er an? Abstand messen und aufschreiben.
+
+### Kompass selbst bauen
+Nadel magnetisieren, durch Kork stecken, auf Wasser legen: Sie richtet sich nach Norden aus.
 
 ## Unterrichtsideen
 - **Magnet-Forscherkiste.**
 - **Magnetisches Labyrinth:** Figur auf Pappe mit Magnet von unten steuern.
+- **Magnet-Forscherkiste:** Magnete und Gegenstände.
+- **Magnetisches Labyrinth:** Mit Pappteller, Magnet, Büroklammer.
+- **Magnetangeln:** Fische aus Papier mit Büroklammern.
+- **Magnet-Wettlauf:** Autos mit Magneten bewegen.
+- **Kompass bauen.**
+- **Magnetspiele selbst bauen.**
+- **Magnete im Alltag suchen.**
+- **Magnetfeld sichtbar machen:** Eisenfeilspäne (nur Erwachsene, in verschlossener Box).
+
+## Spiele und Methoden
+- **Magnet-Memory.**
+- **Pole-Spiel:** Anziehen und Abstoßen.
+- **Magnet-Quiz.**
+- **Schatzsuche mit Magnet.**
+- **Ratespiel: Magnetisch oder nicht?**
+
+## Differenzierung
+- **Hilfen:** Versuchskarten, Tabellen, Bildanleitung.
+- **Fördern:** Magnetisch/nicht-magnetisch sortieren.
+- **Fordern:** Magnetkraft messen, Kompass und Erde, Elektromagnet bauen.
+- **Sicherheit:** Magnete nie in Mund und Nase, Abstand zu Elektronik.
 
 ## Wortschatz
 - Magnet: zieht Eisen an
 - Pol: Ende eines Magneten, Nordpol oder Südpol
 - Kompass: zeigt die Himmelsrichtung Norden
+- Magnet: Gegenstand, der Eisen anzieht
+- Pol: Stelle mit größter Magnetkraft
+- Kompass: Gerät, das nach Norden zeigt
+- magnetisieren: Zum Magneten machen
 
 ## Bücher und Medien
 - Stiftung Kinder forschen: Forscherkarten Magnetismus

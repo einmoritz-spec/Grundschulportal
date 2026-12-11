@@ -33,6 +33,21 @@ In Klasse 3/4 kann die **stabile Seitenlage** geübt werden. Programme wie „Ju
 
 > Selbstschutz zuerst: An Straßen und bei Gefahr Erwachsene holen.
 
+### Hilfe holen
+Kinder lernen, **Notfälle zu erkennen**, **Hilfe zu holen** und kleine **Erste-Hilfe-Maßnahmen** auszuführen. Wichtig sind **Ruhe bewahren**, **Erwachsene rufen**, **Notruf absetzen**.
+
+### Notrufnummern
+**112:** Feuerwehr und Rettungsdienst (europaweit). **110:** Polizei. **116 117:** Ärztlicher Bereitschaftsdienst. **Nummer gegen Kummer:** 116 111. Kinder üben, **in Ruhe zu sprechen**: Wer ruft an? Was ist passiert? Wo? Wie viele Verletzte? Warten auf Rückfragen. Das Telefon **erst auflegen, wenn die Leitstelle es sagt**.
+
+### Die W-Fragen beim Notruf
+**Wo** ist es passiert? **Wer** ruft an? **Was** ist passiert? **Wie viele** Verletzte? **Warten** auf Rückfragen. Der Merkzettel am Telefon kann helfen.
+
+### Kleine Erste Hilfe
+Kleine Wunden **sauber machen** und mit **Pflaster** versorgen; bei Nasenbluten **Kopf leicht nach vorn**, Nase zudrücken, kalter Umschlag; bei Verbrennungen **mit kaltem Wasser kühlen** (nicht Eis), große Verbrennungen nur kühlen und Notruf; bei Insektenstich kühlen; bei Sturz **Ruhe, Kühlung, Notruf** bei Verdacht auf Bruch. Medikamente nur durch Erwachsene.
+
+### Stabile Seitenlage
+Bewusstlose Person, die atmet: **stabile Seitenlage** (Atemwege frei halten) und **Notruf 112**. Kinder lernen in der Grundschule nur die Grundidee; Üben in Kursen (z. B. Juniorhelfer).
+
 ## Typische Fehler
 - Bei Nasenbluten den Kopf nach hinten legen (Blut läuft in den Hals).
 - Beim Notruf sofort auflegen.
@@ -55,15 +70,47 @@ Bei **Nasenbluten** beugst du den Kopf nach **vorn**.
 - ★★★ Übe die stabile Seitenlage mit einem Partner. => Übung (mit Anleitung)
 - ★★★ Warum sollst du beim Notruf nicht selbst auflegen? => Die Leitstelle braucht vielleicht noch Informationen.
 
+## Versuche
+### Notruf üben
+Mit Spieltelefon oder ausgedienten Handys einen Notruf üben; Beobachter achten auf Ruhe, W-Fragen, Reihenfolge.
+
+### Verbandsmaterial kennenlernen
+Pflaster, Mullbinde, Dreiecktuch, Verbandschere, Handschuhe, Rettungsdecke ansehen und ausprobieren (Verbandsübungen an Puppen/Partnern, ohne zu fest zu binden).
+
 ## Unterrichtsideen
 - **Juniorhelfer-Kurs** mit dem DRK oder anderen Hilfsorganisationen.
 - **Besuch** der Rettungswache.
 - **Notruf-Telefon** zum Üben.
+- **Juniorhelfer-Kurs mit dem DRK oder anderen Hilfsorganisationen.**
+- **Besuch der Rettungswache oder Feuerwehr.**
+- **Notruf-Telefon zum Üben.**
+- **Erste-Hilfe-Ecke im Klassenzimmer.**
+- **Rollenspiele:** Unfall im Schulhof.
+- **Sicherheit zuhause:** Gefahrenstellen finden.
+- **Rettungsgasse:** Spiel zur Rettungsgasse.
+- **Ersthelfer-Plakat.**
+
+## Spiele und Methoden
+- **Notruf-Würfelspiel.**
+- **Wer weiß es?** Quiz zu Notrufnummern.
+- **Verbands-Staffel.**
+- **Memory:** Verletzung und Hilfe.
+- **Pantomime: Notfälle.**
+
+## Differenzierung
+- **Hilfen:** Notrufkarte, Bilderfolgen, Übungstelefon.
+- **Fördern:** Notrufnummern und W-Fragen.
+- **Fordern:** Erste-Hilfe-Maßnahmen, Gefahren erkennen, Verantwortung übernehmen.
+- **Hinweis:** Kinder nicht überfordern; Ziel: Hilfe holen, nicht medizinisch behandeln.
 
 ## Wortschatz
 - Notruf: Anruf in einer Notlage
 - Leitstelle: dort kommt der Notruf an
 - stabile Seitenlage: sichere Lage für Bewusstlose
+- Notruf: Anruf bei Rettungsdienst
+- Leitstelle: Zentrale für Notrufe
+- Ersthelfer: Person, die zuerst hilft
+- Verband: Schutz einer Wunde
 
 ## Bücher und Medien
 - DRK: Juniorhelfer-Programm

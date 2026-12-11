@@ -25,6 +25,24 @@ Regional (kurze Wege), saisonal (Erdbeeren im Juni, nicht im Dezember), weniger 
 
 > Wichtig: Über Essen wird nicht wertend gesprochen. Es gibt keine „verbotenen“ Lebensmittel – es kommt auf die Menge an.
 
+### Was der Körper braucht
+Der Körper braucht **Energie** (Kohlenhydrate, Fette), **Baustoffe** (Eiweiß), **Schutzstoffe** (Vitamine, Mineralstoffe), **Ballaststoffe** und **Wasser**. Kinder orientieren sich an der **Ernährungspyramide** oder dem **Ernährungskreis**: viel Wasser, Gemüse, Obst, Vollkornprodukte, Hülsenfrüchte; mäßig Milchprodukte, Eier, Fleisch, Fisch; wenig Süßes, Salziges, Fettes.
+
+### Trinken und Pausenbrot
+Wasser und ungesüßter Tee sind die besten Durstlöscher. Zuckerreiche Getränke enthalten viel versteckten Zucker. Ein **Pausenbrot** mit Vollkornbrot, Gemüse, Obst, etwas Käse oder Frischkäse macht lange satt.
+
+### Mahlzeiten und Esskultur
+Gemeinsames Essen, **Tischmanieren**, Esskultur in verschiedenen Familien und Ländern. Kinder lernen, **Hunger und Sättigung** zu spüren und **Lebensmittel wertzuschätzen** (Lebensmittelverschwendung).
+
+### Nachhaltig essen
+Regional, saisonal, möglichst wenig Verpackung, weniger Fleisch, Fairtrade bei Importprodukten. **Lebensmittel retten** (Resteverwertung, Mindesthaltbarkeitsdatum).
+
+### Lebensmittelkennzeichnung
+Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein.
+
+### Sensibilität
+Familien essen unterschiedlich (vegetarisch, halal, koscher, vegan, Allergien). Gespräche sollten **respektvoll** sein; keine Bewertung von Familien oder Körpern, keine Diäten oder Gewichtsthemen in der Grundschule betonen.
+
 ## Typische Fehler
 - Saft wird als „gesundes Getränk“ in großen Mengen gesehen (enthält viel Zucker).
 - Fett wird grundsätzlich als schlecht angesehen.
@@ -53,17 +71,47 @@ Lebensmittel (Chips, Apfel, Nuss, Brot) auf Butterbrotpapier reiben. Wo entsteht
 
 ### Zucker sichtbar machen
 Zuckergehalt auf Verpackungen lesen und in Zuckerwürfeln (je 3 g) neben die Verpackung legen.
+### Zucker in Getränken
+Würfelzucker-Mengen in verschiedenen Getränken (Cola, Saft, Tee) mit Etiketten berechnen und anschaulich auf einem Teller darstellen (ein Würfel = ca. 3 g).
+
+### Stärkenachweis
+Tropfen Jod-Lösung (Erwachsene) auf Kartoffel, Brot, Apfel: Blauviolett zeigt Stärke. Ergebnis: Kartoffel und Brot enthalten Stärke.
 
 ## Unterrichtsideen
 - **Gesundes Klassenfrühstück** gemeinsam zubereiten.
 - **Saisonkalender** für Obst und Gemüse.
 - **Supermarkt-Detektive:** Zutatenlisten lesen.
+- **Gesundes Klassenfrühstück gemeinsam zubereiten.**
+- **Saisonkalender für Obst und Gemüse.**
+- **Supermarkt-Detektive:** Zutaten, Herkunft, Verpackung untersuchen.
+- **Ernährungspyramide basteln.**
+- **Obst und Gemüse-Verkostung:** Farben, Geschmack, Konsistenz.
+- **Kochen mit Kindern:** Einfache Rezepte (Salat, Suppen, Brotaufstrich).
+- **Gemüse-Vielfalt:** Gemüse aus aller Welt vorstellen.
+- **Essen im Wandel:** Was aßen Oma und Opa?
+
+## Spiele und Methoden
+- **Ernährungsmemory.**
+- **Lebensmittelspiel:** Wohin gehört das Lebensmittel in der Pyramide?
+- **Zucker-Quiz.**
+- **Obst- und Gemüse-Bingo.**
+- **Pantomime Lieblingsessen.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Pyramide mit Symbolen, Wortspeicher.
+- **Fördern:** Gesunde und weniger gesunde Lebensmittel sortieren.
+- **Fordern:** Nährstoffe, Zutatenlisten lesen, Nachhaltigkeit diskutieren.
+- **Sicherheit:** Allergien, Hygiene beim Kochen, Messer nur mit Aufsicht.
 
 ## Wortschatz
 - Ernährungskreis: zeigt, wie viel wir von welchen Lebensmitteln brauchen
 - Vollkorn: aus dem ganzen Korn gemacht
 - saisonal: passend zur Jahreszeit
 - regional: aus der Nähe
+- Kohlenhydrate: Energiespender
+- Eiweiß: Baustoff
+- Vitamine: Schutzstoffe
+- Ballaststoffe: Unverdauliche Pflanzenfasern
 
 ## Bücher und Medien
 - BZfE (Bundeszentrum für Ernährung): Ernährungsführerschein für Klasse 3

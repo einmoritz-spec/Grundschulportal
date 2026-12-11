@@ -21,6 +21,24 @@ Alle Kinder lernen gemeinsam – mit und ohne Behinderung. Barrieren abbauen ist
 
 > Der Sachunterricht in Sachsen-Anhalt ab 2026 fordert, eigene Vorurteile und Stereotype zu prüfen.
 
+### Verschieden und gleichberechtigt
+Menschen sind **verschieden**: Aussehen, Sprache, Herkunft, Religion, Familienform, Fähigkeiten, Interessen. **Vielfalt** ist normal und bereichernd. Alle Menschen haben die **gleiche Würde** und Rechte (Grundgesetz Artikel 1 und 3).
+
+### Familienformen und Lebensweisen
+Es gibt viele Familien: Eltern mit Kindern, Alleinerziehende, Patchwork, Regenbogenfamilien, Großeltern, Pflegefamilien. Wichtig ist, dass Kinder **geliebt und geschützt** werden. Kinder lernen, **nicht zu bewerten**.
+
+### Vorurteile und Stereotype
+**Vorurteile** sind feste Urteile ohne Prüfung. **Stereotype** vereinfachen („Mädchen mögen Rosa“). Kinder lernen, **zu hinterfragen**, Vorurteile zu erkennen, und **Einzelne** nicht pauschal zu beurteilen.
+
+### Ausgrenzung und Mobbing
+**Mobbing** ist wiederholtes, absichtliches Ausgrenzen oder Verletzen. Wichtig: **Hilfe holen**, **Zivilcourage** zeigen, Opfer unterstützen, **Täter** klar stoppen. **Klassenregeln**, Schulsozialarbeit, Gespräch mit Eltern.
+
+### Inklusion
+**Inklusion** heißt: Alle gehören dazu, auch Kinder mit Behinderungen. Unterstützung durch **Barrierefreiheit**, Hilfsmittel, Assistenz. Behinderung ist nicht **Krankheit**; Respekt und Hilfsbereitschaft.
+
+### Kulturen und Religionen
+Feste und Bräuche in unterschiedlichen Religionen (Weihnachten, Ramadan, Chanukka, Diwali, Neujahr). Respekt und Neugier. Kinder lernen, **Gemeinsames** zu erkennen.
+
 ## Typische Fehler
 - „Das war doch nur Spaß.“ – Spaß ist es nur, wenn alle lachen.
 - Wegschauen aus Angst, selbst Ziel zu werden.
@@ -46,12 +64,37 @@ Wenn jemand immer wieder geärgert oder ausgeschlossen wird, schau nicht weg. **
 - **Ich-Du-Wir-Plakat.**
 - **Rollenspiele** zu Zivilcourage.
 - **Feste und Bräuche** aus den Familien der Klasse.
+- **Ich-Du-Wir-Plakat.**
+- **Rollenspiele zu Zivilcourage.**
+- **Feste und Bräuche aus den Familien der Klasse.**
+- **Länder-Frühstück** mit Spezialitäten.
+- **Mehrsprachige Begrüßung** im Klassenraum.
+- **Besuch von Menschen mit Behinderung oder Geflüchteten.**
+- **Bücher über Vielfalt** vorlesen.
+- **Anti-Mobbing-Projekt** mit Schulsozialarbeit.
+
+## Spiele und Methoden
+- **Was uns verbindet:** Kinder suchen Gemeinsamkeiten.
+- **Namensgeschichten.**
+- **Vier-Ecken-Spiel:** Meinungen zeigen.
+- **Memory: Menschen und Kulturen.**
+- **Rollenspiele.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, einfache Texte.
+- **Fördern:** Gemeinsamkeiten erkennen, Gefühle benennen.
+- **Fordern:** Vorurteile hinterfragen, Zivilcourage üben, Barrierefreiheit untersuchen.
+- **Hinweis:** Keine Kinder als Vertreter einer Gruppe befragen; Freiwilligkeit.
 
 ## Wortschatz
 - Respekt: andere achten
 - Vorurteil: Urteil ohne genaues Hinsehen
 - Mobbing: wiederholtes Ärgern und Ausgrenzen
 - Zivilcourage: Mut, anderen zu helfen
+- Vielfalt: Verschiedenheit
+- Vorurteil: Urteil ohne Prüfung
+- Inklusion: Alle gehören dazu
+- Zivilcourage: Mut, einzugreifen
 
 ## Bücher und Medien
 - *Irgendwie Anders* (Kathryn Cave, Chris Riddell)

@@ -25,6 +25,21 @@ Warum sind Fenster aus Glas, Töpfe aus Metall, Regenjacken aus Kunststoff? Was 
 
 > „Stoff“ meint in der Naturwissenschaft jedes Material, nicht nur Stoff zum Nähen.
 
+### Stoffe und Eigenschaften
+Gegenstände bestehen aus **Materialien** wie Holz, Metall, Glas, Kunststoff, Papier, Stein, Textil, Gummi. Man unterscheidet sie nach **Eigenschaften**: hart/weich, biegsam/starr, durchsichtig/undurchsichtig, wasserdurchlässig/wasserdicht, schwimmt/sinkt, leitet Wärme oder Strom, magnetisch.
+
+### Natürliche und künstliche Stoffe
+**Natürlich:** Holz, Wolle, Baumwolle, Leder, Stein, Ton. **Künstlich hergestellt:** Kunststoff, Glas, Beton, Papier (aus Holz), Metalllegierungen. Kunststoffe werden aus **Erdöl** hergestellt; sie sind langlebig, aber belasten die Umwelt (Mikroplastik).
+
+### Stoffe verändern sich
+Beim **Lösen** verschwinden Zucker oder Salz im Wasser (sie sind noch da: Verdunsten lässt Salz zurück). **Schmelzen/Erstarren** (Wachs, Schokolade, Eis), **Rosten** bei Eisen, **Verbrennen**, **Backen** (Teig wird Brot). Manche Veränderungen sind umkehrbar, andere nicht.
+
+### Gemische trennen
+Sieben, Filtern, Sortieren mit Magnet, Verdunsten und Absetzenlassen trennen Gemische (Sand-Salz-Wasser, Kies-Sand, Eisen-Sand).
+
+### Material bewusst wählen
+Passende Materialien für Zweck: Regenjacke wasserdicht, Topf hitzebeständig. Wichtig für **Nachhaltigkeit**: Müll vermeiden, wiederverwenden, recyceln.
+
 ## Typische Fehler
 - Lösen wird mit Schmelzen verwechselt (Zucker „schmilzt“ im Tee – er löst sich).
 - Alle Metalle seien magnetisch.
@@ -52,16 +67,46 @@ Je ein Glas Wasser, dazu Zucker, Salz, Sand, Mehl, Öl. Umrühren, beobachten, n
 
 ### Salz zurückgewinnen
 Salzwasser in eine flache Schale geben und auf die Heizung stellen. Nach einigen Tagen bleiben Salzkristalle zurück.
+### Löslich oder nicht?
+Zucker, Salz, Sand, Mehl, Öl, Kakao in Wasser rühren, beobachten, vermuten und protokollieren.
+
+### Gemisch trennen
+Sand und Salz mischen, in Wasser lösen, filtern (Sand bleibt im Filter), Wasser verdunsten (Salz bleibt zurück).
 
 ## Unterrichtsideen
 - **Materialkiste** mit Proben zum Fühlen und Testen.
 - **Forscherprotokoll:** Vermutung – Versuch – Ergebnis.
+- **Materialkiste mit Proben zum Fühlen und Testen.**
+- **Forscherprotokoll:** Eigenschaften testen und in Tabelle eintragen.
+- **Gegenstände-Detektive:** Aus welchem Material besteht das Klassenzimmer?
+- **Papier schöpfen:** Altpapier recyceln.
+- **Töpfern:** Ton formen und trocknen.
+- **Kunststoff-Detektive:** Kunststoffe im Alltag suchen, Zahlencodes.
+- **Stoffe im Haushalt:** Salz, Zucker, Mehl, Essig, Backpulver untersuchen.
+- **Materialien im Wandel:** Woraus waren Dinge früher?
+
+## Spiele und Methoden
+- **Material-Memory.**
+- **Fühlkasten-Raten.**
+- **Eigenschaften-Bingo.**
+- **Wer bin ich? (Ich bin durchsichtig, hart, zerbrechlich ...)**
+- **Sortierspiel:** Gegenstände nach Material ordnen.
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Tabellenvorlage, Wortspeicher.
+- **Fördern:** Material benennen, Eigenschaften beschreiben.
+- **Fordern:** Löslichkeit, Gemische trennen, Eignung von Materialien begründen.
+- **Sicherheit:** Haushaltschemikalien nie in den Mund; Hände waschen.
 
 ## Wortschatz
 - Material: woraus etwas gemacht ist
 - elastisch: springt in die alte Form zurück
 - löslich: verteilt sich unsichtbar im Wasser
 - abbaubar: zerfällt in der Natur
+- Eigenschaft: Merkmal eines Stoffes
+- Gemisch: Mehrere Stoffe gemischt
+- Filtern: Feste Stoffe abtrennen
+- Kunststoff: Künstlich hergestellter Stoff
 
 ## Bücher und Medien
 - Stiftung Kinder forschen: Lösen und Mischen

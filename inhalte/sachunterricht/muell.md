@@ -25,6 +25,21 @@ Brotdose statt Alufolie, Trinkflasche statt Einwegflaschen, Mehrweg und **Pfand*
 
 > Die Reihenfolge lautet: vermeiden – wiederverwenden – recyceln – entsorgen.
 
+### Müll und Mülltrennung
+In Deutschland trennt man: **Gelber Sack/gelbe Tonne** (Verpackungen aus Kunststoff, Metall, Verbundstoffe), **Papier** (blau), **Bio** (braun), **Restmüll** (grau/schwarz), **Glas** (nach Farben), **Elektro, Batterien, Sondermüll** (Wertstoffhof). Pfandflaschen werden zurückgegeben.
+
+### Recycling
+Wertstoffe werden **sortiert**, **zerkleinert**, **eingeschmolzen** und zu neuen Produkten (Papier, Glas, Metall, Kunststoff). **Glas und Metall** lassen sich sehr gut recyceln; Kunststoff nur eingeschränkt. Bioabfall wird zu **Kompost** oder **Biogas**.
+
+### Vermeiden ist am besten
+**5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Stoffbeutel, Mehrweg, Brotdose, Leitungswasser, Second-Hand, Reparatur-Café.
+
+### Müll und Umwelt
+Müll in der Natur (Plastik, Zigaretten) braucht **sehr lange**, bis er zerfällt (Plastikflasche Jahrhunderte). **Meeresplastik** gefährdet Tiere. **Mikroplastik** gelangt in die Nahrungskette.
+
+### Müll weltweit
+Müllexporte, Müll in Entwicklungsländern, Wegwerfkultur. Kinder lernen, dass Konsumverhalten **globale Folgen** hat.
+
 ## Typische Fehler
 - Joghurtbecher landen im Papiermüll, weil der Deckel aus Pappe ist.
 - „Bioplastik“ in die Biotonne.
@@ -52,17 +67,47 @@ Erde, Blätter, Apfelreste und ein Stück Plastik in ein Glas schichten, feucht 
 
 ### Papier schöpfen
 Altpapier einweichen, pürieren, mit einem Sieb schöpfen und trocknen: neues Papier.
+### Verrottungsversuch
+Verschiedene Stoffe (Apfelschale, Papier, Plastik, Alu) in Erde in Gläsern vergraben, nach Wochen ausgraben und vergleichen.
+
+### Müllwaage
+Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
 
 ## Unterrichtsideen
 - **Müllsammelaktion** rund um die Schule.
 - **Recyclinghof** besuchen.
 - **Upcycling-Werkstatt.**
+- **Müllsammelaktion rund um die Schule.**
+- **Recyclinghof besuchen.**
+- **Upcycling-Werkstatt:** Neues aus Altem (Flaschen-Blumentöpfe, Dosen-Stiftehalter).
+- **Müllvermeidung in der Pause:** Brotdose-Wettbewerb.
+- **Papier schöpfen.**
+- **Komposter im Schulgarten.**
+- **Müllabfuhr besuchen.**
+- **Müllkunst:** Skulpturen aus Müll.
+
+## Spiele und Methoden
+- **Mülltrennungs-Staffel.**
+- **Wohin gehört das?** Karten zuordnen.
+- **Memory: Müll und Tonne.**
+- **Müllquiz.**
+- **Pantomime: Kreislauf.**
+
+## Differenzierung
+- **Hilfen:** Bilder der Tonnen mit Farben, Sortierkarten.
+- **Fördern:** Wichtige Abfälle richtig zuordnen.
+- **Fordern:** Kreisläufe, 5 R, Plastikverbrauch berechnen, Müll weltweit.
+- **Sicherheit:** Handschuhe, keine Scherben, keine Spritzen anfassen.
 
 ## Wortschatz
 - Recycling: Wiederverwerten von Stoffen
 - Wertstoff: Müll, aus dem Neues gemacht wird
 - Pfand: Geld, das man zurückbekommt
 - Kompost: Erde aus Bioabfall
+- Restmüll: Müll, der nicht recycelt wird
+- Wertstoff: Stoff, der wiederverwendet werden kann
+- Upcycling: Aus Altem etwas Wertvolleres machen
+- Mikroplastik: Winzige Plastikteilchen
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Was passiert mit dem Müll?

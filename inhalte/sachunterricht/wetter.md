@@ -25,6 +25,21 @@ Gewitter (nicht unter Bäume, in Gebäude gehen), Hitze (trinken, Schatten), Sta
 
 > Faustregel bei Gewitter: Sekunden zwischen Blitz und Donner durch 3 teilen = Entfernung in Kilometern.
 
+### Wetter beobachten
+**Wetter** ist der Zustand der Atmosphäre an einem Ort zu einer Zeit: **Temperatur, Niederschlag, Wind, Wolken, Sonne**. Kinder beobachten, messen und protokollieren Wetter mit **Thermometer, Regenmesser, Windfahne, Wetterhäuschen**.
+
+### Wolken und Niederschlag
+Wolken bestehen aus **winzigen Wassertröpfchen oder Eiskristallen**. **Schäfchenwolken (Cumulus)**, **Schleierwolken (Cirrus)**, **Schichtwolken (Stratus)**, **Gewitterwolken (Cumulonimbus)**. **Niederschlag**: Regen, Schnee, Hagel, Graupel. **Nebel** ist Wolke am Boden.
+
+### Wind
+Wind ist **bewegte Luft**; sie strömt von Hochdruck zu Tiefdruck. **Windstärke** wird in Beaufort gemessen (0 bis 12). **Windrichtung** wird nach der Herkunft benannt: Westwind kommt aus Westen.
+
+### Wetter und Klima
+**Wetter** ist kurzfristig, **Klima** ist das durchschnittliche Wetter über Jahrzehnte. **Klimawandel**: Die globale Temperatur steigt, Extremwetter nimmt zu. Kinder lernen, was das mit **Treibhausgasen** zu tun hat, und was jeder tun kann (Energie sparen, Wege ohne Auto).
+
+### Extremwetter und Verhalten
+**Gewitter:** Schutz in Gebäuden, nicht unter einzelnen Bäumen; Abstand 30 Sekunden zwischen Blitz und Donner = Gewitter nah. **Hitze:** Trinken, Schatten, Kopfbedeckung, Sonnencreme. **Sturm:** drinnen bleiben. **Frost und Glätte:** Vorsicht, warme Kleidung. **Starkregen/Hochwasser:** Warn-Apps beachten.
+
 ## Typische Fehler
 - Windrichtung wird nach der Zugrichtung benannt.
 - Wetter und Klima werden verwechselt.
@@ -55,17 +70,50 @@ Eine PET-Flasche oben abschneiden, umgedreht als Trichter einsetzen, außen eine
 
 ### Windfahne
 Strohhalm mit Pfeilspitze und Schwanzflosse aus Pappe auf eine Stecknadel in einen Radiergummi stecken. Die Spitze zeigt, woher der Wind kommt.
+### Regenmesser bauen
+Aus einer durchsichtigen Flasche (oben abschneiden, trichterförmig einsetzen), Skala aufkleben; Niederschlag in mm ablesen.
+
+### Wolke im Glas
+Warmes Wasser ins Glas, Eiswürfel auf Teller darauflegen, Wasserdampf kondensiert: kleine „Wolke“. Zeigt Verdunsten, Abkühlen, Kondensieren.
+
+### Windfahne und Windmesser
+Aus Papier, Strohhalm und Stecknadel eine Windfahne bauen; Wind beobachten und aufschreiben.
 
 ## Unterrichtsideen
 - **Schulwetterstation** mit Thermometer, Regenmesser, Windfahne.
 - **Wetterbericht** selbst moderieren.
 - **Wetterkalender** über einen Monat mit Diagramm (Mathe!).
+- **Schulwetterstation mit Thermometer, Regenmesser, Windfahne:** Täglich messen und protokollieren.
+- **Wetterbericht selbst moderieren:** Wetterkarte, Symbole, Vorhersage.
+- **Wetterkalender über einen Monat mit Diagramm (Mathematik).**
+- **Wolken beobachten und fotografieren.**
+- **Wetterregeln und Bauernregeln:** Sammeln und prüfen.
+- **Wetter und Kleidung:** Zu jeder Witterung passende Kleidung.
+- **Wetterlexikon:** Begriffe und Symbole.
+- **Klima-Detektive:** Wetter früher und heute vergleichen (Zeitung, Großeltern).
+
+## Spiele und Methoden
+- **Wetter-Memory:** Symbole und Wetterlagen.
+- **Pantomime: Wetter darstellen.**
+- **Wetter-Würfel:** Würfel mit Symbolen, Wetterbericht bilden.
+- **Wolken-Bingo.**
+- **Wetter-Rallye:** Stationen mit Messungen.
+
+## Differenzierung
+- **Hilfen:** Symbolkarten, Wetterprotokoll mit Ankreuzen, Bildkarten.
+- **Fördern:** Wetter beschreiben, Temperatur ablesen.
+- **Fordern:** Diagramme, Wolkenarten, Klima, Vorhersage vergleichen.
+- **Sicherheit:** Bei Gewitter in Gebäuden bleiben; Hitzeschutz.
 
 ## Wortschatz
 - Thermometer: misst die Temperatur
 - Niederschlag: Wasser, das vom Himmel fällt
 - Klima: durchschnittliches Wetter über viele Jahre
 - Grad Celsius: Einheit der Temperatur
+- Atmosphäre: Lufthülle der Erde
+- Niederschlag: Regen, Schnee, Hagel
+- Wolke: Ansammlung von Wassertröpfchen
+- Klimawandel: Veränderung des Klimas
 
 ## Bücher und Medien
 - Deutscher Wetterdienst (DWD): Wetter und Klima für Kinder

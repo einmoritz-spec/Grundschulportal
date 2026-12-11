@@ -21,6 +21,24 @@ Thüringen nennt historische Massenmedien: Zeitung, Radio, Fernsehen – wie hab
 
 > Altersfreigaben (USK für Spiele, FSK für Filme) geben Orientierung.
 
+### Medien im Alltag
+**Medien**: Buch, Zeitung, Radio, Fernsehen, Film, Smartphone, Tablet, Computer, Spiele, Internet, Hörbuch. Kinder nutzen viele Medien; sie sollen **bewusst** und **kritisch** damit umgehen.
+
+### Absichten von Medien
+Medien **informieren**, **unterhalten**, **bilden**, **werben**, **beeinflussen**. Manches ist **wahr**, manches **erfunden** (Fake News). Kinder lernen: Wer hat das gemacht? Warum? Stimmt das?
+
+### Eigene Mediennutzung
+**Bildschirmzeit** begrenzen (Faustregel für Grundschule: höchstens etwa 30 bis 60 Minuten pro Tag in der Freizeit), **Pausen**, **Bewegung**, **Schlaf**. Handyfreie Zeiten, **Altersfreigaben** (FSK, USK) beachten.
+
+### Medien und Gefühle
+Schlechte Inhalte können Angst machen. Kinder sollen **sprechen** und Hilfe holen. **Sucht** und Gaming: Warnzeichen erkennen.
+
+### Medien früher
+Früher: Radio, Zeitung, Brief, Telefon mit Wählscheibe. Heute: Videos, Chat, Social Media. Kinder vergleichen Veränderungen.
+
+### Medienproduktion
+Kinder können selbst **produzieren**: Foto, Film, Hörspiel, Zeitung. So verstehen sie Medien besser (Medienkompetenz).
+
 ## Typische Fehler
 - Alles im Fernsehen oder Internet wird für wahr gehalten.
 - Medien werden nur als Gefahr oder nur als Spaß gesehen.
@@ -45,11 +63,36 @@ Schreib eine Woche lang auf, wie lange du welche Medien nutzt. Was fällt dir au
 ## Unterrichtsideen
 - **Medientagebuch** mit Auswertung als Diagramm (Mathe).
 - **Medienwerkstatt:** eigene Zeitung oder Radiosendung.
+- **Medientagebuch mit Auswertung als Diagramm (Mathematik).**
+- **Medienwerkstatt:** Hörspiel, Film, Fotogeschichte.
+- **Klassenzeitung gestalten.**
+- **Medienvertrag in der Klasse.**
+- **Fake-News-Detektive.**
+- **Mediennutzung früher und heute vergleichen.**
+- **Handyfreier Tag.**
+- **Interview mit Eltern über Mediennutzung.**
+
+## Spiele und Methoden
+- **Medien-Memory.**
+- **Wahr oder erfunden? (Karten).**
+- **Pantomime Medien.**
+- **Quiz: Altersfreigaben.**
+- **Rollenspiel Nachrichtensprecher.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Medienprotokoll mit Ankreuzen.
+- **Fördern:** Medien benennen, Zeiten reflektieren.
+- **Fordern:** Absichten erkennen, Quellen prüfen, Medien produzieren.
+- **Hinweis:** Medienzugang in Familien sehr unterschiedlich; nicht bewerten.
 
 ## Wortschatz
 - Medium: Mittel zur Übertragung von Informationen
 - Bildschirmzeit: Zeit vor Fernseher, Tablet oder Handy
 - Altersfreigabe: ab welchem Alter etwas geeignet ist
+- Medium: Mittel zur Weitergabe von Informationen
+- Altersfreigabe: Empfohlenes Mindestalter
+- Fake News: Falsche Nachrichten
+- Bildschirmzeit: Zeit vor Bildschirmen
 
 ## Bücher und Medien
 - klick-tipps.net, internet-abc.de

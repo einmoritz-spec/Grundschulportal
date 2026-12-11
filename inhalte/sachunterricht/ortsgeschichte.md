@@ -24,6 +24,21 @@ Alte Gebäude stehen oft unter **Denkmalschutz** – sie sind Zeugnisse der Verg
 
 > Ein Stadtrundgang, den die Kinder selbst für Eltern führen, ist ein starker Projektabschluss.
 
+### Spuren im Ort
+Jeder Ort hat eine **Geschichte**: Gründung, Namensherkunft, Kirche, Marktplatz, Burg/Schloss, Mühle, Fabrik, Stadtmauer, Straßennamen, Denkmale, Brunnen, Friedhof. Kinder lesen den Ort wie ein **Geschichtsbuch**.
+
+### Quellen vor Ort
+**Heimatmuseum, Stadtarchiv, Chronik, alte Fotos, Ansichtskarten, Postkarten, Stadtpläne, Straßenschilder, Gedenktafeln**, Gespräche mit Menschen. Namen verraten Geschichte (Straße, Ortsname mit -rode, -leben, -dorf, -hausen).
+
+### Erinnern und Gedenken
+Denkmale, **Stolpersteine** (Gedenken an Verfolgte der NS-Zeit), Gedenktafeln. Kinder lernen, dass man an **Menschen** und **Ereignisse** erinnert. Altersgerecht und mit Begleitung; nicht belasten, aber ehrlich.
+
+### Denkmalschutz
+**Denkmalschutz** schützt historische Gebäude, damit sie erhalten bleiben. Kinder erleben Verantwortung für das **kulturelle Erbe**. Erhalten ist oft teuer, aber wertvoll.
+
+### Wandel des Ortes
+Wie hat sich der Ort verändert? Wachsende Stadt, schrumpfendes Dorf, Strukturwandel, neue Bewohner (Zuwanderung), Verkehr, Landwirtschaft.
+
 ## Typische Fehler
 - Jahreszahlen werden nicht eingeordnet (Wie lange ist 1350 her?).
 - Sagen werden für historische Tatsachen gehalten.
@@ -49,12 +64,37 @@ Such nach **Jahreszahlen** an Häusern. Wie alt ist das Gebäude?
 - **Heimatmuseum** oder Archiv besuchen.
 - **Ortsrallye** mit Fotos.
 - **Zeitleiste** der Ortsgeschichte im Flur.
+- **Heimatmuseum oder Archiv besuchen.**
+- **Ortsrallye mit Fotos.**
+- **Zeitleiste der Ortsgeschichte im Flur.**
+- **Straßennamen erkunden.**
+- **Alte Karten und Bilder vergleichen.**
+- **Zeitzeugen einladen.**
+- **Ortsführer für Kinder gestalten.**
+- **Stolpersteine suchen (mit Begleitung).**
+
+## Spiele und Methoden
+- **Orts-Memory.**
+- **Fotovergleich-Rätsel.**
+- **Stadtrallye-Quiz.**
+- **Wer bin ich? (Persönlichkeiten des Ortes).**
+- **Zeitleiste-Puzzle.**
+
+## Differenzierung
+- **Hilfen:** Karte, Fotos, Fragenkarten.
+- **Fördern:** Bekannte Orte benennen, alte Fotos erkennen.
+- **Fordern:** Quellen auswerten, Namensherkunft, Zeitleiste.
+- **Hinweis:** Kinder aus anderen Orten ihre Herkunftsorte einbringen lassen.
 
 ## Wortschatz
 - Denkmal: erinnert an Menschen oder Ereignisse
 - Chronik: Aufzeichnung der Geschichte eines Ortes
 - Denkmalschutz: Schutz alter Gebäude
 - Gedenkstätte: Ort der Erinnerung
+- Chronik: Geschichtsaufzeichnung
+- Denkmal: Zeichen der Erinnerung
+- Stolperstein: Gedenkstein im Gehweg
+- Archiv: Sammlung alter Schriftstücke
 
 ## Bücher und Medien
 - Heimatvereine, Ortschronisten

@@ -24,6 +24,21 @@ Bei einem großen Unfall arbeiten Feuerwehr, Rettungsdienst und Polizei zusammen
 
 > Viele Feuerwachen und Polizeistationen bieten Besuche für Schulklassen an.
 
+### Wer hilft wem?
+**Feuerwehr** (112), **Rettungsdienst** (112), **Polizei** (110), **Ärztinnen**, **Apotheken**, **Technisches Hilfswerk (THW)**, **DLRG, Rotes Kreuz, Malteser, Johanniter, Arbeiter-Samariter-Bund**. Oft helfen **Ehrenamtliche** (Freiwillige Feuerwehr).
+
+### Öffentliche Einrichtungen
+**Rathaus/Gemeindeverwaltung**, **Bürgeramt**, **Schule**, **Bibliothek**, **Schwimmbad**, **Müllabfuhr**, **Stadtwerke**, **Jugendamt**, **Gesundheitsamt**, **Post**, **Kita**. Sie werden aus **Steuern** finanziert.
+
+### Zusammenwirken
+Bei Unfällen arbeiten Feuerwehr, Polizei und Rettungsdienst zusammen. Auch bei **Hochwasser** oder **Katastrophen** hilft das THW. Nachbarschaftshilfe, Vereine, Kirchen und Initiativen unterstützen Menschen.
+
+### Hilfe für Kinder
+**Nummer gegen Kummer** (116 111), **Jugendamt**, **Schulsozialarbeit**, **Beratungsstellen**, **Kinderschutzbund**. Kinder sollen wissen, **wo sie Hilfe finden** und dürfen **um Hilfe bitten**.
+
+### Verantwortung der Bürger
+Alle können beitragen: **Ehrenamt**, **Spenden**, Rücksicht, Müll vermeiden, Hilfe holen. Aufrufe zu Hilfsaktionen.
+
 ## Typische Fehler
 - Notrufnummern werden verwechselt.
 - „Die Feuerwehr ist nur für Feuer da.“
@@ -50,12 +65,37 @@ Viele Feuerwehrleute arbeiten **freiwillig** – neben ihrem Beruf!
 - **Besuch der Feuerwache** oder Polizeistation.
 - **Rettungswagen** auf dem Schulhof besichtigen.
 - **Bücherei-Führerschein.**
+- **Besuch der Feuerwache oder Polizeistation.**
+- **Rettungswagen auf dem Schulhof besichtigen.**
+- **Bücherei-Führerschein.**
+- **Rathaus besuchen.**
+- **Helfer-Interview.**
+- **Notruf-Übung.**
+- **Plakat „Wer hilft wem?“.**
+- **Besuch im Technischen Hilfswerk.**
+
+## Spiele und Methoden
+- **Helfer-Memory.**
+- **Wer hilft hier? (Zuordnungsspiel).**
+- **Rollenspiel Notruf.**
+- **Quiz.**
+- **Pantomime Berufe.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Notrufkarte.
+- **Fördern:** Notrufnummern, wichtige Helfer.
+- **Fordern:** Öffentliche Einrichtungen, Finanzierung, Ehrenamt.
+- **Hinweis:** Kinder mit Polizei- oder Behörden-Erfahrungen (Flucht, Migration) können unsicher sein; sensibel agieren.
 
 ## Wortschatz
 - Feuerwehr: löscht Brände und rettet
 - Polizei: sorgt für Sicherheit
 - öffentliche Einrichtung: Ort, der für alle da ist
 - Ehrenamt: freiwillige Arbeit
+- Ehrenamt: Freiwillige, unbezahlte Arbeit
+- Steuern: Geld für öffentliche Aufgaben
+- Verwaltung: Behörde
+- Rettungsdienst: Notfallhilfe
 
 ## Bücher und Medien
 - Kinder- und Jugendfeuerwehren der Länder

@@ -21,6 +21,24 @@ In Thüringen und Sachsen-Anhalt haben Großeltern ihre Kindheit oft in der **DD
 
 > Früher war nicht „schlechter“ oder „besser“ – sondern anders. Wertungen vorsichtig besprechen.
 
+### Wandel erkennen
+Vergleichen von **früher und heute**: Wohnen, Kleidung, Schule, Spiele, Verkehr, Arbeit, Technik, Kommunikation. Kinder erkennen **Veränderung und Beständigkeit** und lernen, dass jede Zeit ihre eigenen Lebensbedingungen hatte.
+
+### Methoden historischen Lernens
+**Quellen** untersuchen (Fotos, Objekte, Texte), **Zeitzeugen** befragen, **Museen** besuchen, **Spuren** vor Ort suchen. **Zeitstrahl** und **Vergleichstabelle** nutzen. Frage: Woher wissen wir das? Wie sicher ist das?
+
+### Alltag in verschiedenen Zeiten
+Steinzeit, Mittelalter (Burg und Ritter, Stadt, Dorf), 1950er/1960er, DDR-Alltag, heute. Je nach Region: **Bergbau** (Mansfelder Land), **Glas** (Thüringen), **Landwirtschaft**, **Bauhaus**. Die Lebensverhältnisse waren sehr **unterschiedlich** (arm und reich).
+
+### Kindheit früher
+Kinder mussten oft mitarbeiten; **Schulpflicht** (in Preußen ab 1717 gefordert, allgemein im 19. Jahrhundert); Schreiben auf **Schiefertafel mit Griffel**; Spielzeug aus Holz, Stoff; Gemeinsame Spiele auf der Straße (Gummitwist, Murmeln, Kreisel).
+
+### Regionale Besonderheit
+Bezug zum Wohnort: Welche **Berufe**, **Häuser**, **Bräuche** gab es früher? Gibt es ein **Heimatmuseum**? Was wissen die Großeltern?
+
+### Vorsicht bei Klischees
+Früher war nicht „besser“ oder „schlechter“, sondern anders. Kinder diskutieren Vor- und Nachteile.
+
 ## Typische Fehler
 - „Früher“ wird als eine einzige Zeit gesehen (Ritter, Oma und Dinosaurier gleich lang her).
 - Zeitzeugenaussagen werden als einzige Wahrheit genommen.
@@ -46,11 +64,36 @@ Frag deine Großeltern: **Wie war es bei dir in der Schule?**
 - **Großelterntag** mit Spielen von früher.
 - **Schulmuseum** besuchen (Schreiben mit Griffel).
 - **Klassen-Jahrbuch** für die Zukunft gestalten.
+- **Großelterntag mit Spielen von früher.**
+- **Schulmuseum besuchen (Schreiben mit Griffel).**
+- **Klassen-Jahrbuch für die Zukunft gestalten.**
+- **Zeitkapsel vergraben.**
+- **Interview mit Zeitzeugen.**
+- **Fotovergleich:** Ort früher und heute.
+- **Alltagsgegenstände-Museum in der Klasse.**
+- **Kochen nach alten Rezepten.**
+
+## Spiele und Methoden
+- **Früher-Heute-Memory.**
+- **Zeitstrahl-Spiel:** Karten ordnen.
+- **Alte Kinderspiele ausprobieren:** Murmeln, Seilspringen, Gummitwist.
+- **Wer bin ich? (Gegenstände aus früherer Zeit).**
+- **Quiz Früher und Heute.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Tabelle, Wortspeicher.
+- **Fördern:** Gegenstände ordnen (früher/heute).
+- **Fordern:** Quellen vergleichen, Zeitstrahl mit Jahreszahlen, kritische Fragen.
+- **Hinweis:** Familienerfahrungen sind verschieden (Migration, DDR, BRD); respektvoll bleiben.
 
 ## Wortschatz
 - Zeitzeuge: jemand, der etwas selbst erlebt hat
 - Wandel: Veränderung über die Zeit
 - Quelle: Hinweis auf die Vergangenheit
+- Quelle: Etwas, das uns über die Vergangenheit informiert
+- Wandel: Veränderung
+- Archiv: Sammlung alter Dokumente
+- Museum: Haus für Sammlungen
 
 ## Bücher und Medien
 - Schulmuseen in der Region

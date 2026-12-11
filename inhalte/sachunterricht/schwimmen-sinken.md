@@ -21,6 +21,18 @@ Das Thema eignet sich ideal für erstes naturwissenschaftliches Arbeiten: **Verm
 
 > Schwere Dinge sinken nicht immer: Ein großer Baumstamm schwimmt, eine kleine Münze sinkt.
 
+### Schwimmen und Sinken erforschen
+Ob etwas schwimmt, hängt nicht allein vom Material, **sondern auch von Form und Hohlräumen** ab. Ein Stein sinkt, ein Schiff aus Stahl schwimmt. **Auftrieb** drückt Gegenstände nach oben; er ist so groß wie das **Gewicht des verdrängten Wassers** (Archimedes). Ein Körper schwimmt, wenn er im Mittel **leichter** ist als das Wasser, das er verdrängt.
+
+### Dichte (kindgerecht)
+Stoffe unterscheiden sich in **Schwere bei gleicher Größe**: Kork ist leichter als Wasser, Eisen schwerer. Wasser hat eine Dichte von 1 g/cm³. Das Gemisch (Boot mit Luft) schwimmt, wenn es insgesamt leichter ist. Bei Salzwasser ist der Auftrieb größer (Totes Meer).
+
+### Forschen lernen
+Kinder lernen den **Forscherkreislauf**: **Frage** → **Vermutung** → **Versuch planen** → **durchführen** → **beobachten** → **Ergebnis formulieren** → **Neue Fragen**. Sie lernen, dass Vermutungen auch **falsch** sein dürfen.
+
+### Anwendungen
+Schiffe, Schwimmwesten, U-Boote, Heißluftballons, Schwimmhilfen, Fische (Schwimmblase). **Schwimmen** lernen und **Baderegeln** sind ebenfalls ein Thema.
+
 ## Typische Fehler
 - „Schwere Dinge sinken, leichte schwimmen.“
 - „Große Dinge schwimmen“ – Größe allein entscheidet nicht.
@@ -48,16 +60,49 @@ Jedes Kind bekommt gleich viel Knete. Wessen Boot trägt die meisten Murmeln?
 
 ### Das schwimmende Ei
 Ein Glas mit Leitungswasser, eines mit viel Salz. Ei hineinlegen und vergleichen.
+### Schwimmt oder sinkt?
+Gegenstände (Holz, Stein, Radiergummi, Alu-Folie, Kork, Münze) vorher vermuten, dann prüfen und in Tabelle eintragen.
+
+### Knete-Schiff
+Eine Kugel Knete sinkt; zu einer Schale geformt schwimmt sie. Zeigt: Form und Luft machen den Unterschied.
+
+### Salz macht stark
+Ei in Leitungswasser (sinkt), dann Salz hinzufügen und umrühren: Ei schwimmt. Zeigt: Salzwasser trägt besser.
 
 ## Unterrichtsideen
 - **Forscherwerkstatt** mit Wanne und Alltagsgegenständen.
 - **Schiffe aus Alufolie** bauen.
+- **Forscherwerkstatt mit Wanne und Alltagsgegenständen.**
+- **Schiffe aus Alufolie bauen:** Wer trägt die meisten Muggelsteine?
+- **Tauchendes U-Boot (Experiment):** Mit Flasche, Pipette und Wasser.
+- **Schwimmende Früchte:** Orange mit und ohne Schale.
+- **Auftriebs-Rennen:** Schiffe bauen und testen.
+- **Besuch im Schwimmbad:** Baderegeln, Schwimmhilfen.
+- **Schiffsmodelle:** Verschiedene Formen testen.
+- **Forscherheft:** Vermutung, Versuch, Ergebnis.
+
+## Spiele und Methoden
+- **Schwimmt oder sinkt? (Ratespiel).**
+- **Wasserstaffel.**
+- **Schiffsbau-Wettbewerb.**
+- **Memory: Material und Eigenschaft.**
+- **Pantomime Boot.**
+
+## Differenzierung
+- **Hilfen:** Tabelle für Vermutungen, Bildkarten, Anleitung.
+- **Fördern:** Gegenstände untersuchen, Beobachten und Beschreiben.
+- **Fordern:** Dichte, Salzwasser, Schiffsbau-Optimierung.
+- **Sicherheit:** Wasser auf dem Boden: Rutschgefahr; Handtücher bereitlegen.
 
 ## Wortschatz
 - schwimmen: bleibt an der Oberfläche
 - sinken: geht unter
 - Auftrieb: Kraft des Wassers nach oben
 - Vermutung: was ich glaube, bevor ich es teste
+- Auftrieb: Kraft nach oben im Wasser
+- Vermutung: Annahme vor dem Versuch
+- Dichte: Wie schwer ein Stoff bei gleicher Größe ist
+- verdrängen: Wasser wegschieben
 
 ## Bücher und Medien
 - Löwenzahn: Folgen zu Schiffen und Wasser

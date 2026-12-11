@@ -24,6 +24,24 @@ Abgase von Autos, Fabriken und Heizungen verschmutzen die Luft. Bäume, weniger 
 
 > Mit Luft lassen sich viele staunenswerte Versuche machen – fast ohne Material.
 
+### Luft ist etwas
+Luft besteht aus **Stickstoff (ca. 78 %)**, **Sauerstoff (ca. 21 %)**, **Edelgasen** und **Kohlenstoffdioxid (ca. 0,04 %)**. Sie ist **unsichtbar**, hat aber **Masse**, braucht **Platz**, lässt sich **zusammendrücken** und übt **Druck** aus. Wir leben am Boden eines „Luftmeeres“, der **Atmosphäre**.
+
+### Eigenschaften
+- **Luft nimmt Raum ein:** Umgedrehtes Glas im Wasser bleibt innen trocken.
+- **Luft hat Gewicht:** Ein aufgeblasener Ballon ist schwerer als ein leerer (Balkenwaage).
+- **Luft lässt sich zusammenpressen:** Spritze ohne Nadel.
+- **Luft dehnt sich bei Wärme aus:** Ballon auf Flasche und warmes Wasser.
+
+### Wind und Luftdruck
+**Wind** entsteht durch Luftdruckunterschiede (Hoch → Tief). Luftdruck verändert sich mit **Höhe und Wetter**. Wind wird genutzt: Segelboote, Windräder, Drachen, Mühlen.
+
+### Saubere Luft
+Luftverschmutzung durch **Abgase**, **Feinstaub**, **Heizung**, **Industrie**. Gesunde Luft ist wichtig. Hilfen: Fahrrad/Bus, weniger Heizen, **Bäume** pflanzen, Luftqualität messen, **Luftschadstoffe** begrenzen. **Rauchen** belastet die Luft.
+
+### Atmung und Verbrennung
+Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus. **Verbrennung** braucht Sauerstoff (Kerze unter Glas erlischt). **Pflanzen** nehmen Kohlenstoffdioxid auf und geben Sauerstoff ab.
+
 ## Typische Fehler
 - „Das Glas ist leer“ – es ist voller Luft.
 - Warme Luft „ist leichter“ ohne Bezug auf Ausdehnung.
@@ -54,15 +72,48 @@ Luftballon über eine leere Flasche stülpen, Flasche in heißes Wasser stellen:
 
 ### Papierbrücke
 Zwei Bücher, ein Blatt Papier darüber, darunter pusten: Das Papier biegt sich nach unten statt nach oben.
+### Luft nimmt Platz ein
+Ein Glas mit zerknülltem Papier umgedreht ins Wasser drücken: Papier bleibt trocken, Wasser steigt nicht in das Glas.
+
+### Luft hat Gewicht
+Zwei gleich große Luftballons an einem Stab (Balkenwaage), einen aufblasen: Er senkt sich leicht.
+
+### Kerze unter Glas
+Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erlischt sie. (Sicherheit: Teelicht, Aufsicht.)
 
 ## Unterrichtsideen
 - **Luft-Forscherstationen.**
 - **Fallschirme** aus Taschentüchern bauen und testen.
+- **Luft-Forscherstationen:** Luft spüren, Wind, Luftballons, Strohhalm, Spritze.
+- **Fallschirme aus Taschentüchern bauen und testen.**
+- **Drachen bauen und steigen lassen.**
+- **Windräder basteln.**
+- **Luftqualität erkunden:** Fahrradweg gegenüber Autostraße vergleichen.
+- **Luft-Kunst:** Seifenblasen, Windspiele.
+- **Atmen beobachten:** Puls und Atemzüge messen.
+- **Luftballon-Rakete:** Rückstoßprinzip.
+
+## Spiele und Methoden
+- **Luftballon-Fang.**
+- **Wind-Rätsel.**
+- **Seifenblasen-Wettbewerb.**
+- **Memory Luftdinge.**
+- **Pantomime: Wind, Sturm, Atem.**
+
+## Differenzierung
+- **Hilfen:** Experimentieranleitungen mit Bildern, Beobachtungsbögen.
+- **Fördern:** Luft nachweisen, Wind erleben.
+- **Fordern:** Luftdruck, Sauerstoff, Verbrennung, Kreisläufe.
+- **Sicherheit:** Kerzen nur mit Aufsicht, keine Plastiktüten über Kopf.
 
 ## Wortschatz
 - Sauerstoff: Teil der Luft, den wir zum Atmen brauchen
 - Luftdruck: Kraft, mit der die Luft drückt
 - Wind: bewegte Luft
+- Sauerstoff: Gas, das wir zum Atmen brauchen
+- Luftdruck: Druck, den Luft ausübt
+- Atmosphäre: Lufthülle der Erde
+- Feinstaub: Winzige Staubteilchen in der Luft
 
 ## Bücher und Medien
 - *Experimente mit Luft* – Forscherkarten der Stiftung Kinder forschen

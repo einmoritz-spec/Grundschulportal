@@ -24,6 +24,21 @@ Tiere nur kurz in Becherlupen beobachten und zurücksetzen, Pflanzen nicht ausre
 
 > Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen.
 
+### Lebensraum Wiese
+Eine **Wiese** entsteht durch regelmäßiges **Mähen oder Beweiden**. Es gibt **Fettwiesen** (viele Nährstoffe, wenige Arten) und **Magerwiesen** (nährstoffarm, sehr artenreich). Eine **Blumenwiese** mit Margerite, Wiesen-Salbei, Klee, Hahnenfuß und Glockenblume bietet Nahrung für Insekten.
+
+### Stockwerke der Wiese
+Boden (Würmer, Ameisen, Maulwurf), **Kraut- und Grasschicht** (Käfer, Heuschrecken, Spinnen), **Blüten** (Bienen, Schmetterlinge, Schwebfliegen). Vögel (Feldlerche, Star) und Säugetiere (Feldhase, Maus, Igel) nutzen die Wiese.
+
+### Typische Wiesenpflanzen
+Wiesen-Schaumkraut, Löwenzahn, Gänseblümchen, Spitzwegerich, Weißklee, Rotklee, Wiesen-Flockenblume. Gräser: Knäuelgras, Wiesen-Fuchsschwanz. Viele sind **Nahrungspflanzen** für Raupen.
+
+### Bedeutung und Gefährdung
+Artenreiche Wiesen sind seltener geworden: **Intensive Düngung**, **frühes Mähen**, **Bebauung**. Naturnahe Pflege (**ein- bis zweimal mähen**, Randstreifen stehen lassen) hilft Insekten. Auch **Rasen** im Garten kann zur Blumenwiese werden.
+
+### Verhaltensregeln
+Beim Erkunden: **Pflanzen und Tiere nicht unnötig stören**, Tiere nach Beobachtung freilassen, **Zecken beachten** (lange Kleidung, Absuchen), Kinder mit **Allergien** schützen, nicht in Wiesen, die **Wildtiere** brüten lassen (Frühjahr).
+
 ## Typische Fehler
 - Gräser werden nicht als Blütenpflanzen erkannt.
 - Spinnen werden zu den Insekten gezählt (sie haben 8 Beine).
@@ -49,15 +64,45 @@ Setz kleine Tiere nach dem Beobachten wieder vorsichtig zurück!
 ## Versuche
 ### Löwenzahn untersuchen
 Einen Löwenzahnkopf längs halbieren: Viele kleine Einzelblüten. Später die Pusteblume: Jeder Schirmflieger trägt einen Samen.
+### Quadratmeter-Wiese
+Mit Schnur ein Quadratmeter abstecken, Pflanzenarten zählen und bestimmen; Anzahl vergleichen mit gemähtem Rasen.
+
+### Kescher-Fang
+Mit Kescher über die Wiese streifen (10 Züge), Tiere in Becherlupen betrachten, bestimmen und wieder freilassen.
 
 ## Unterrichtsideen
 - **Wiesen-Safari** mit Becherlupen und Bestimmungskarten.
 - **Blühstreifen** auf dem Schulgelände anlegen.
+- **Wiesen-Safari mit Becherlupen und Bestimmungskarten.**
+- **Blühstreifen auf dem Schulgelände anlegen:** Saatgut mit Wildblumen.
+- **Wiesentagebuch:** Verändern sich Blüten und Tiere im Lauf des Sommers?
+- **Wiesenküche:** Essbare Pflanzen (Löwenzahn, Gänseblümchen, Spitzwegerich) – nur mit Fachwissen, Erwachsene begleiten.
+- **Wiesen-Kunst:** Blüten pressen, Blumenbilder, Landart.
+- **Heuschrecken-Konzert:** Zirp-Geräusche hören.
+- **Wiesen-Panorama:** Gemeinsames Bild mit Stockwerken.
+- **Wiesen-Experten:** Kinder bereiten Kurzvorträge zu einer Tier- oder Pflanzenart vor.
+
+## Spiele und Methoden
+- **Wiesenrätsel:** Wer bin ich? (Tiere und Pflanzen)
+- **Blumen-Memory.**
+- **Wiesen-Bingo:** Was haben wir gesehen?
+- **Insekten-Bewegungsspiel:** Hüpfen wie Heuschrecken, schwirren wie Bienen.
+- **Spinnennetz-Spiel:** Wollfäden spannen.
+
+## Differenzierung
+- **Hilfen:** Bestimmungskarten mit Bildern, Becherlupen, Partnerarbeit.
+- **Fördern:** Wiesenblumen mit Bild kennenlernen, Tiere beobachten.
+- **Fordern:** Artenvielfalt zählen, Fettwiese und Magerwiese vergleichen, Mähen und Insekten diskutieren.
+- **Sicherheit:** Zecken, Stiche, Allergien, Handschuhe bei Brennnesseln.
 
 ## Wortschatz
 - Lebensgemeinschaft: Pflanzen und Tiere, die zusammen leben
 - Insekt: Tier mit 6 Beinen
 - mähen: Gras abschneiden
+- Fettwiese: Nährstoffreiche Wiese
+- Magerwiese: Nährstoffarme, artenreiche Wiese
+- Blüte: Teil der Pflanze zur Fortpflanzung
+- bestäuben: Pollen übertragen
 
 ## Bücher und Medien
 - *Was blüht denn da?* (Kosmos)

@@ -24,6 +24,24 @@ Sachsen-Anhalt nennt ausdrücklich, auch über die Folgen von Erwerbslosigkeit z
 
 > Eltern als Gäste: Wer stellt seinen Beruf vor?
 
+### Arbeit und Beruf
+Menschen arbeiten, um Geld zu verdienen, anderen zu helfen und sich selbst zu verwirklichen. Es gibt **Berufe** in der **Landwirtschaft**, **Handwerk**, **Industrie**, **Dienstleistung**, **Verwaltung**, **Gesundheit**, **Bildung**, **Technik**, **Kunst**.
+
+### Arbeitsteilung
+Niemand kann alles selbst herstellen. **Arbeitsteilung** macht uns **unabhängiger** und effizienter. Beispiel: Brot: Landwirt, Müller, Bäcker, Verkäufer, Fahrer. **Wertschöpfungskette**.
+
+### Berufe ohne Klischees
+Berufe sind **für alle offen**: Es gibt Erzieher und Pilotinnen, Krankenpfleger und Mechatronikerinnen. Kinder reflektieren **Rollenbilder** und Wünsche.
+
+### Ausbildung und Arbeitsleben
+**Ausbildung**, **Studium**, **Praktikum**, Arbeitszeit, Urlaub, Lohn, **Arbeitsvertrag**. Auch **unbezahlte Arbeit** (Haushalt, Pflege, Ehrenamt) ist wichtig.
+
+### Arbeitslosigkeit
+Manche Menschen haben **keine Arbeit** (Arbeitslosigkeit) oder wollen nicht arbeiten. Es gibt **soziale Sicherung** (Arbeitslosengeld, Bürgergeld). Kinder sollen Familien nicht bewerten.
+
+### Berufe im Wandel
+Früher: Bergmann, Köhler, Schmied. Heute: Informatiker, Windkrafttechniker. **Digitalisierung** und **Klimawandel** verändern Berufe.
+
 ## Typische Fehler
 - „Nur bezahlte Arbeit ist richtige Arbeit.“
 - Berufe werden Geschlechtern zugeordnet.
@@ -50,11 +68,36 @@ Damit ein **Brot** auf deinem Tisch liegt, arbeiten viele Menschen zusammen.
 - **Berufe-Raten** mit Pantomime.
 - **Eltern-Berufe-Woche.**
 - **Betriebserkundung** (Bäckerei, Feuerwehr, Werkstatt).
+- **Berufe-Raten mit Pantomime.**
+- **Eltern-Berufe-Woche.**
+- **Betriebserkundung (Bäckerei, Feuerwehr, Werkstatt).**
+- **Berufe-Steckbrief und Interview.**
+- **Mein Traumberuf:** Bild und Text.
+- **Marktstand-Spiel:** Berufe ausprobieren.
+- **Berufe-ABC.**
+- **Zukunftswerkstatt: Berufe in 20 Jahren.**
+
+## Spiele und Methoden
+- **Berufe-Memory.**
+- **Wer bin ich?** Berufe raten.
+- **Werkzeug-Quiz:** Zuordnung.
+- **Rollenspiel Geschäft.**
+- **Pantomime.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Werkzeugkarten.
+- **Fördern:** Bekannte Berufe benennen.
+- **Fordern:** Arbeitsteilung, Wertschöpfungskette, Berufe im Wandel.
+- **Hinweis:** Berufe der Eltern nicht bewerten; Familien ohne Beschäftigung sensibel behandeln.
 
 ## Wortschatz
 - Beruf: Arbeit, die man gelernt hat
 - Arbeitsteilung: jeder macht einen Teil
 - Ehrenamt: freiwillige Arbeit ohne Bezahlung
+- Handwerk: Arbeit mit den Händen
+- Dienstleistung: Arbeit für andere
+- Ausbildung: Lernen im Beruf
+- Lohn: Bezahlung für Arbeit
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Sachgeschichten über Berufe

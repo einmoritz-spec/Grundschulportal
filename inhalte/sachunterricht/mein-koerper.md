@@ -26,6 +26,25 @@ Präventionsarbeit braucht ein Schutzkonzept der Schule und Zusammenarbeit mit E
 
 > Prävention ist Stärkung, nicht Angstmachen.
 
+### Mein Körper gehört mir
+Kinder lernen, dass sie **über ihren Körper selbst bestimmen**, dass es **gute und schlechte Geheimnisse** gibt und dass sie **Nein sagen** dürfen. **Prävention** stärkt Kinder: Selbstvertrauen, Gefühle erkennen, Vertrauenspersonen, Hilfe holen, Grenzen benennen.
+
+### Kernbotschaften (Prävention)
+- **Mein Körper gehört mir.**
+- **Ich darf Nein sagen** und Grenzen setzen.
+- **Gefühle ernst nehmen** (gute, schlechte, komische Gefühle).
+- **Es gibt gute und schlechte Geheimnisse**; schlechte Geheimnisse darf man weitererzählen.
+- **Ich hole mir Hilfe**, bis mir jemand glaubt. Niemals sind Kinder schuld.
+
+### Hilfe
+Vertrauenspersonen (Eltern, Lehrkräfte, Schulsozialarbeit), **Nummer gegen Kummer** (116 111, kostenfrei, anonym), **Hilfetelefon Sexueller Missbrauch** (0800 22 55 530), Beratungsstellen. Kinder brauchen mehrere **Erwachsene, denen sie vertrauen**.
+
+### Für Lehrkräfte
+Kinder sprechen nicht immer direkt, sondern über **Andeutungen**. Handeln Sie nach dem **Schutzkonzept der Schule**; bei Verdacht nicht selbst befragen, sondern an die zuständigen Stellen (Schulleitung, Jugendamt, Fachberatung) wenden und dokumentieren. Prävention gehört zum Bildungsauftrag; **Eltern frühzeitig informieren**.
+
+### Sprache und Begriffe
+Kinder sollten **korrekte Begriffe** für Körperteile kennen und benutzen können; das hilft ihnen, sich verständlich zu machen. **Altersgerecht** und **ohne Angst** auf Gefahren hinweisen.
+
 ## Typische Fehler
 - Gespräche werden mit Angst statt mit Stärkung geführt.
 - „Geheimnisse muss man immer für sich behalten.“
@@ -54,11 +73,36 @@ Du kannst auch die **Nummer gegen Kummer** anrufen: **116 111**.
 - **Gefühlsbarometer** im Klassenraum.
 - **Stopp-Spiel:** Ein Kind geht auf ein anderes zu, das Stopp sagt, wenn es reicht.
 - **Präventionstheater** an der Schule.
+- **Gefühlsbarometer im Klassenraum:** Täglich Stimmung anzeigen.
+- **Stopp-Spiel:** Nein sagen üben, Stopp-Zeichen mit Hand.
+- **Präventionstheater an der Schule:** Professionelle Theatergruppe.
+- **Gefühle-Karten:** Gefühle benennen und zuordnen.
+- **Mein-Netzwerk-Hand:** Fünf Finger = fünf Vertrauenspersonen.
+- **Geschichten und Bilderbücher:** Altersgerechte Bücher (Prävention).
+- **Rollenspiele:** Nein sagen, um Hilfe bitten.
+- **Elternabend:** Information über Prävention.
+
+## Spiele und Methoden
+- **Gefühle-Pantomime:** Gefühle darstellen und raten.
+- **Stopp-Übungen:** Mit Partnern Grenzen üben.
+- **Spiegelspiel:** Körperhaltung erkennen.
+- **Memory:** Gefühle und Situationen.
+- **Vertrauensspiele:** Mit Partner (freiwillig).
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Handnetzwerk, einfache Sprache.
+- **Fördern:** Gefühle erkennen, Vertrauenspersonen benennen.
+- **Fordern:** Selbstbehauptung, Medien (Internet, Chat), Grenzen online.
+- **Hinweis:** Niemand muss persönliche Erlebnisse mitteilen; Gespräche in Kleingruppen, geschützter Rahmen, Hilfen vorab klären.
 
 ## Wortschatz
 - Grenze: bis hierhin und nicht weiter
 - Vertrauensperson: jemand, dem ich mich anvertrauen kann
 - Prävention: Schutz und Vorbeugung
+- Grenze: Was jemand nicht möchte
+- Vertrauensperson: Erwachsener, dem man sich anvertrauen kann
+- Prävention: Vorbeugung
+- Selbstbestimmung: Über sich selbst entscheiden
 
 ## Bücher und Medien
 - *Das große und das kleine Nein!* (Gisela Braun, Dorothee Wolters)

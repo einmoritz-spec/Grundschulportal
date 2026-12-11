@@ -26,6 +26,21 @@ Online-Karten und Navigationsapps zeigen den eigenen Standort, können Routen be
 
 > Ein Modell des Klassenzimmers aus Schachteln hilft beim Übergang von 3D zur Draufsicht.
 
+### Von der Draufsicht zum Plan
+Kinder lernen: Eine **Karte** zeigt die Welt **von oben (Vogelperspektive)**, **verkleinert** und mit **Symbolen**. Erste Übungen: Gegenstände von oben zeichnen, Klassenzimmerplan, Schulhofplan.
+
+### Wichtige Bestandteile
+**Legende** (erklärt Symbole), **Maßstab** (z. B. 1 : 10 000: 1 cm = 100 m), **Himmelsrichtung** (Norden oben), **Farben** (blau Wasser, grün Wiese/Wald, braun Berge), **Gitternetz** (A1, B2), **Titel**.
+
+### Kartenarten
+Stadtplan, Wanderkarte, Straßenkarte, Landkarte, physische Karte, politische Karte, **Globus**, Luftbild. **Globus** zeigt die Erde ohne Verzerrung; Karten sind **Abbildungen** und immer verzerrt.
+
+### Orientierung
+Mit Karte und **Kompass** ein Ziel finden. **Standort** bestimmen, Weg beschreiben (links, rechts, geradeaus; Himmelsrichtungen).
+
+### Digitale Karten
+Google Maps, OpenStreetMap, Kartenapps: Zoomen, Navigation, **Standortdaten** (Datenschutz beachten). Kinder lernen, auch ohne Navi zu orientieren und kritisch mit Apps umzugehen.
+
 ## Typische Fehler
 - Gegenstände werden in Seitenansicht in den Plan gezeichnet.
 - Maßstab wird nicht beachtet, Größenverhältnisse stimmen nicht.
@@ -53,17 +68,47 @@ Die **Legende** erklärt dir, was die Zeichen auf der Karte bedeuten.
 ## Versuche
 ### Vom Modell zum Plan
 Mit Schachteln das Klassenzimmer nachbauen, von oben fotografieren, Umrisse nachzeichnen.
+### Maßstab erleben
+Strecke auf Schulhof (10 m) messen und auf Papier im Maßstab 1:100 (10 cm) einzeichnen.
+
+### Vogelperspektive
+Gegenstände auf dem Tisch fotografieren (von oben) und mit Zeichnung vergleichen.
 
 ## Unterrichtsideen
 - **Schatzkarte** für den Schulhof erstellen.
 - **Orientierungslauf** mit Plan.
 - **Stadtrallye** mit Karte und Aufgaben.
+- **Schatzkarte für den Schulhof erstellen.**
+- **Orientierungslauf mit Plan.**
+- **Stadtrallye mit Karte und Aufgaben.**
+- **Klassenzimmerplan zeichnen oder bauen.**
+- **Modell-Stadt aus Kartons mit Plan.**
+- **Digitale Karte (OpenStreetMap) erkunden.**
+- **Wunschkarte:** Eigene Insel mit Legende zeichnen.
+- **Globus und Weltkarte vergleichen.**
+
+## Spiele und Methoden
+- **Schatzsuche mit Plan.**
+- **Kartensymbole-Memory.**
+- **Bewegungsspiel Himmelsrichtungen.**
+- **Montagsmaler Kartenzeichen.**
+- **Länder-Rate.**
+
+## Differenzierung
+- **Hilfen:** Vorgezeichnete Pläne, Symbolkarten.
+- **Fördern:** Plan lesen, Wege beschreiben.
+- **Fordern:** Maßstab rechnen, Karten zeichnen, Karten vergleichen.
+- **Hinweis:** Digitale Karten datenschutzbewusst nutzen.
 
 ## Wortschatz
 - Grundriss: Zeichnung von oben
 - Legende: Erklärung der Kartenzeichen
 - Maßstab: gibt an, wie stark verkleinert ist
 - Globus: Modell der Erde als Kugel
+- Vogelperspektive: Sicht von oben
+- Maßstab: Verhältnis von Karte zu Wirklichkeit
+- Himmelsrichtung: Norden, Osten, Süden, Westen
+- Atlas: Kartenbuch
 
 ## Bücher und Medien
 - Diercke- und Westermann-Grundschulatlanten

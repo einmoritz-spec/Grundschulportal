@@ -18,6 +18,18 @@ Im Keimversuch wird immer nur **eine Bedingung verändert** (z. B. mit/ohne Wass
 
 > Kresse keimt in 1–2 Tagen, Bohnen in etwa einer Woche – ideal für die Schule.
 
+### Was Pflanzen zum Wachsen brauchen
+Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker (**Fotosynthese**) und geben dabei Sauerstoff ab. Samen keimen auch ohne Licht, sobald **Wasser und Wärme** da sind; später brauchen sie Licht.
+
+### Aufbau einer Pflanze
+**Wurzel** (verankert, nimmt Wasser und Nährstoffe auf), **Spross/Stängel** (trägt und leitet), **Blätter** (Fotosynthese), **Blüte** (Fortpflanzung), **Frucht und Samen** (Verbreitung). Kinder zeichnen und beschriften Pflanzen und erkennen, wie Teile zusammenarbeiten.
+
+### Verschiedene Keimlinge
+Die **Bohne** (Zweikeimblättrige) keimt mit einer Wurzel, dann zeigt sich ein gebogener Spross. Der **Mais** oder **Weizen** (Einkeimblättrige) bildet ein einzelnes Keimblatt. In der Grundschule genügt: Alle Samen enthalten einen **kleinen Pflanzenkeim** und einen **Vorrat**.
+
+### Wachstum beobachten
+Wachstum lässt sich **messen** (cm pro Woche), **zeichnen** und **fotografieren**. Das **Wachstumstagebuch** verbindet Sachunterricht, Mathematik und Deutsch. Wichtig: **Fehlschläge** (Samen faulen, Pflanzen vertrocknen) sind Lerngelegenheiten.
+
 ## Typische Fehler
 - „Pflanzen fressen Erde.“ (Die Erde liefert Wasser und Mineralstoffe, die Nahrung bildet die Pflanze selbst.)
 - Beim Versuch werden mehrere Bedingungen gleichzeitig verändert.
@@ -52,17 +64,47 @@ Ein Samen braucht **Wasser** und **Wärme**, damit er keimt. Danach braucht die 
 
 ### Bohnenglas
 Eine eingeweichte Bohne zwischen Glaswand und nasses Küchenpapier stecken. So sieht man Wurzel und Spross wachsen.
+### Licht und Dunkel
+Gleiche Bohnenkeimlinge: einer im Hellen, einer im Dunkeln, einer im Schrank mit Licht von der Seite. Täglich beobachten und zeichnen. Ergebnis: Ohne Licht werden Pflanzen lang, dünn und blass; sie wachsen zum Licht hin.
+
+### Wasser und Wurzel
+Bohnen in einem Glas mit nassem Küchenpapier keimen lassen; Wurzeln wachsen zuerst und immer nach unten (Schwerkraft). Glas drehen und beobachten: Die Wurzel biegt sich wieder nach unten.
 
 ## Unterrichtsideen
 - **Klassengarten** auf der Fensterbank mit Wachstumskalender.
 - **Samensammlung** aus Obst und Gemüse.
 - **Schulgarten:** eigene Beete anlegen (in Thüringen eigenes Fach).
+- **Klassengarten auf der Fensterbank mit Wachstumskalender:** Bohnen, Kresse, Radieschen, Sonnenblumen.
+- **Samensammlung aus Obst und Gemüse:** Kerne von Apfel, Kürbis, Tomate, Paprika sammeln, vergleichen und aussäen.
+- **Wachstumstagebuch:** Messen, zeichnen, fotografieren.
+- **Zeitraffer-Film:** Mit Tablet jeden Tag ein Foto und daraus einen Film machen.
+- **Pflanzen-Steckbrief:** Wurzel, Stängel, Blatt, Blüte, Frucht.
+- **Kresse-Igel:** Kressesamen auf nassen Wattebausch (Eierschale) keimen lassen.
+- **Pflanzen als Mitbewohner:** Pflege der Klassenzimmerpflanzen übernehmen.
+- **Pflanzenwerkstatt:** Stecklinge ziehen (Usambaraveilchen, Zimmerlinde, Grünlilie).
+
+## Spiele und Methoden
+- **Pflanzenteile-Memory:** Bild und Name.
+- **Wachsen-Spiel:** Kinder spielen Samen, Keimen, Wachsen als Bewegungsspiel.
+- **Pflanzen-Quiz:** „Wer bin ich? Ich nehme Wasser auf und halte die Pflanze fest.“
+- **Samenspiel:** Samen erkennen, ordnen, wiegen.
+- **Gartenrätsel:** Rätsel zu Pflanzenteilen.
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Schritt-für-Schritt-Anleitung, Wortspeicher, Beobachtungsbogen mit Ankreuzen.
+- **Fördern:** Handelnd säen und beobachten, mündlich beschreiben.
+- **Fordern:** Mehrere Versuche vergleichen, Messwerte im Diagramm, Vermutungen aufstellen und prüfen.
+- **Sicherheit:** Hände waschen nach Erde, auf Allergien achten.
 
 ## Wortschatz
 - keimen: aus dem Samen wächst eine Pflanze
 - Wurzel: Pflanzenteil in der Erde
 - Stängel: trägt Blätter und Blüte
 - Samen: daraus wächst eine neue Pflanze
+- Keimling: Junge Pflanze aus dem Samen
+- Fotosynthese: Bildung von Zucker mit Licht
+- Nährstoffe: Stoffe, die Pflanzen aus dem Boden nehmen
+- Spross: Oberirdischer Teil der Pflanze
 
 ## Bücher und Medien
 - Löwenzahn (ZDF): Folgen zu Pflanzen

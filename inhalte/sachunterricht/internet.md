@@ -28,6 +28,24 @@ Beleidigungen oder bloßstellende Fotos in Chats verbreiten sich schnell und ble
 
 > Viele Messenger sind erst ab 13 bzw. 16 Jahren erlaubt.
 
+### Was ist das Internet?
+Das **Internet** ist ein weltweites Netz aus vielen Computern. Informationen werden über **Server** zu **Geräten** geschickt. Das **World Wide Web** ist ein Teil davon. **Browser** zeigen Webseiten; **Suchmaschinen** helfen beim Suchen (Kindersuchmaschinen: fragFINN, Blinde Kuh, Helles Köpfchen).
+
+### Grundbegriffe
+**Webseite, Link, E-Mail, App, WLAN, Download, Upload, Cloud, Passwort, Konto**. Das Internet speichert Spuren; **nichts ist ganz privat**.
+
+### Sicher im Netz
+**Persönliche Daten** schützen (Name, Adresse, Schule, Fotos). **Starke Passwörter** (lang, mit Zahl und Zeichen, nicht teilen). Nicht auf **unbekannte Links** klicken; **keine Fremden** treffen. Bei **unangenehmen Inhalten** Erwachsene fragen.
+
+### Datenschutz
+Daten sind **wertvoll** (Werbung, Profile). **Einwilligung** bei Apps, Cookies. **Recht am eigenen Bild**: Fotos anderer nur mit Erlaubnis. Messenger-Regeln: Altersgrenzen (WhatsApp ab 13, TikTok ab 13) beachten.
+
+### Cybermobbing
+Beleidigungen oder Bloßstellen im Netz: **Nicht antworten**, **Beweise sichern (Screenshot)**, **blockieren**, **Erwachsene informieren**, ggf. melden. Opfer sind **nicht schuld**. Beratungsstellen: Nummer gegen Kummer, Juuuport, klicksafe.
+
+### Kritisch prüfen
+Quellen vergleichen, **Absender** ansehen, **Datum**, **Beweisbild**. Künstliche Intelligenz kann Texte und Bilder erzeugen; **nicht alles ist echt**.
+
 ## Typische Fehler
 - Gleiches Passwort für alles oder Passwort „1234“.
 - Fotos von anderen ohne Erlaubnis verschicken.
@@ -54,12 +72,37 @@ Ein gutes **Passwort** ist lang und geheim. Wenn dir im Internet etwas komisch v
 - **Internet-Führerschein** (z. B. Internet-ABC).
 - **Passwort-Wettbewerb:** Wer erfindet den besten Merksatz?
 - **Chat-Regeln** als Klassenplakat.
+- **Internet-Führerschein (z. B. Internet-ABC).**
+- **Passwort-Wettbewerb:** Starke Passwörter.
+- **Chat-Regeln als Klassenplakat.**
+- **Kindersuchmaschine ausprobieren.**
+- **Forscher-Aufgabe:** Ein Thema im Netz recherchieren.
+- **Spaziergang durchs Internet:** Weg einer E-Mail.
+- **Fake-Bilder erkennen.**
+- **Elternabend zu Medienerziehung.**
+
+## Spiele und Methoden
+- **Memory: Netz-Begriffe.**
+- **Sicher oder unsicher? (Ampelspiel).**
+- **Rollenspiel: Fremde im Chat.**
+- **Quiz: Datenschutz.**
+- **Passwort-Bingo.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, einfache Regeln, Merkzettel.
+- **Fördern:** Sicheres Verhalten, Passwörter.
+- **Fordern:** Quellen prüfen, Datenschutz, Algorithmen.
+- **Hinweis:** Nicht alle Kinder haben Geräte; Schulgeräte nutzen; Nutzungsregeln der Schule beachten.
 
 ## Wortschatz
 - Browser: Programm für Internetseiten
 - Passwort: geheimes Kennwort
 - Datenschutz: Schutz persönlicher Informationen
 - Cybermobbing: Mobbing im Internet
+- Server: Computer, der Daten bereitstellt
+- Link: Verbindung zu einer Seite
+- Cookie: Kleine Datei der Webseite
+- Datenschutz: Schutz persönlicher Daten
 
 ## Bücher und Medien
 - Internet-ABC (internet-abc.de) mit Surfschein

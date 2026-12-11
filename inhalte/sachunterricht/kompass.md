@@ -21,6 +21,21 @@ Karte so drehen, dass ihr Norden (oben) mit dem Norden in der Wirklichkeit über
 
 > Merkspruch für die Reihenfolge im Uhrzeigersinn: „Nie ohne Seife waschen“ (N – O – S – W).
 
+### Himmelsrichtungen
+**Norden, Osten, Süden, Westen** (und Zwischenrichtungen NO, SO, SW, NW). Merkspruch: **N**ie **O**hne **S**eife **W**aschen. **Sonne** geht im **Osten** auf, steht mittags im **Süden** (in Deutschland) und geht im **Westen** unter.
+
+### Orientierung an der Sonne
+Sonnenstand, Schatten, **Sonnenuhr**; mit Uhr und Sonne: Stundenzeiger auf die Sonne, Winkelhalbierende zur 12 zeigt nach Süden (auf der Nordhalbkugel). Schatten sind morgens lang, mittags kurz, abends lang.
+
+### Der Kompass
+Eine **Magnetnadel** richtet sich nach dem **Magnetfeld der Erde** aus; die rote Spitze zeigt nach **Norden**. Kompass: **flach halten**, Abstand zu Metall/Magneten, **Kompassdose drehen**, bis N oben ist.
+
+### Karte einnorden
+Karte so drehen, dass **Norden der Karte** zum **Norden des Kompasses** zeigt. Dann stimmen Karte und Umgebung überein.
+
+### Andere Orientierungshilfen
+Sterne (**Polarstern** zeigt Norden), Moos am Baum (unzuverlässig!), Kirche (Altar im Osten), GPS. Kinder erfahren: Mehrere Hinweise kombinieren.
+
 ## Typische Fehler
 - Osten und Westen werden vertauscht.
 - „Norden ist oben“ wird wörtlich verstanden (Norden ist eine Richtung, nicht oben).
@@ -48,16 +63,46 @@ Die Sonne geht im **Osten** auf und im **Westen** unter.
 ## Versuche
 ### Schattenstab
 Einen Stab senkrecht in die Erde stecken und alle Stunde die Schattenspitze markieren. Zur Mittagszeit ist der Schatten am kürzesten und zeigt nach Norden.
+### Kompass prüfen
+Kompass auf Tisch legen, Magnete und Eisen annähern: Die Nadel weicht ab. Kinder erkennen Störeinflüsse.
+
+### Schattenuhr
+Stab aufstellen, stündlich den Schatten markieren und Länge messen: Sonne wandert, Schatten wandert.
 
 ## Unterrichtsideen
 - **Kompass-Rallye** auf dem Schulhof.
 - **Windrose** auf den Boden malen.
+- **Kompass-Rallye auf dem Schulhof.**
+- **Windrose auf den Boden malen.**
+- **Orientierungswanderung mit Karte und Kompass.**
+- **Schatzsuche mit Himmelsrichtungen.**
+- **Sonnenuhr bauen.**
+- **Himmelsrichtungen im Klassenzimmer markieren.**
+- **Kompass selber bauen.**
+- **Polarstern finden (Abendveranstaltung).**
+
+## Spiele und Methoden
+- **Himmelsrichtungs-Bewegungsspiel.**
+- **Schatzkarte mit Kompass.**
+- **Kompass-Memory.**
+- **Wer findet den Weg?** Staffel.
+- **Himmelsrichtungs-Quiz.**
+
+## Differenzierung
+- **Hilfen:** Kompass mit Beschriftung, Karte mit Raster.
+- **Fördern:** Norden finden, Haupt-Himmelsrichtungen.
+- **Fordern:** Karte einnorden, Marschzahl, Peilung.
+- **Sicherheit:** Gruppen im Gelände nicht allein lassen.
 
 ## Wortschatz
 - Himmelsrichtung: Norden, Osten, Süden, Westen
 - Kompass: Gerät, das Norden anzeigt
 - Windrose: Darstellung aller Himmelsrichtungen
 - einnorden: Karte nach Norden ausrichten
+- Magnetnadel: Nadel des Kompasses
+- Windrose: Zeichnung der Himmelsrichtungen
+- Peilung: Richtung zu einem Ziel
+- Polarstern: Stern im Norden
 
 ## Bücher und Medien
 - *Was ist was – Karten und Kompass*

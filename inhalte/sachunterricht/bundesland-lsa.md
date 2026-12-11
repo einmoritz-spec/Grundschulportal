@@ -32,6 +32,21 @@ Das Landeswappen vereint Zeichen der früheren Landesteile, darunter den **Bäre
 
 > Der Lehrplan Sachsen-Anhalt nennt ausdrücklich Landkreise, Kreisstädte, Magdeburg, Harz, Nationalpark Harz und Biosphärenreservat Mittelelbe.
 
+### Sachsen-Anhalt im Überblick
+**Landeshauptstadt: Magdeburg**. Größte Stadt: **Halle (Saale)**. Weitere Städte: Dessau-Roßlau, Wittenberg, Stendal, Halberstadt, Quedlinburg, Naumburg, Merseburg. Nachbarn: Niedersachsen, Brandenburg, Sachsen, Thüringen.
+
+### Landschaft
+Norden: **Altmark** (flach, Wälder, Elbniederung). Mitte: **Magdeburger Börde** (sehr fruchtbarer Boden), **Elbe**. Süden: **Harz** (höchster Berg **Brocken**, 1141 m), **Saale-Unstrut-Gebiet** (Weinbau), **Fläming**. Flüsse: **Elbe, Saale, Mulde, Unstrut, Bode**. Seen: Süßer und Salziger See, Goitzsche.
+
+### Natur und Kultur
+**Biosphärenreservat Mittelelbe**, **Nationalpark Harz**, **Gartenreich Dessau-Wörlitz**. UNESCO-Welterbe: **Quedlinburg**, **Naumburger Dom**, **Bauhaus in Dessau**, **Lutherstätten (Wittenberg, Eisleben)**. **Himmelsscheibe von Nebra** (rund 3 600 Jahre alt, älteste konkrete Himmelsdarstellung). **Magdeburger Dom**, **Burg Falkenstein**.
+
+### Wappen und Politik
+Das Wappen vereint Symbole früherer Gebiete (u. a. Adler und Bär); die Landesflagge ist **gelb-schwarz**. Sachsen-Anhalt hat **11 Landkreise** und **3 kreisfreie Städte** (Magdeburg, Halle, Dessau-Roßlau). Der **Landtag** sitzt in Magdeburg. „**Land der Frühaufsteher**“ ist ein bekannter Slogan.
+
+### Geschichte
+Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser Otto I., Magdeburg).
+
 ## Für Kinder
 **Sachsen-Anhalt** hat als Landeshauptstadt **Magdeburg** an der **Elbe**. Der höchste Berg ist der **Brocken** im **Harz**.
 
@@ -54,12 +69,37 @@ Bei **Nebra** wurde eine uralte **Himmelsscheibe** gefunden – sie zeigt Sonne,
 - **Sachsen-Anhalt-Puzzle** der Landkreise.
 - **Landtag in Magdeburg** besuchen.
 - **Arche Nebra** oder Landesmuseum Halle besuchen.
+- **Sachsen-Anhalt-Puzzle der Landkreise.**
+- **Landtag in Magdeburg besuchen.**
+- **Arche Nebra oder Landesmuseum Halle besuchen.**
+- **Harzausflug (Brocken).**
+- **Bauhaus-Werkstatt:** Geometrische Formen und Farben.
+- **Lutherstadt Wittenberg erkunden.**
+- **Börde-Besuch:** Zuckerrübenanbau.
+- **Sachsen-Anhalt-Quiz.**
+
+## Spiele und Methoden
+- **Memory: Sehenswürdigkeiten.**
+- **Landkreis-Bingo.**
+- **Flüsse-Puzzle.**
+- **Stadt-Land-Fluss.**
+- **Himmelsscheiben-Puzzle.**
+
+## Differenzierung
+- **Hilfen:** Karte mit Beschriftung, Bildkarten.
+- **Fördern:** Hauptstadt, Wappen, Heimatort.
+- **Fordern:** Naturräume, Geschichte, Politik, Vergleich.
+- **Hinweis:** Vorkenntnisse über das Land sehr unterschiedlich; Heimatorte der Kinder einbeziehen.
 
 ## Wortschatz
 - Landeshauptstadt: Sitz der Landesregierung
 - Kreisstadt: Hauptort eines Landkreises
 - Börde: fruchtbare Ebene
 - Biosphärenreservat: Schutzgebiet, in dem Mensch und Natur zusammenleben
+- Börde: Fruchtbare Landschaft
+- Brocken: Höchster Harzberg
+- Biosphärenreservat: Besonders geschütztes Gebiet
+- Himmelsscheibe: Fund von Nebra
 
 ## Bücher und Medien
 - Landtag Sachsen-Anhalt: Angebote für Schulen

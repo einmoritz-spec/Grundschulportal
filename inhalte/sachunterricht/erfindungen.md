@@ -27,6 +27,28 @@ Jede Erfindung hat Vor- und Nachteile: Das Auto macht mobil, verursacht aber Abg
 
 > Regional: Optik aus Jena (Zeiss), Bauhaus-Design aus Weimar und Dessau, Gutenberg aus Mainz (nahe Hessen).
 
+### Erfindungen verändern Leben
+**Erfindungen** erleichtern Arbeit, Reisen, Kommunikation, Gesundheit und Alltag. Beispiele: **Rad, Feuer, Schrift, Buchdruck (Gutenberg, um 1450), Dampfmaschine, Glühlampe, Telefon, Auto, Fahrrad, Flugzeug, Computer, Internet**.
+
+### Wichtige Beispiele
+- **Rad** (ca. 3500 v. Chr.): Transport.
+- **Papier und Buchdruck:** Wissen verbreiten.
+- **Dampfmaschine (James Watt):** Industrie, Eisenbahn.
+- **Glühlampe (Edison, Goebel):** Licht.
+- **Telefon (Bell, Reis):** Gespräche über Entfernung.
+- **Auto (Carl Benz 1886):** Mobilität.
+- **Computer und Smartphone:** Digitale Welt.
+- Thüringen und Umgebung: **Carl Zeiss in Jena** (Optik), **Gutenberg-Museum Mainz** (Nachbarland), **Magdeburger Halbkugeln (Otto von Guericke)**, **Bauhaus**.
+
+### Zeitbegriffe
+Jahrhundert, Jahrtausend, v. Chr./n. Chr. Reihenfolge am Zeitstrahl. Kinder lernen, historische Zeiträume einzuordnen.
+
+### Folgen bewerten
+Erfindungen haben **Vorteile und Nachteile** (Auto: Mobilität, aber Abgase). Kinder diskutieren: Brauchen wir alles? Was wäre ohne Strom oder Handy?
+
+### Erfinden heute
+Kinder können auch selbst **erfinden**: Problem erkennen, Idee skizzieren, Modell bauen, testen, verbessern.
+
 ## Typische Fehler
 - Das 20. Jahrhundert wird für die 2000er gehalten.
 - Erfindungen werden einer einzigen Person zugeschrieben, obwohl viele beteiligt waren.
@@ -57,11 +79,36 @@ Buchstaben spiegelverkehrt in Kartoffeln schnitzen und drucken – wie Gutenberg
 - **Erfinder-Zeitleiste** über die Klassenwand.
 - **Museumsbesuch** (Technikmuseum, Gutenberg-Museum Mainz).
 - **Erfinderwerkstatt** mit Bastelmaterial.
+- **Erfinder-Zeitleiste über die Klassenwand.**
+- **Museumsbesuch (Technikmuseum, Gutenberg-Museum Mainz, Optisches Museum Jena, Deutsches Museum).**
+- **Erfinderwerkstatt mit Bastelmaterial.**
+- **Ein Tag ohne Strom:** Was fehlt uns?
+- **Buchdruck ausprobieren:** Stempeldruck.
+- **Erfinder-Steckbriefe.**
+- **Erfinder-Messe:** Kinder präsentieren eigene Erfindungen.
+- **Alte Geräte untersuchen:** Telefon, Schreibmaschine, Plattenspieler.
+
+## Spiele und Methoden
+- **Erfindungen-Memory.**
+- **Zeitstrahl-Karten ordnen.**
+- **Wer erfand es?** Quiz.
+- **Erfinder-Pantomime.**
+- **Rätsel: Was ist das für ein Gerät?**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Zeitstrahl, Beispielkarten.
+- **Fördern:** Wenige Erfindungen und ihre Zeit.
+- **Fordern:** Folgen bewerten, Quellen recherchieren, Erfindungen weiterentwickeln.
+- **Hinweis:** Erfindungen auch aus anderen Kulturen (Schießpulver, Papier, Kompass aus China) beachten.
 
 ## Wortschatz
 - Erfindung: etwas Neues, das sich jemand ausgedacht hat
 - Jahrhundert: 100 Jahre
 - Zeitleiste: Linie mit Ereignissen in zeitlicher Reihenfolge
+- Erfindung: Neu geschaffene Sache
+- Jahrhundert: 100 Jahre
+- Zeitleiste: Linie mit Jahreszahlen
+- Industrie: Herstellung von Waren in Fabriken
 
 ## Bücher und Medien
 - *Was ist was – Erfindungen* (Tessloff)

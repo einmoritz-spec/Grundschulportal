@@ -34,6 +34,24 @@ Ein rot-weiß gestreifter **Löwe** auf blauem Grund, umgeben von **acht silbern
 
 > In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema.
 
+### Thüringen im Überblick
+Thüringen liegt in der **Mitte Deutschlands**. **Landeshauptstadt: Erfurt**. Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen. Es heißt „**Das grüne Herz Deutschlands**“.
+
+### Landschaft
+**Thüringer Wald** mit **Rennsteig** (Wanderweg), **Thüringer Becken** (fruchtbar), **Rhön**, **Harz** (Südharz), **Kyffhäuser**, **Saaletal**. Höchster Berg: **Großer Beerberg (983 m)**. Flüsse: **Saale, Werra, Unstrut, Ilm, Gera**. Stauseen: Bleiloch, Hohenwarte (Saalekaskade).
+
+### Natur und Kultur
+Nationalpark **Hainich** (Buchenwälder, UNESCO-Weltnaturerbe). **Wartburg** bei Eisenach (Luther übersetzte hier das Neue Testament), **Weimar** (Goethe, Schiller, Bauhaus), **Erfurt** (Dom, Krämerbrücke, Altstadt, jüdisches Erbe, UNESCO), **Gotha**. **Thüringer Bratwurst**, **Klöße**, **Zwiebelmarkt (Weimar)**. Volksfeste, Weihnachtsmärkte. Spielzeugstadt **Sonneberg** (Puppen), **Lauscha** (Glaskunst).
+
+### Wappen und Politik
+Wappen: **Löwe mit acht Sternen** (je Stern ein früheres Gebiet). Thüringen hat **17 Landkreise** und **6 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar, Eisenach). Der **Landtag** sitzt in Erfurt.
+
+### Geschichte
+Wiedervereinigung 1990: Thüringen wird neu gegründet. Davor: Teil der **DDR** (Bezirke Erfurt, Gera, Suhl).
+
+### Erinnern
+Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben altersgerecht Erinnerungskultur, möglichst im Gespräch und mit Begleitung.
+
 ## Für Kinder
 **Thüringen** heißt das **grüne Herz Deutschlands**, weil es so viel Wald hat. Die Landeshauptstadt ist **Erfurt**.
 
@@ -56,11 +74,36 @@ Auf dem **Rennsteig** kann man weit durch den Thüringer Wald wandern.
 - **Thüringenpuzzle** der Landkreise.
 - **Landtag in Erfurt** besuchen.
 - **Sagenwanderung** in der Region.
+- **Thüringenpuzzle der Landkreise.**
+- **Landtag in Erfurt besuchen.**
+- **Sagenwanderung in der Region.**
+- **Besuch der Wartburg und Weimar.**
+- **Rennsteig-Wanderung.**
+- **Thüringer Klöße selbst machen.**
+- **Nationalpark Hainich (Baumkronenpfad).**
+- **Thüringen-Quiz mit Karte.**
+
+## Spiele und Methoden
+- **Thüringen-Memory.**
+- **Flüsse-Puzzle.**
+- **Landkreis-Bingo.**
+- **Stadt-Land-Fluss.**
+- **Wer bin ich?**
+
+## Differenzierung
+- **Hilfen:** Karte mit Beschriftung, Bildkarten.
+- **Fördern:** Hauptstadt, Wappen, Heimatort.
+- **Fordern:** Landkreise, Landschaften, Geschichte, Vergleich der Länder.
+- **Hinweis:** Gedenkstättenbesuche altersangemessen vorbereiten.
 
 ## Wortschatz
 - Landeshauptstadt: Sitz der Landesregierung
 - Rennsteig: Kammweg im Thüringer Wald
 - Landkreis: Teil des Bundeslands
+- Rennsteig: Bekannter Höhenwanderweg
+- Wartburg: Burg bei Eisenach
+- kreisfreie Stadt: Stadt ohne Landkreis
+- Hainich: Nationalpark
 
 ## Bücher und Medien
 - Thüringer Landtag: Angebote für Kinder

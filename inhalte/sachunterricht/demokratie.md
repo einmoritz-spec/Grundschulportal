@@ -26,6 +26,24 @@ schlagworte: Demokratie, Wahl, Abstimmung, Mehrheit, Minderheit, Klassensprecher
 
 > Wichtig: Meinungen begründen und andere Meinungen respektieren – auch wenn man verliert.
 
+### Was ist Demokratie?
+**Demokratie** heißt **Herrschaft des Volkes**: Die Menschen bestimmen mit, durch **Wahlen**, **Abstimmungen** und **Beteiligung**. **Mehrheit entscheidet**, aber **Minderheiten werden geschützt**. Grundlagen: **Grundgesetz**, Meinungsfreiheit, Pressefreiheit, Gewaltenteilung.
+
+### In Klasse und Schule
+**Klassenrat**, **Klassensprecher**, **Schülerrat**, **Abstimmungen** (Handzeichen, geheim), **Kompromiss** und **Konsens**. Kinder erleben **Mitbestimmung** und üben, Meinungen zu äußern.
+
+### In Gemeinde, Land und Bund
+**Gemeinde**: Bürgermeister, Gemeinderat. **Land**: Landtag (Landesregierung, Ministerpräsident). **Bund**: Bundestag, Bundesregierung (Kanzler), Bundesrat, Bundespräsident. **Europa**: Europäisches Parlament. Kinder lernen, **wer wofür zuständig ist**.
+
+### Wahlgrundsätze (vereinfacht)
+**Allgemein, unmittelbar, frei, gleich, geheim.** Wählen darf ab **18** (bei Kommunal- und Landtagswahlen in manchen Bundesländern ab 16; Regelung prüfen). **Wahlkabine, Urne, Stimmzettel.**
+
+### Gewaltenteilung
+**Gesetzgebung** (Parlament), **Regierung/Verwaltung**, **Rechtsprechung** (Gerichte). Sie kontrollieren einander. So wird Machtmissbrauch verhindert.
+
+### Demokratie und Diktatur
+Kinder vergleichen: Wo dürfen Menschen ihre Meinung sagen, wo nicht? Hinweis auf **DDR-Geschichte** (Thüringen, Sachsen-Anhalt): friedliche Revolution 1989.
+
 ## Typische Fehler
 - „Mehrheit hat immer recht.“
 - Beliebtheit statt Eignung bei der Klassensprecherwahl.
@@ -51,12 +69,37 @@ Bei der **Klassensprecherwahl** ist die Wahl **geheim**: Niemand sieht, wen du w
 - **Klassensprecherwahl** mit Wahlkabine und Urne.
 - **Besuch** im Rathaus oder Landtag.
 - **Kinderparlament** oder Kinder-Bürgermeister-Sprechstunde.
+- **Klassensprecherwahl mit Wahlkabine und Urne.**
+- **Besuch im Rathaus oder Landtag.**
+- **Kinderparlament oder Kinder-Bürgermeister-Sprechstunde.**
+- **Klassenrat einführen.**
+- **Wahlkampf-Spiel:** Kandidaten für Klassenfest.
+- **Demokratie-Plakat.**
+- **Politiker einladen und befragen.**
+- **Kinderzeitung über Wahlen lesen.**
+
+## Spiele und Methoden
+- **Abstimmungsspiel:** Wohin gehen wir? (Mehrheit und Minderheit).
+- **Rollenspiel Gemeinderat.**
+- **Memory: Wer ist zuständig?**
+- **Quiz.**
+- **Vier-Ecken-Spiel.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, einfache Begriffe, Struktur-Plakat.
+- **Fördern:** Abstimmung erleben, Klassensprecher wählen.
+- **Fordern:** Gewaltenteilung, Bundestag und Landtag, Wahlgrundsätze.
+- **Hinweis:** Parteipolitisch **neutral** bleiben (Beutelsbacher Konsens); keine Wahlempfehlungen.
 
 ## Wortschatz
 - Demokratie: Herrschaft des Volkes
 - Mehrheit: die meisten Stimmen
 - Landtag: Parlament eines Bundeslands
 - geheim: niemand darf es sehen
+- Mehrheit: Mehr als die Hälfte
+- Wahl: Entscheidung durch Stimmen
+- Grundgesetz: Verfassung Deutschlands
+- Parlament: Gewählte Volksvertretung
 
 ## Bücher und Medien
 - Bundeszentrale für politische Bildung: Hanisauland (Kinderseite)

@@ -21,6 +21,21 @@ Licht ausschalten, Stoßlüften statt Kipp-Fenster, Heizung herunterdrehen, kurz
 
 > Fast alle Energie auf der Erde stammt ursprünglich von der Sonne.
 
+### Was ist Energie?
+**Energie** ist die Fähigkeit, **Arbeit zu verrichten**, etwas zu bewegen, zu erwärmen oder zu beleuchten. Sie kann **nicht entstehen oder verschwinden**, nur **umgewandelt** werden (z. B. Sonnenlicht → Strom → Licht). Einheit: **Joule, Kilowattstunde (kWh)**.
+
+### Energiequellen
+**Fossile** (Kohle, Erdöl, Erdgas): begrenzt, setzen CO₂ frei. **Erneuerbare** (Sonne, Wind, Wasser, Biomasse, Erdwärme): unerschöpflich. Kernenergie: Uran, radioaktiver Abfall. Deutschland steigt aus Kohle und Kernenergie aus und baut Wind und Solar aus.
+
+### Energie im Alltag
+Heizen, Strom, Verkehr. **Energieumwandlungen**: Glühlampe (Strom → Licht + Wärme), Fahrrad (Muskelkraft → Bewegung), Solarzelle. **Wirkungsgrad:** LEDs sind effizienter als Glühlampen.
+
+### Energie sparen
+Licht aus, **Stand-by vermeiden**, richtig lüften, Heizung herunterdrehen, LED, **Fahrrad statt Auto**, Geräte mit Energielabel. Klimaschutz beginnt im Kleinen.
+
+### Klimawandel
+Verbrennen fossiler Energie erhöht CO₂ in der Luft, das **Treibhauseffekt** verstärkt. Folgen: Erwärmung, Extremwetter, steigende Meere.
+
 ## Typische Fehler
 - „Energie wird verbraucht“ – sie wird umgewandelt (oft in nicht mehr nutzbare Wärme).
 - Strom „kommt aus der Steckdose“ – woher er erzeugt wird, bleibt unklar.
@@ -48,15 +63,45 @@ Kleine Solarzelle mit Motor und Propeller verbinden. In der Sonne, im Schatten u
 
 ### Schwarz und weiß in der Sonne
 Zwei Gläser Wasser, eines in schwarzes, eines in weißes Papier wickeln, in die Sonne stellen. Nach einer Stunde Temperatur messen.
+### Energieumwandlung sichtbar
+Handkurbel-Lampe: Muskelkraft wird in Strom und Licht umgewandelt.
+
+### Sonnenwärme
+Zwei Gläser Wasser, eines schwarz abgedunkelt, in die Sonne: Das dunkle wird wärmer.
 
 ## Unterrichtsideen
 - **Energiedetektive** an der Schule.
 - **Windkraft- oder Solarpark** besuchen.
+- **Energiedetektive an der Schule:** Heizung, Licht, Geräte untersuchen.
+- **Windkraft- oder Solarpark besuchen.**
+- **Solarkocher bauen.**
+- **Energiespar-Wochen:** Messen und vergleichen.
+- **Stromzähler ablesen.**
+- **Modell eines Windrads bauen.**
+- **Fahrrad-Generator:** Fahrrad erzeugt Strom.
+- **Energieplakat:** Fossile und erneuerbare.
+
+## Spiele und Methoden
+- **Energiequellen-Memory.**
+- **Umwandlungs-Kette:** Karten legen.
+- **Quiz: Energiesparen.**
+- **Energie-Detektiv-Bingo.**
+- **Pantomime: Energie.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Beispiele, Wortspeicher.
+- **Fördern:** Energiequellen erkennen, einfache Sparmaßnahmen.
+- **Fordern:** Umwandlungen, Klimawandel, Stromverbrauch berechnen.
+- **Hinweis:** Zukunftsängste behutsam besprechen; handlungsorientiert bleiben.
 
 ## Wortschatz
 - Energie: Kraft, um etwas zu bewegen, zu erwärmen oder zu beleuchten
 - erneuerbar: geht nicht aus
 - fossil: aus Resten früherer Lebewesen entstanden (Kohle, Öl, Gas)
+- fossil: Aus alten Pflanzen und Tieren entstanden
+- Umwandlung: Energie wird in andere Form gebracht
+- Solarzelle: Wandelt Licht in Strom
+- Treibhauseffekt: Erwärmung durch Gase in der Luft
 
 ## Bücher und Medien
 - Planet Schule: Energie

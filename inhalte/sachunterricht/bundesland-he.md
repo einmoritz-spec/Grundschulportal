@@ -30,6 +30,21 @@ Der **hessische Löwe**, rot-weiß gestreift, auf blauem Grund.
 
 > Eigene Gemeinde und Landkreis zuerst – dann Schritt für Schritt das ganze Land.
 
+### Hessen im Überblick
+Hessen liegt in der **Mitte Deutschlands**. **Landeshauptstadt: Wiesbaden**; größte Stadt: **Frankfurt am Main** (Finanzzentrum, Flughafen, Messe). Weitere Städte: Kassel, Darmstadt, Offenbach, Gießen, Marburg, Fulda. Nachbarländer: Niedersachsen, NRW, Rheinland-Pfalz, Baden-Württemberg, Bayern, Thüringen.
+
+### Landschaften und Flüsse
+Mittelgebirge: **Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald**. Höchster Berg: **Wasserkuppe (950 m)** in der Rhön. Flüsse: **Main, Rhein, Fulda, Werra, Lahn, Eder, Kinzig**. Rheingau mit Weinbau; Edersee als großer Stausee.
+
+### Natur und Kultur
+Nationalpark **Kellerwald-Edersee** (Buchenwälder, UNESCO-Weltnaturerbe). **Bergpark Wilhelmshöhe** in Kassel (UNESCO-Welterbe), **Kloster Lorsch**, **Oberes Mittelrheintal**. Bekannt: **Grimm-Märchen** (Brüder Grimm lebten in Kassel), **Apfelwein**, **Grüne Soße**, **Handkäs mit Musik**. Persönlichkeiten: Goethe (Frankfurt), Brüder Grimm.
+
+### Wappen und Politik
+Wappen: Der **gestreifte (rot-silberne) Löwe** auf blauem Grund. Hessen hat **21 Landkreise** und **5 kreisfreie Städte** (Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach). Der **Landtag** in Wiesbaden wird alle fünf Jahre gewählt.
+
+### Hessen im Vergleich
+Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Größe, Hauptstadt, Landschaft.
+
 ## Für Kinder
 **Hessen** liegt in der Mitte Deutschlands. Die Landeshauptstadt ist **Wiesbaden**. Die größte Stadt ist **Frankfurt** mit seinen Hochhäusern.
 
@@ -52,11 +67,36 @@ Der höchste Berg ist die **Wasserkuppe** in der Rhön. Dort starten Segelfliege
 - **Hessenpuzzle** der Landkreise.
 - **Ausflug** in die Landeshauptstadt (Landtag).
 - **Steckbrief** des eigenen Landkreises.
+- **Hessenpuzzle der Landkreise.**
+- **Ausflug in die Landeshauptstadt (Landtag).**
+- **Steckbrief des eigenen Landkreises.**
+- **Hessen-Rallye:** Orte und Besonderheiten auf Karte.
+- **Märchenwerkstatt zu den Brüdern Grimm.**
+- **Besuch Bergpark Wilhelmshöhe oder Nationalpark.**
+- **Hessen-Quiz mit Karte.**
+- **Regionale Spezialitäten probieren.**
+
+## Spiele und Methoden
+- **Hessen-Memory:** Stadt und Sehenswürdigkeit.
+- **Flüsse-Puzzle.**
+- **Bundesland-Bingo.**
+- **Stadt-Land-Fluss Hessen-Version.**
+- **Wer bin ich? (Orte/Persönlichkeiten).**
+
+## Differenzierung
+- **Hilfen:** Karte mit Beschriftung, Bildkarten.
+- **Fördern:** Hauptstadt und eigene Region.
+- **Fordern:** Landschaften, Flüsse, Politik und Landkreise.
+- **Hinweis:** Zugewanderte Kinder mit anderen Heimatregionen einbeziehen.
 
 ## Wortschatz
 - Landeshauptstadt: Sitz der Landesregierung
 - Landkreis: Teil eines Bundeslands mit mehreren Gemeinden
 - Mittelgebirge: Gebirge bis etwa 1 500 m
+- Landkreis: Verwaltungsgebiet
+- Mittelgebirge: Niedrigeres Gebirge
+- Landtag: Parlament des Landes
+- Weltnaturerbe: Von UNESCO geschützte Natur
 
 ## Bücher und Medien
 - Hessischer Landtag: Angebote für Schulklassen

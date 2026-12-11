@@ -25,6 +25,21 @@ Dauerhafter Lärm schadet dem Gehör. Kopfhörer leise, Gehörschutz bei Konzert
 
 > Lege die Hand auf deinen Hals und summe – du spürst die Schwingung.
 
+### Schall entsteht durch Schwingung
+Jeder Schall entsteht durch **Schwingungen** (Gummiband, Stimmband, Trommelfell). Schwingungen übertragen sich auf **Luft** (oder Wasser, feste Stoffe) und breiten sich in **Schallwellen** aus. Im **Vakuum** (Weltraum) gibt es keinen Schall. Schall braucht ein Medium.
+
+### Laut und leise, hoch und tief
+**Lautstärke** hängt von der **Stärke** der Schwingung ab (Einheit Dezibel dB). **Tonhöhe** hängt von der **Geschwindigkeit** der Schwingung ab: schnell = hoch (kurzes Gummi), langsam = tief (langes Gummi). Geschwindigkeit des Schalls in Luft: etwa **340 m/s**; bei Gewitter: Blitz sehen, **3 Sekunden zählen = 1 km**.
+
+### Das Ohr
+Äußeres Ohr (Ohrmuschel, Gehörgang), **Trommelfell**, Mittelohr (Gehörknöchelchen: Hammer, Amboss, Steigbügel), **Innenohr** (Hörschnecke, Gleichgewichtsorgan), **Hörnerv** zum Gehirn. Zwei Ohren helfen, die **Richtung** zu erkennen.
+
+### Echo und Dämmung
+Schall wird von harten Flächen **zurückgeworfen** (Echo) und von weichen Stoffen **geschluckt** (Vorhang, Teppich). Deshalb halten **Schalldämmung** und Teppiche Räume leiser.
+
+### Lärmschutz
+Dauerhafte Lautstärke über **85 dB** kann das Gehör schädigen. Kinder lernen: Kopfhörer nicht zu laut, Pausen, **Ruhezonen**, Gehörschutz bei Feuerwerk, Konzerten.
+
 ## Typische Fehler
 - Laut und hoch werden verwechselt.
 - Schall „fliegt“ durch den leeren Raum.
@@ -53,16 +68,49 @@ Frischhaltefolie straff über eine Schüssel spannen, Reiskörner darauf, danebe
 
 ### Flaschenorgel
 Flaschen unterschiedlich hoch mit Wasser füllen und anschlagen oder anpusten: Wie ändert sich der Ton?
+### Schwingungen sichtbar machen
+Lineal an Tischkante schwingen lassen; Stimmgabel in Wasser tauchen (Spritzer); Reis auf Trommelfell springen lassen.
+
+### Becherfon
+Zwei Becher mit gespanntem Faden verbinden: Schall wandert durch den Faden.
+
+### Tonhöhe verändern
+Gläser mit unterschiedlich viel Wasser anschlagen: Mehr Wasser, tieferer Ton.
 
 ## Unterrichtsideen
 - **Instrumente bauen** (Gummiband-Gitarre, Rasseln).
 - **Lärmampel** im Klassenraum.
 - **Geräusche-Memory.**
+- **Instrumente bauen (Gummiband-Gitarre, Rasseln).**
+- **Lärmampel im Klassenraum.**
+- **Geräusche-Memory.**
+- **Stille-Minute:** Welche Geräusche hören wir?
+- **Orchester der Klasse mit selbstgebauten Instrumenten.**
+- **Hörspaziergang.**
+- **Gewitterabstand messen.**
+- **Lärmkarte der Schule.**
+
+## Spiele und Methoden
+- **Geräusche raten.**
+- **Flüsterpost.**
+- **Klangmemory:** Dosen mit Inhalt, gleiche Klänge finden.
+- **Stille Post mit Becherfon.**
+- **Richtungshören:** Mit verbundenen Augen die Schallquelle zeigen.
+
+## Differenzierung
+- **Hilfen:** Versuchsanleitungen mit Bildern, Wortspeicher.
+- **Fördern:** Schall hören und spüren, laut/leise unterscheiden.
+- **Fordern:** Tonhöhen, Schallgeschwindigkeit, Lärmschutz, Dezibel.
+- **Hinweis:** Rücksicht auf hörempfindliche Kinder und Kinder mit Hörbeeinträchtigung.
 
 ## Wortschatz
 - Schwingung: schnelles Hin- und Herbewegen
 - Trommelfell: dünne Haut im Ohr
 - Echo: zurückgeworfener Schall
+- Schallwelle: Ausbreitung der Schwingung
+- Lautstärke: Wie laut ein Ton ist
+- Tonhöhe: Hoch oder tief
+- Dämmung: Schutz vor Schall
 
 ## Bücher und Medien
 - Checker Tobi: Der Ohren-Check

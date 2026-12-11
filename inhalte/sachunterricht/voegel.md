@@ -29,6 +29,24 @@ Nistkästen, Hecken, naturnahe Gärten, keine Glasflächen ohne Markierung, Katz
 
 > Viele Vogelarten sind gesetzlich geschützt – Nester dürfen nicht gestört werden.
 
+### Vogelkunde im Überblick
+Vögel haben **Federn**, legen **Eier**, sind **gleichwarm** und haben einen **Schnabel**. Sie leben fast überall: Wald, Garten, Stadt, Gewässer. **Schnabelform** verrät die Nahrung (Körnerfresser: kurzer, kräftiger Schnabel; Insektenfresser: spitzer, dünner; Greifvogel: Hakenschnabel; Ente: Seihschnabel).
+
+### Heimische Vögel im Porträt
+- **Blaumeise, Kohlmeise:** Höhlenbrüter, Insektenfresser, Körner im Winter.
+- **Amsel:** schwarzes Männchen mit gelbem Schnabel, braunes Weibchen.
+- **Rotkehlchen:** rote Brust, singt auch im Winter.
+- **Spatz (Haussperling):** gesellig, lebt in Siedlungen.
+- **Buntspecht:** hämmert in Bäume, Nistplatz in Höhlen.
+- **Star, Rauchschwalbe, Storch:** Zugvögel.
+- **Eule, Mäusebussard, Turmfalke:** Greifvögel/Eulen.
+
+### Zugvögel und Standvögel
+**Zugvögel** (Storch, Rauchschwalbe, Kuckuck) fliegen im Herbst nach Süden, **Standvögel** (Amsel, Meise, Spatz) bleiben, **Teilzieher** (Rotkehlchen) teilweise. Zugvögel orientieren sich an Sonne, Sternen und Magnetfeld der Erde.
+
+### Vogelschutz
+Rückgang vieler Arten durch **Lebensraumverlust**, **Insektensterben**, **Gifte**, **Glasflächen**, **Katzen**. Hilfen: **Nistkästen**, naturnaher Garten, heimische Hecken, kein Gift, **Vogeltränke**, Wintervogelfütterung nach Fachempfehlung (nur Körner-/Fettfutter, ohne Salz, sauber).
+
 ## Typische Fehler
 - Fledermäuse werden zu den Vögeln gezählt (sie sind Säugetiere).
 - Alle Vögel ziehen im Winter fort.
@@ -54,17 +72,48 @@ Manche Vögel fliegen im Herbst in den Süden. Das sind **Zugvögel**, zum Beisp
 ## Versuche
 ### Federn untersuchen
 Deck- und Daunenfeder mit der Lupe betrachten. Wasser auf eine Deckfeder tropfen – was passiert? Durch eine Daune pusten – was spürst du?
+### Vogelfeder untersuchen
+Federn unter der Lupe betrachten; Federn mit Wasser beträufeln (Wassertropfen perlen ab); Feder aufblasen und leicht ausstreichen (Häkchen und Strahlen verhaken sich wieder).
+
+### Schnabelmodelle
+Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter (Reiskörner, Gummiwürmer, Wasser) zu erreichen. Kinder erkennen, warum Schnabelformen angepasst sind.
 
 ## Unterrichtsideen
 - **Nistkasten bauen** mit Eltern oder Hausmeister.
 - **Stunde der Wintervögel** (NABU) mitmachen.
 - **Vogelstimmen** mit App erkennen.
+- **Nistkasten bauen mit Eltern oder Hausmeister:** Lochgröße je nach Vogelart.
+- **Stunde der Wintervögel (NABU) mitmachen:** Zählen, melden, auswerten.
+- **Vogelstimmen mit App erkennen:** Zum Beispiel mit Bestimmungs-Apps.
+- **Vogelbeobachtung mit Fernglas:** Spaziergang mit Beobachtungsbogen.
+- **Vogelfutter selber herstellen:** Fettfutter in Töpfen, Futtersäulen.
+- **Vogel-Steckbriefe:** Merkmale, Nahrung, Nest.
+- **Zugvogelweg:** Strecke auf der Karte nachzeichnen, Kilometer berechnen.
+- **Federsammlung:** Federn sammeln (nur Funde, keine Wildvögel stören).
+
+## Spiele und Methoden
+- **Vogelstimmen-Memory:** Hören und zuordnen.
+- **Vogel-Bingo:** Vogelarten, die man gesehen hat.
+- **Schnabelspiel:** Schnabelformen und Nahrung zuordnen.
+- **Zugvogelspiel:** Mit Würfeln auf einer Karte nach Süden ziehen (mit Gefahren).
+- **Vogel-Quartett.**
+- **Nestbau-Wettbewerb:** Mit natürlichen Materialien ein „Nest“ bauen.
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Vogelbestimmungsposter, Tonaufnahmen.
+- **Fördern:** Fünf häufige Vögel sicher kennen.
+- **Fordern:** Schnabelformen vergleichen, Zugvogelrouten untersuchen, Artenschutz diskutieren, Vogelzählung auswerten.
+- **Hinweis:** Beobachtungen ohne Störung; Nistkästen im Frühjahr nicht kontrollieren.
 
 ## Wortschatz
 - Zugvogel: fliegt im Winter in den Süden
 - Standvogel: bleibt das ganze Jahr
 - Daune: weiche, wärmende Feder
 - Nistkasten: künstliche Bruthöhle
+- Gleichwarm: Körpertemperatur bleibt gleich
+- Schnabel: Mundwerkzeug der Vögel
+- Nest: Brutplatz
+- Zugvogel: Vogel, der im Winter fortzieht
 
 ## Bücher und Medien
 - NABU: „Stunde der Gartenvögel“ und „Stunde der Wintervögel“

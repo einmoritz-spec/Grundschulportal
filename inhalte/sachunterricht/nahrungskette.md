@@ -22,6 +22,21 @@ Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eul
 
 > Zersetzer (Pilze, Bakterien, Regenwürmer) schließen den Kreislauf: Sie machen aus toten Pflanzen und Tieren wieder Nährstoffe für Pflanzen.
 
+### Wer frisst wen?
+Eine **Nahrungskette** zeigt, wie Energie von Pflanzen zu Tieren übertragen wird: **Produzenten** (Pflanzen) → **Konsumenten** (Pflanzenfresser, Fleischfresser) → **Destruenten** (Zersetzer: Pilze, Bakterien, Würmer). Beispiel: Gras → Hase → Fuchs. Die Pfeile bedeuten „wird gefressen von“.
+
+### Nahrungsnetz
+In der Natur sind Ketten **verknüpft**: Ein Tier hat mehrere Nahrungsquellen und mehrere Fressfeinde. Das **Nahrungsnetz** zeigt Abhängigkeiten. Fällt eine Art weg, hat das Folgen für viele andere.
+
+### Gleichgewicht
+In einem **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert. Beispiel: Viele Hasen → mehr Füchse → weniger Hasen → weniger Füchse. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten).
+
+### Artenvielfalt und Artenschutz
+**Biodiversität** ist Vielfalt von Arten, Lebensräumen und Genen. **Rote Listen** zeigen gefährdete Arten. Artenschutz: Lebensräume erhalten, nachhaltig wirtschaften, Pestizide reduzieren, Naturschutzgebiete, Schutz von Zugvögeln.
+
+### Falsche Vorstellungen
+„Raubtiere sind böse“ stimmt nicht: Sie sind Teil des Gleichgewichts. „Tiere füttern hilft immer“ – Wildtiere sollten nicht gefüttert werden.
+
 ## Typische Fehler
 - Pfeile werden in die falsche Richtung gezeichnet.
 - „Räuber sind böse“ – sie gehören zum Gleichgewicht.
@@ -48,12 +63,37 @@ Am Anfang steht immer eine **Pflanze**.
 ## Unterrichtsideen
 - **Nahrungsnetz-Spiel** mit Wollknäuel: Jedes Kind ist ein Lebewesen.
 - **Rote-Liste-Plakat** zu Tieren der Region.
+- **Nahrungsnetz-Spiel mit Wollknäuel:** Kinder sind Pflanzen und Tiere, verbinden sich mit Wollfäden.
+- **Rote-Liste-Plakat zu Tieren der Region:** Gefährdete Arten recherchieren.
+- **Nahrungskettenkarten:** Eigene Ketten legen und erklären.
+- **Wer frisst was im Teich/Wald/Wiese?** Lebensraumspezifische Netze.
+- **Spurensuche und Gewölle:** Eulengewölle zerlegen (Fachhandel) und Beutetiere bestimmen.
+- **Artenschutz-Projekt:** Nistkästen, Blühstreifen, Laubhaufen.
+- **Gleichgewichts-Simulation:** Mit Bohnen und Würfeln Räuber-Beute-Zahlen spielen.
+- **Tierporträts:** Steckbrief mit Nahrung und Fressfeinden.
+
+## Spiele und Methoden
+- **Räuber-Beute-Spiel (Fangspiel):** Rollen wechseln, Kinder werden zu „Beutetieren“.
+- **Nahrungsketten-Memory.**
+- **Wer bin ich?** Tierratespiel.
+- **Pfeilkarten-Puzzle:** Ketten legen.
+- **Nahrungsnetz-Bingo.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Pfeile, Beispielketten.
+- **Fördern:** Einfache Ketten (Gras → Kuh → Mensch), Pfeilrichtung üben.
+- **Fordern:** Nahrungsnetze, Destruenten, Gleichgewichte, Artenschutzmaßnahmen planen.
+- **Hinweis:** Pfeile zeigen in Fressrichtung – typische Fehlvorstellung vermeiden.
 
 ## Wortschatz
 - Nahrungskette: wer frisst wen
 - Pflanzenfresser, Fleischfresser, Allesfresser
 - Artenschutz: Schutz gefährdeter Tier- und Pflanzenarten
 - Rote Liste: Verzeichnis gefährdeter Arten
+- Produzent: Lebewesen, das Nahrung selbst herstellt (Pflanze)
+- Konsument: Verbraucher von Nahrung
+- Destruent: Zersetzer
+- Biodiversität: Vielfalt des Lebens
 
 ## Bücher und Medien
 - Nationalpark Harz: Luchsprojekt
