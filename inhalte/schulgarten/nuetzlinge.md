@@ -31,6 +31,21 @@ Im Garten gibt es Tiere, die unseren Pflanzen schaden (**Schädlinge**), und sol
 ### Vogelfütterung
 Vögel im Winter zu füttern ist erlaubt, sollte aber mit passendem Futter und sauberen Futterstellen erfolgen. Wichtiger ist ein Garten mit Beeren, Samen und Insekten das ganze Jahr.
 
+### Nützlinge im Garten
+**Marienkäfer und Larven** (fressen Blattläuse), **Florfliegen**, **Schwebfliegen**, **Ohrwürmer**, **Laufkäfer**, **Igel** (Schnecken), **Vögel**, **Fledermäuse**, **Kröten**, **Spitzmäuse**, **Schlupfwespen**, **Spinnen**, **Wildbienen und Hummeln** (Bestäuber). Regenwürmer verbessern den Boden.
+
+### Schädlinge
+**Blattläuse**, **Schnecken**, **Kohlweißling**-Raupen, **Möhrenfliege**, **Mehltau**, **Drahtwürmer**, **Wühlmäuse**. Ein paar Schädlinge sind normal und **Nahrung** für Nützlinge. Ein Garten ist im **Gleichgewicht**, wenn Vielfalt herrscht.
+
+### Naturnah gärtnern
+**Kein Gift**, **heimische Pflanzen**, **Blühpflanzen**, **Totholz**, **Wasserstelle**, **Laub liegenlassen**, **Mischkultur**, **Mulch**, **Netze** gegen Raupen, **Schneckenzaun**, **Absammeln**. Nützlinge **ansiedeln**: Ohrwurmtöpfe, Insektenhotel, Nistkästen, Igelhaus.
+
+### Insektenhotel richtig bauen
+Hartholz (Buche, Eiche) mit **sauberen, glatten Löchern von 2 bis 9 mm** bohren (Längsholz, nicht ins Stirnholz), Schilfrohr, Bambus, Lehmwand. Nicht geeignet: Tannenzapfen, gelochte Ziegel, Stroh. Standort **sonnig und regengeschützt**.
+
+### Vogelfütterung
+Im Winter Körner und Fettfutter ohne Salz, sauber, trocken; Ganzjahresfütterung wird heute diskutiert. **Vogeltränke** im Sommer. **Nistkästen** im Herbst/Winter aufhängen (Einflugloch: 26 mm Blaumeise, 32 mm Kohlmeise, 45 mm Star).
+
 ## Typische Fehler
 - Alle Insekten im Garten seien schädlich.
 - Gift sei die einzige Hilfe gegen Blattläuse.
@@ -59,8 +74,34 @@ Einen Trieb mit Blattläusen und Marienkäferlarven mit der Becherlupe beobachte
 - **Insektenhotel bauen** (Hartholz bohren, Löcher 3–8 mm, glatt geschliffen).
 - **Tierspuren-Suche** im Schulgarten.
 - **Nistkasten** im Werkunterricht bauen und aufhängen.
+- **Insektenhotel bauen (Hartholz bohren, Löcher 3–8 mm).**
+- **Tierspuren-Suche im Schulgarten.**
+- **Nistkasten im Werkunterricht bauen und aufhängen.**
+- **Ohrwurmtopf aufhängen.**
+- **Marienkäfer-Larven suchen.**
+- **Laubhaufen und Totholzecke einrichten.**
+- **Vogelbeobachtung und Zählung.**
+- **Gartentiere-Steckbriefe.**
+
+## Spiele und Methoden
+- **Nützling oder Schädling? (Sortierspiel).**
+- **Memory.**
+- **Räuber-Beute-Spiel.**
+- **Rollenspiel: Gartenbewohner.**
+- **Quiz: Wer frisst wen?**
+
+## Differenzierung
+- **Hilfen:** Bestimmungskarten, Bildkarten.
+- **Fördern:** Wichtige Nützlinge erkennen.
+- **Fordern:** Schädlingskontrolle ohne Gift, Nahrungsnetz im Garten, Insektenhotel planen.
+- **Sicherheit:** Allergien (Stiche), Zecken, Hände waschen; Tiere nicht quälen.
 
 ## Wortschatz
 - Nützling: Tier, das dem Gärtner hilft
 - Schädling: Tier, das Kulturpflanzen schadet
 - naturnah: so, dass viele Tiere und Pflanzen Platz haben
+- Nützling: Tier, das im Garten hilft
+- Schädling: Tier, das Pflanzen schädigt
+- Blattlaus: Kleines Saugtier an Pflanzen
+- Gleichgewicht: Ausgewogene Zahl
+

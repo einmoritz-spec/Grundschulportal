@@ -31,6 +31,21 @@ Wiese, Hecke, Totholzhaufen, Trockensteinmauer, Teich oder Wasserstelle bieten T
 
 Auch drinnen lässt sich „gärtnern“: Zimmerpflanzen, Kresse am Fenster, Kübel und Balkonkästen.
 
+### Planung Schritt für Schritt
+**1. Ziel klären** (Nutzgarten, Naturgarten, Lerngarten), **2. Fläche erkunden** (Sonne, Schatten, Boden, Wasser, Zaun), **3. Wünsche sammeln**, **4. Plan zeichnen** (Draufsicht, Maßstab), **5. Material und Kosten**, **6. Bauen und Pflanzen**, **7. Pflegeplan** (auch Ferien!). Beteiligung aller Klassen und des Hausmeisters.
+
+### Beetformen
+**Reihenbeet** (ca. 1,2 m breit, damit man von beiden Seiten arbeiten kann), **Hochbeet** (rückenfreundlich, schnell warm, rollstuhlgeeignet), **Kübel und Kisten** (wenn kein Boden vorhanden), **Kräuterspirale**, **Trockenmauer**, **Hügelbeet**. Wege bleiben frei und befestigt.
+
+### Standort
+Gemüse braucht **mindestens 6 Stunden Sonne**; Schattenplätze für Farne, Kräuter wie Petersilie, Erdbeeren. Wasseranschluss in der Nähe, **Zugang für Rollstuhl**, Platz für Kompost und Geräteschuppen.
+
+### Naturnahe Elemente
+**Teich oder Wasserstelle**, **Wildblumenwiese**, **Hecke** aus heimischen Sträuchern, **Totholzhaufen**, **Steinhaufen**, **Insektenhotel**, **Nistkästen**, **Sandarium** für Wildbienen, **Weidentipi**, **Duft- und Fühlbeet**.
+
+### Rechtliches und Organisation
+Genehmigung der Schulleitung/des Trägers, **Versicherungsschutz**, **Verantwortliche** für Ferien, **Geldquellen** (Förderverein, Sponsoren, Wettbewerbe, Stiftungen), Zusammenarbeit mit Eltern und Gartenvereinen.
+
 ## Typische Fehler
 - Beete zu breit anlegen – die Mitte ist dann nicht erreichbar.
 - Wege vergessen; Kinder treten auf die Beete.
@@ -56,8 +71,34 @@ Im Schulgarten gibt es **Beete**, **Wege**, einen **Kompost** und eine **Regento
 - **Wunschgarten** malen, dann gemeinsam einen realistischen Plan erstellen.
 - **Beet abstecken** mit Schnur und Stöcken (Verbindung zu Längen und Flächen in Mathe).
 - **Kübelbeete** auf dem Schulhof gestalten, wenn kein Garten vorhanden ist.
+- **Wunschgarten malen, dann gemeinsam einen realistischen Plan erstellen.**
+- **Beet abstecken mit Schnur und Stöcken (Verbindung zu Mathe: Flächen, Umfang).**
+- **Kübelbeete auf dem Schulhof gestalten, wenn kein Boden vorhanden ist.**
+- **Hochbeet bauen mit Eltern und Hausmeister.**
+- **Sonnenstunden messen:** Wo scheint wie lange die Sonne?
+- **Gartenmodell aus Naturmaterial.**
+- **Finanzplan:** Kosten sammeln, Sponsorenbrief schreiben.
+- **Gartenpaten:** Ferienpflege organisieren.
+
+## Spiele und Methoden
+- **Garten-Bauspiel:** Mit Holzklötzen oder Lego ein Beet planen.
+- **Gartenplaner-Würfelspiel.**
+- **Elemente-Memory.**
+- **Wer ist zuständig? (Rollenspiel).**
+- **Beet-Rätsel:** Passt das Gemüse zum Standort?
+
+## Differenzierung
+- **Hilfen:** Vorgezeichneter Plan, Symbole, Materialkarten.
+- **Fördern:** Beet mit Hilfe bepflanzen, Elemente benennen.
+- **Fordern:** Maßstabsplan zeichnen, Materialkosten berechnen, Standortanalyse.
+- **Sicherheit:** Teiche kindersicher (Gitter, flacher Ufer, Aufsicht), Werkzeuge nur unter Aufsicht.
 
 ## Wortschatz
 - Hochbeet: erhöhtes Beet in einem Rahmen
 - Kompost: Haufen, auf dem Abfälle zu Erde werden
 - Gartenplan: Zeichnung des Gartens von oben
+- Hochbeet: Erhöhtes Pflanzbeet
+- Standort: Platz mit Licht und Boden
+- Trockenmauer: Mauer ohne Mörtel
+- Sandarium: Sandfläche für Wildbienen
+

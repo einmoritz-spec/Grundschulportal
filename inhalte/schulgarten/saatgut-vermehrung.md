@@ -23,6 +23,21 @@ Diese Pflanzen sind **genetisch gleich** wie die Mutterpflanze.
 ### Sortenvielfalt
 Wer Saatgut selbst gewinnt und tauscht, hilft, alte Sorten zu erhalten.
 
+### Samen gewinnen
+Man erntet Samen von **reifen, trockenen Fruchtständen** (Ringelblume, Kapuzinerkresse, Sonnenblume, Bohne, Erbse, Salat, Kürbis). **Samenfeste Sorten** liefern gleiche Pflanzen; **Hybriden** (F1) nicht. Nach dem Trocknen **beschriften** (Art, Sorte, Jahr) und **kühl, trocken, dunkel** lagern (Papiertüte, Glas).
+
+### Vermehren ohne Samen
+**Stecklinge** (Geranie, Pelargonie, Weide, Kräuter wie Minze), **Ableger** (Erdbeere, Grünlilie), **Teilung** (Stauden, Schnittlauch), **Zwiebeln und Knollen** (Tulpe, Kartoffel), **Absenker**, **Veredlung** (Obstbäume).
+
+### Sortenvielfalt
+Es gibt tausende alte Sorten, die zu **Region und Klima** passen: Möhren in Farben, Tomaten, Bohnen. Der Verlust von Sorten ist ein **Verlust von Vielfalt**. **Saatgutbanken** und Vereine (VEN, Dreschflegel) bewahren sie.
+
+### Saatgut und Recht
+Seit Jahrzehnten dürfen nur **zugelassene Sorten** verkauft werden; Tauschen im privaten Rahmen ist üblich. Saatgutkonzerne und Patente: Thema für Klasse 4 (Diskussion Vielfalt und Abhängigkeit).
+
+### Wiederholung der Pflanzenentwicklung
+Jede Pflanze **durchläuft einen Kreislauf**: Samen → Keimung → Wachstum → Blüte → Frucht → Samen.
+
 ## Typische Fehler
 - Samen feucht in Plastikdosen aufbewahren – sie schimmeln.
 - Jede Pflanze brauche Samen, um sich zu vermehren.
@@ -45,12 +60,43 @@ Nach der Blüte bilden Pflanzen **Samen**. Wir sammeln sie, trocknen sie und sä
 ## Versuche
 ### Stecklinge im Wasserglas
 Triebe von Minze oder Basilikum (10 cm) unten entblättern und in ein Glas Wasser stellen. Täglich beobachten, wann Wurzeln erscheinen.
+### Steckling ziehen
+Triebspitze (Grünlilie, Pelargonie) abschneiden, in Wasser stellen: Wurzeln bilden sich. Danach eintopfen.
+
+### Samen auszählen
+Eine Sonnenblume oder Tomate: Wie viele Samen? Schätzen, zählen, Mittelwert der Klasse berechnen.
 
 ## Unterrichtsideen
 - **Saatgut-Tauschbörse** in der Schule.
 - **Samentüten falten** und gestalten.
+- **Saatgut-Tauschbörse in der Schule.**
+- **Samentüten falten und gestalten.**
+- **Samenarchiv mit Beschriftung.**
+- **Stecklinge ziehen und verkaufen.**
+- **Alte Sorten entdecken:** Verkostung.
+- **Samenbomben herstellen (nur mit heimischen Wildblumen!).**
+- **Ernte von Ringelblumensamen.**
+- **Besuch einer Saatgutbank oder Gärtnerei.**
+
+## Spiele und Methoden
+- **Samen-Memory.**
+- **Samen-Rätsel (Fühlsack).**
+- **Pflanzenkreislauf-Puzzle.**
+- **Tauschspiel: Samen gegen Samen (mit Spielgeld).**
+- **Quiz: Vermehrung.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Etiketten, Anleitung.
+- **Fördern:** Samen ernten und beschriften.
+- **Fordern:** Samenfest vs. Hybrid, Vermehrung ohne Samen, Sortenvielfalt diskutieren.
+- **Hinweis:** Samenbomben nur heimische Arten, keine invasiven (Neophyten) ausbringen.
 
 ## Wortschatz
 - Saatgut: Samen zum Säen
 - Steckling: Triebstück, das Wurzeln bildet
 - vermehren: neue Pflanzen gewinnen
+- Steckling: Abgeschnittener Pflanzenteil, der Wurzeln bildet
+- samenfest: Nachzuchtbar
+- Hybride: Kreuzungspflanze, Samen unzuverlässig
+- Saatgutbank: Sammlung von Samen
+

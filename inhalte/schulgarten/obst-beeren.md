@@ -28,6 +28,21 @@ Im Frühling blühen die Obstbäume. **Bienen** und andere Insekten bringen Poll
 ### Streuobstwiese
 Hochstämmige Obstbäume auf einer Wiese – ein sehr artenreicher Lebensraum und Heimat **alter Sorten**.
 
+### Obstarten
+**Kernobst** (Apfel, Birne, Quitte), **Steinobst** (Kirsche, Pflaume, Zwetschge, Pfirsich), **Beerenobst** (Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Heidelbeere), **Schalenobst** (Haselnuss, Walnuss). Botanisch ist die Erdbeere eine **Sammelnussfrucht**.
+
+### Von der Blüte zur Frucht
+Blüte → **Bestäubung** durch Insekten → **Befruchtung** → **Fruchtbildung** → Reife. Viele Obstbäume brauchen **Fremdbestäubung** durch eine zweite Sorte. **Obstbaumblüte** = Hochzeit für Bienen. Fröste in der Blüte schaden der Ernte.
+
+### Pflege
+**Pflanzen im Herbst oder zeitigen Frühjahr**, **Pfahl und Baumscheibe**, **Schnitt im Winter/Spätsommer** durch Fachleute, **Mulchen**, **Gießen** bei Trockenheit, **Netze** gegen Vögel, **Absammeln** von Fruchtmumien. Beerensträucher: **Schnitt** nach der Ernte, **Ausläufer** bei Erdbeeren (Jungpflanzen).
+
+### Streuobstwiese
+Wiese mit hochstämmigen Obstbäumen, **Lebensraum** für Steinkauz, Wendehals, Fledermäuse, Insekten. In Thüringen, Sachsen-Anhalt und Hessen weit verbreitet (Hessen: **Apfelwein**). Alte Sorten (Boskoop, Goldparmäne, Schöner aus Nordhausen, Bohnapfel) sind **robust** und **vielfältig**.
+
+### Verwertung
+Frisch essen, Saft, Mus, Kuchen, Marmelade, Trocknen, Einkochen, **Most**/Apfelsaft pressen. Gärten mit Obst fördern gesunde Ernährung und Wertschätzung.
+
 ## Typische Fehler
 - Die Erdbeere habe Samen außen (es sind kleine Nüsschen = die eigentlichen Früchte).
 - Ein einzelner Apfelbaum trage immer allein Früchte.
@@ -52,9 +67,35 @@ Im Frühling blüht der Apfelbaum. **Bienen** tragen den Blütenstaub weiter. Da
 - **Baumpatenschaft**: einen Obstbaum ein Jahr lang beobachten (Fotos zu jeder Jahreszeit).
 - **Apfelsortenverkostung** mit alten und neuen Sorten.
 - **Apfel aufschneiden**: quer – Kerngehäuse als Stern.
+- **Baumpatenschaft:** Obstbaum betreuen und beobachten.
+- **Apfelsortenverkostung mit alten und neuen Sorten.**
+- **Apfel aufschneiden:** Kerngehäuse, Kerne, Stern entdecken.
+- **Saft pressen mit einer Obstpresse.**
+- **Streuobstwiese besuchen und Fledermäuse/Vögel beobachten.**
+- **Erdbeeren pflanzen und Ausläufer ziehen.**
+- **Marmelade kochen mit Eltern oder Küchenpersonal.**
+- **Obstbaum-Jahreslauf:** Knospe, Blüte, Frucht, Laubfall.
+
+## Spiele und Methoden
+- **Obst-Memory.**
+- **Wer bin ich? (Obst raten mit verbundenen Augen).**
+- **Obst-Bingo.**
+- **Apfel-Quiz.**
+- **Sortier-Spiel: Kern-, Stein-, Beerenobst.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Beobachtungsbögen, Wortspeicher.
+- **Fördern:** Obstarten benennen, probieren.
+- **Fordern:** Blüte zur Frucht erklären, Sorten vergleichen, Pflege planen.
+- **Sicherheit:** Obstallergien beachten; Obst vor dem Essen waschen; Wespen im Herbst.
 
 ## Wortschatz
 - Kernobst: Obst mit Kerngehäuse
 - Steinobst: Obst mit einem harten Stein
 - Ausläufer: Trieb, an dem eine neue Pflanze wächst
 - Streuobstwiese: Wiese mit hohen Obstbäumen
+- Kernobst: Obst mit Kernen
+- Steinobst: Obst mit hartem Stein
+- Ausläufer: Seitenspross zur Vermehrung
+- Fremdbestäubung: Bestäubung durch andere Sorte
+

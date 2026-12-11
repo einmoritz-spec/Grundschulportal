@@ -32,6 +32,21 @@ schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkell
 ### Pflege
 Geräte nach der Arbeit säubern, trocknen und an ihren Platz zurückbringen.
 
+### Wichtige Geräte im Überblick
+**Spaten** (graben), **Grabegabel** (lockern), **Rechen** (glätten, Steine entfernen), **Hacke/Krail** (Boden lockern, Unkraut), **Handschaufel** (pflanzen), **Gießkanne** (mit Brause), **Schubkarre**, **Gartenschere**, **Handschuhe**, **Pflanzholz**, **Saatrille**, **Maßband**.
+
+### Sicherheitsregeln
+Geräte **tragen** (Spitze nach unten), **nicht herumschwingen**, **Abstand halten**, nicht werfen, **nach der Arbeit** wegräumen, **Rechen mit Zinken nach unten** ablegen (sonst Verletzung!), scharfe Geräte nur nach **Einweisung**. Feste Schuhe, Handschuhe.
+
+### Pflege der Geräte
+Nach Gebrauch **Erde abbürsten**, **trocken lagern**, **Stiele** ölen (Leinöl), Metallteile leicht einfetten. **Ordnung** durch Gerätewand mit Umrissen. Verbogenes oder defektes Gerät melden.
+
+### Das richtige Gerät
+Kinder lernen, **Aufgabe und Gerät** zuzuordnen: Wer Kartoffeln erntet, nimmt die Grabegabel (Spaten würde sie durchstechen). Kindgerechte Geräte (kürzere Stiele) erleichtern die Arbeit.
+
+### Körperhaltung
+**Aus den Knien** arbeiten, nicht mit krummem Rücken; **Pausen**, abwechseln (graben/harken). Trinken und Sonnenschutz.
+
 ## Typische Fehler
 - Harke liegt mit den Zinken nach oben – Verletzungsgefahr beim Drauftreten.
 - Beeren und Blätter einfach probieren.
@@ -55,7 +70,33 @@ Mit dem **Spaten** graben wir um. Mit der **Harke** machen wir die Erde glatt. W
 ## Unterrichtsideen
 - **Geräte-Führerschein**: Geräte benennen, richtig tragen, ablegen, säubern.
 - **Gerätewand** mit Umrissen malen, damit jedes Gerät seinen Platz hat.
+- **Geräte-Führerschein:** Sicherheitsregeln lernen, Prüfung abnehmen.
+- **Gerätewand mit Umrissen malen, damit jedes Gerät seinen Platz hat.**
+- **Geräte-Steckbriefe:** Name, Aufgabe, Pflege.
+- **Gartenwerkstatt:** Stiele ölen, Geräte reinigen.
+- **Alte und neue Geräte vergleichen (Museum, Großeltern).**
+- **Werkzeug-Rallye im Garten.**
+- **Eigene Pflanzholz oder Beetschilder bauen.**
+- **Geräte-Lied zum Wegräumen.**
+
+## Spiele und Methoden
+- **Geräte-Memory:** Bild und Name.
+- **Fühlsack:** Gerät ertasten.
+- **Wer bin ich? (Ich habe Zinken ...).**
+- **Aufgaben-Zuordnung:** Welches Gerät für welche Arbeit?
+- **Pantomime Geräte.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Umrisswand, Sicherheitskarten.
+- **Fördern:** Drei Geräte kennen und richtig tragen.
+- **Fordern:** Auswahl nach Aufgabe, Pflegeplan, Einweisung für Jüngere.
+- **Sicherheit:** Gruppen kleinhalten, Aufsicht, Schutzkleidung, Erste-Hilfe-Set.
 
 ## Wortschatz
 - Zinken: spitze Zähne von Harke und Gabel
 - Stiel: langer Griff eines Gerätes
+- Spaten: Gerät zum Graben
+- Grabegabel: Gabel zum Lockern der Erde
+- Harke: Rechen mit Zinken
+- Gießkanne: Behälter zum Gießen
+

@@ -26,6 +26,21 @@ Mittelmeerkräuter (Thymian, Salbei, Rosmarin) mögen Sonne und trockenen Boden,
 ### Wildpflanzen
 Viele „Unkräuter“ sind essbar und wichtig für Insekten: **Löwenzahn**, **Gänseblümchen**, **Brennnessel** (Futter für Raupen von Tagpfauenauge und Kleinem Fuchs), **Giersch**. Wildkräuter nur sammeln, wenn man sie **sicher** kennt – es gibt giftige Doppelgänger. Keine Pflanzen am Straßenrand oder wo Hunde laufen.
 
+### Kräuter im Schulgarten
+**Küchenkräuter:** Schnittlauch, Petersilie, Dill, Basilikum, Minze, Thymian, Oregano, Salbei, Rosmarin, Melisse. **Mehrjährig**: Schnittlauch, Thymian, Salbei, Minze. **Einjährig**: Basilikum, Dill. Minze **wuchert**: im Topf halten. **Ätherische Öle** machen Duft und Geschmack.
+
+### Verwendung
+Kräuterquark, Kräutersalz, Tee (Minze, Melisse, Kamille), Kräuteröl, Kräuterbutter, **Duftsäckchen**. Trocknen: kühl, luftig, im Schatten.
+
+### Wildpflanzen
+**Brennnessel, Löwenzahn, Gänseblümchen, Giersch, Spitzwegerich, Knoblauchsrauke, Sauerampfer, Bärlauch**. Viele sind **essbar**, aber Verwechslung möglich (Bärlauch und Maiglöckchen/Herbstzeitlose!). **Nur essen, was ein Erwachsener sicher bestimmt hat.**
+
+### Wildpflanzen und Tiere
+Brennnessel ist Nahrung für Raupen (Tagpfauenauge, Kleiner Fuchs). **Wildkräuter** bieten Nektar und Samen. Eine **wilde Ecke** im Garten fördert Artenvielfalt.
+
+### Kräuterspirale
+Eine Spirale aus Steinen mit **verschiedenen Standorten** (trocken-sonnig oben, feucht-schattig unten, mit Teich). Auf wenig Platz viele Kräuter.
+
 ## Typische Fehler
 - Alle grünen Blätter mit gutem Duft seien essbar.
 - Unkraut sei nutzlos.
@@ -56,8 +71,34 @@ Kräuter bündeln und kopfüber an einem luftigen, schattigen Ort aufhängen. Na
 - **Kräuterquark** zubereiten.
 - **Kräuterspirale bauen** mit Natursteinen.
 - **Wildkräuter-Steckbriefe** mit Foto und Nutzen.
+- **Kräuterquark zubereiten.**
+- **Kräuterspirale bauen mit Natursteinen.**
+- **Wildkräuter-Steckbriefe mit Foto und Nutzen.**
+- **Kräutertee-Verkostung.**
+- **Duftkissen füllen und verschenken.**
+- **Kräuter-Rallye mit Duftproben.**
+- **Brennnessel-Projekt:** Fasern, Tee, Raupen.
+- **Heilkräuter früher:** Klostergärten.
+
+## Spiele und Methoden
+- **Duft-Memory mit Döschen.**
+- **Kräuter-Raten mit verbundenen Augen.**
+- **Wildkräuter-Bingo.**
+- **Pantomime Kräuter.**
+- **Wer bin ich? (Kräuterrätsel).**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Duftdöschen, Wortspeicher.
+- **Fördern:** Drei Küchenkräuter erkennen.
+- **Fordern:** Standorte und Ansprüche, Verwendung, Giftpflanzen unterscheiden.
+- **Sicherheit:** Giftige Doppelgänger (Maiglöckchen, Herbstzeitlose, Schierling) besprechen; nichts ohne Erwachsene probieren; Allergien beachten.
 
 ## Wortschatz
 - ätherisches Öl: Duftstoff in Pflanzen
 - Kräuterspirale: schneckenförmiges Kräuterbeet aus Steinen
 - Wildkraut: Pflanze, die von selbst wächst
+- ätherisches Öl: Duftstoff der Pflanze
+- Kräuterspirale: Spiralförmiges Kräuterbeet
+- Wildkraut: Wild wachsende Pflanze
+- essbar: Zum Essen geeignet
+

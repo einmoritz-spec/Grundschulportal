@@ -29,6 +29,21 @@ Mit **Thermometer** und **Regenmesser** lässt sich das Gartenwetter messen. Ein
 ### Klimawandel im Garten
 Längere Trockenzeiten, Hitze und Starkregen werden häufiger. Gärtnerinnen und Gärtner reagieren mit Wasserspeichern, Mulch, Schatten, angepassten Pflanzen und humusreichem Boden, der Wasser wie ein Schwamm hält.
 
+### Arbeiten im Jahreslauf
+**Frühling**: Boden vorbereiten, säen, pflanzen, Eisheilige abwarten. **Sommer**: gießen, jäten, ernten, Ferienpflege. **Herbst**: ernten, Zwiebeln stecken, Laub, Kompost, Mulchen. **Winter**: Planen, Geräte pflegen, Vögel füttern, Saatgutbestellung.
+
+### Wetter beobachten
+**Temperatur, Niederschlag, Wind, Sonne** wirken auf Pflanzen. **Wetterstation** mit Thermometer, Regenmesser, Hygrometer. **Bauernregeln** sammeln und prüfen. **Eisheilige** (11.–15. Mai) gelten als Spätfrostgrenze; **Schafskälte** im Juni.
+
+### Wasser sparen
+**Regenwasser** sammeln (Tonne), **morgens oder abends gießen**, **unten gießen**, **mulchen**, **Wassersparende Pflanzen** wählen, **Beete mit Humus** speichern Wasser. Gießplan für die Klasse und die Ferien organisieren (Patenschaften, Tropfbewässerung).
+
+### Klimawandel im Garten
+Längere Hitze- und Trockenperioden, Starkregen, mildere Winter, Spätfröste nach früher Blüte, neue Schädlinge. Folgen: **Wasserbedarf steigt**, neue Sorten und Pflanzen (Mittelmeerkräuter), **Gründüngung**, **Schattenplätze**, **Hecken** als Windschutz. Gärten können **Klima verbessern** (Speichern von Kohlenstoff im Humus, Kühlung).
+
+### Phänologie
+**Phänologischer Kalender**: Zeigerpflanzen (Schneeglöckchen = Vorfrühling, Forsythie = Erstfrühling, Apfelblüte = Vollfrühling, Holunderblüte = Frühsommer, Linde, Herbst). Kinder können **Beobachtungen** an Wetterdienst melden (DWD).
+
 ## Typische Fehler
 - Im Winter gebe es im Garten nichts zu tun.
 - Viel gießen in der Mittagshitze helfe am meisten.
@@ -60,8 +75,34 @@ Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. N
 - **Garten-Jahreskalender** für das Klassenzimmer.
 - **Wetterstation** im Schulgarten mit Wetterprotokoll.
 - **Gießplan** für die Klasse, Ferienbetreuung organisieren.
+- **Garten-Jahreskalender für das Klassenzimmer.**
+- **Wetterstation im Schulgarten mit Wetterprotokoll.**
+- **Gießplan für die Klasse, Ferienbetreuung organisieren.**
+- **Phänologischer Kalender:** Zeigerpflanzen beobachten.
+- **Regentonne aufstellen und Wasserverbrauch messen.**
+- **Bauernregeln prüfen.**
+- **Gartenjahr als Wandbild.**
+- **Klimawandel-Beobachtung:** Wann blühte die Forsythie früher?
+
+## Spiele und Methoden
+- **Jahreszeiten-Memory.**
+- **Garten-Quartett: Arbeiten im Jahr.**
+- **Wetter-Würfel.**
+- **Gartenarbeit-Pantomime.**
+- **Quiz: Wann wird was gemacht?**
+
+## Differenzierung
+- **Hilfen:** Kalendervorlage, Symbole, Wetterprotokoll mit Ankreuzen.
+- **Fördern:** Jahreszeiten und Arbeiten zuordnen.
+- **Fordern:** Daten auswerten, Diagramme, Klimawandel diskutieren, Wasserbedarf berechnen.
+- **Hinweis:** Zukunftsängste behutsam besprechen, Handlungsmöglichkeiten betonen.
 
 ## Wortschatz
 - Niederschlag: Regen, Schnee, Hagel
 - Eisheilige: Tage Mitte Mai
 - Klimawandel: langfristige Veränderung des Wetters auf der Erde
+- Spätfrost: Frost im späten Frühjahr
+- Regentonne: Behälter für Regenwasser
+- Phänologie: Beobachtung der Natur im Jahreslauf
+- Hitzeperiode: Längere sehr heiße Zeit
+

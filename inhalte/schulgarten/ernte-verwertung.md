@@ -30,6 +30,21 @@ Kräuterquark, Gemüsesticks mit Dip, Salat, Kräutersalz, Apfelmus, Marmelade, 
 ### Regional und saisonal
 Obst und Gemüse aus der Region zur passenden Jahreszeit hat kurze Transportwege. Ein **Saisonkalender** zeigt, wann was bei uns wächst. Erntedank ist ein Fest im Herbst, bei dem für die Ernte gedankt wird.
 
+### Richtig ernten
+Ernte zur **richtigen Reifezeit** (Radieschen nicht zu spät, Salat vor dem Schossen, Tomaten rot und weich, Kürbis mit hartem Stiel). **Morgens** ernten ist günstig. **Sauberes Werkzeug**, **vorsichtig**, **Schale schonen**. **Vollreifes** Obst gleich verwerten.
+
+### Lagern und haltbar machen
+**Lagern**: Kartoffeln, Zwiebeln, Kürbis, Möhren (kühl, dunkel, trocken). **Haltbar machen**: Einkochen, Einfrieren, Trocknen, Entsaften, Milchsäure-Gärung (Sauerkraut), Marmeladen, Einlegen in Essig. **Hygiene**: Gläser sauber, Deckel dicht.
+
+### Verarbeiten
+Kochen, Backen, Salat, Dips, Suppen, Smoothies, Kräuterquark, **Pizza mit Gartengemüse**, Pesto. Kinder lernen Grundtechniken (waschen, schneiden, würzen). **Rezepte** der Klasse als Kochbuch.
+
+### Regional und saisonal
+**Saisonkalender** zeigt, wann welches Obst und Gemüse **bei uns** reif ist. Regional einkaufen schont das Klima, unterstützt Landwirte. Weniger **Lebensmittelverschwendung**.
+
+### Wertschätzung
+**Erntedank** und **Erntefest** (Tradition): Dank für Nahrung. Gemeinsames Essen stärkt Gemeinschaft.
+
 ## Typische Fehler
 - Kartoffeln hell lagern – sie werden grün und enthalten dann giftiges Solanin.
 - Gemüse ungewaschen essen.
@@ -56,14 +71,45 @@ Wir ernten, wenn Obst und Gemüse **reif** sind. Vor dem Essen waschen wir es. A
 Äpfel in dünne Ringe schneiden, auf eine Schnur fädeln, an einem warmen, luftigen Ort aufhängen. Vorher und nachher wiegen.
 ### Braune Äpfel
 Drei Apfelscheiben: eine mit Zitronensaft beträufeln, eine in Wasser legen, eine so lassen. Nach einer Stunde vergleichen.
+### Trocknen
+Äpfel, Kräuter oder Chilis in dünne Scheiben schneiden/aufhängen, trocknen lassen. Gewicht vorher/nachher wiegen: Wasser verdunstet.
+
+### Milchsäuregärung
+Weißkohl hobeln, mit Salz stampfen, in Glas pressen, bei Raumtemperatur gären lassen (nur mit Aufsicht und Hygieneregeln).
 
 ## Unterrichtsideen
 - **Erntefest** oder Erntedank in der Schule.
 - **Schulgarten-Kochbuch** mit Rezepten der Klasse.
 - **Marktstand**: Ernte und Gartenprodukte (Kräutersalz, Tee) verkaufen – mit Preisschildern rechnen.
+- **Erntefest oder Erntedank in der Schule.**
+- **Schulgarten-Kochbuch mit Rezepten der Klasse.**
+- **Marktstand auf dem Schulfest.**
+- **Suppentag mit Gartengemüse.**
+- **Kräuterbutter, Pesto und Marmelade herstellen.**
+- **Saisonkalender gestalten.**
+- **Kartoffelfest:** Ernte, Kochen, Spielen.
+- **Gemüse-Detektive:** Woher kommt unser Mittagessen?
+
+## Spiele und Methoden
+- **Erntespiel:** Gemüse sammeln und sortieren.
+- **Memory: Saison.**
+- **Wer bin ich?**
+- **Koch-Quiz.**
+- **Marktstand-Rollenspiel.**
+
+## Differenzierung
+- **Hilfen:** Rezeptkarten mit Bildern, Hilfen bei Schneidetechniken.
+- **Fördern:** Waschen, Schälen, einfache Schritte.
+- **Fordern:** Rezepte anpassen, Mengen umrechnen, Haltbarmachung begründen.
+- **Sicherheit:** Hygiene, Messer, Hitze, Allergien, Hände waschen, Sauberkeit.
 
 ## Wortschatz
 - reif: fertig gewachsen und genießbar
 - haltbar machen: so behandeln, dass es nicht schnell verdirbt
 - saisonal: zur passenden Jahreszeit
 - regional: aus der Gegend
+- ernten: Reife Früchte einbringen
+- einkochen: Lebensmittel durch Erhitzen haltbar machen
+- Saisonkalender: Wann was reif ist
+- Erntedank: Dankfest für die Ernte
+

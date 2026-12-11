@@ -31,6 +31,18 @@ Ein **Garten** ist ein eingegrenztes Stück Land, das Menschen bewusst gestalten
 ### Geschichte
 Vor etwa 12 000 Jahren begannen Menschen, Pflanzen gezielt anzubauen statt nur zu sammeln – der Beginn von **Ackerbau** und Gärten. Im Mittelalter pflegten **Klöster** Kräuter- und Heilpflanzengärten. Kartoffel, Tomate und Mais kamen erst nach 1500 aus Amerika nach Europa. Die **Kleingartenbewegung** entstand im 19. Jahrhundert: Arbeiterfamilien in den Städten bekamen Land zum Gemüseanbau. Leipzig gilt als Ursprungsort der „Schrebergärten“.
 
+### Gärten im Vergleich
+Kinder vergleichen **Nutzgarten** (Gemüse, Obst, Kräuter), **Ziergarten** (Blumen, Rasen), **Naturgarten** (heimische Wildpflanzen, wenig Eingriffe), **Kleingarten** (Parzelle mit Laube), **Schulgarten**, **Gemeinschaftsgarten** (Urban Gardening), **Dachgarten, Balkon, Fensterbank**, **Botanischer Garten**, **Park und Schlossgarten**.
+
+### Gärten und ihre Vorteile
+Gärten liefern **Nahrung**, **Erholung**, **Lebensraum für Tiere**, verbessern das **Stadtklima** (Schatten, Verdunstung, Wasseraufnahme) und fördern **Gemeinschaft**. Versiegelte Flächen und **Schottergärten** erwärmen sich stärker und bieten wenig Lebensraum.
+
+### Gartengeschichte
+Von den **Klostergärten** im Mittelalter über **Bauerngärten** und **Barockgärten** (Symmetrie) bis zu **Landschaftsgärten** (natürliche Wirkung). Regionale Beispiele: **Gartenreich Dessau-Wörlitz** (Sachsen-Anhalt), **Schlossgärten Weimar und Gotha** (Thüringen), **Bergpark Wilhelmshöhe Kassel** (Hessen). Kleingärten entstanden im 19. Jahrhundert als **Schrebergärten** (nach Dr. Schreber, Leipzig).
+
+### Gartentypen im Vergleich
+Kinder untersuchen: Wie viele Pflanzenarten? Wie viel versiegelte Fläche? Welche Tiere kommen vor? Wer nutzt den Garten?
+
 ## Typische Fehler
 - Garten = nur Blumen. Viele Gärten dienen vor allem dem Anbau von Nahrung.
 - Kartoffeln „gab es schon immer“ in Deutschland – sie kamen erst aus Südamerika.
@@ -56,9 +68,35 @@ Ein Garten ist ein Stück Land, das Menschen pflegen. Im **Nutzgarten** wachsen 
 - **Gartenspaziergang** im Ort: Gartenarten fotografieren und ordnen.
 - **Kleingartenanlage besuchen** und mit Gärtnerinnen und Gärtnern sprechen.
 - **Zeitleiste** „Vom Sammeln zum Gärtnern“ gestalten.
+- **Garten-Vergleichsrallye:** Drei Gärten im Ort besuchen und mit einem Beobachtungsbogen vergleichen.
+- **Gartenporträt:** Lieblingsgarten zeichnen und beschreiben.
+- **Fotoausstellung „Gärten in unserem Ort“.**
+- **Schlossgarten oder Botanischen Garten besuchen.**
+- **Gärtner*innen interviewen:** Wie sieht der Arbeitstag aus?
+- **Gartenmodell im Schuhkarton bauen:** Mit Wegen, Beeten, Teich.
+- **Gärten in aller Welt:** Japanischer Garten, Dachgarten, Klostergarten.
+- **Mein Wunschgarten:** Plakat mit Begründung.
+
+## Spiele und Methoden
+- **Garten-Memory:** Gartenart und Bild.
+- **Gartentypen-Quiz.**
+- **Wo gehört das hin?** Gegenstände den Gartenarten zuordnen.
+- **Pantomime: Gartenarbeit.**
+- **Gartenbingo auf dem Spaziergang.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Beobachtungsbogen mit Symbolen, Wortspeicher.
+- **Fördern:** Zwei Gartenarten sicher unterscheiden.
+- **Fordern:** Vor- und Nachteile von Garten- und Schottergärten, Gartengeschichte, Stadtklima.
+- **Hinweis:** Nicht alle Kinder haben einen Garten; Balkon, Park, Fensterbank einbeziehen.
 
 ## Wortschatz
 - Nutzgarten: Garten für Gemüse, Obst und Kräuter
 - Ziergarten: Garten mit schönen Pflanzen
 - Parzelle: abgeteiltes Stück Land
 - pachten: Land gegen Geld nutzen dürfen
+- Naturgarten: Garten mit heimischen Wildpflanzen
+- Schrebergarten: Kleingarten
+- Schottergarten: Garten mit Steinflächen statt Pflanzen
+- Stadtklima: Klima in der Stadt
+

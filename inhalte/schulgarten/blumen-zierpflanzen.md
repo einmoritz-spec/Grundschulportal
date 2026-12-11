@@ -21,6 +21,21 @@ Die Blüten von Kapuzinerkresse, Ringelblume und Gänseblümchen sind essbar. Ge
 ### Zimmerpflanzen
 Auch drinnen lässt sich gärtnern: Grünlilie (bildet Kindel), Efeutute, Kakteen. Wichtig: nicht zu viel gießen – Staunässe lässt Wurzeln faulen.
 
+### Blumen und Pflanzen mit Namen
+**Einjährige**: Kapuzinerkresse, Ringelblume, Sonnenblume, Tagetes, Zinnie, Löwenmäulchen. **Zweijährige**: Stockrose, Fingerhut, Vergissmeinnicht. **Stauden** (mehrjährig): Phlox, Rittersporn, Sonnenhut, Margerite. **Zwiebelblumen**: Tulpe, Narzisse, Krokus, Hyazinthe, Schneeglöckchen. **Sträucher**: Flieder, Forsythie, Rose.
+
+### Blüten und Insekten
+Gefüllte Blüten bieten **kaum Nektar oder Pollen**; **ungefüllte** (einfache) Blüten sind für Bienen und Schmetterlinge wertvoll. Gute Pflanzen: Lavendel, Borretsch, Phacelia, Malve, Sonnenhut, Kornblume, Natternkopf, Wilde Möhre.
+
+### Blumen zum Essen und für Insekten
+**Essbar:** Kapuzinerkresse, Ringelblume, Borretsch, Gänseblümchen, Veilchen. (Nur sicher bestimmte Pflanzen, nicht gespritzt.) **Giftig:** Fingerhut, Eisenhut, Rittersporn, Maiglöckchen, Goldregen, Eibe: **nicht essen**, nach Kontakt Hände waschen.
+
+### Zimmerpflanzen
+Grünlilie, Zimmerlinde, Usambaraveilchen, Geldbaum, Aloe. Pflege: **Licht, Wasser nach Bedarf (Fingerprobe)**, **Staubtuch**, **umtopfen**. Pflanzen verbessern Raumklima, sind aber kein Ersatz fürs Lüften.
+
+### Schnittblumen und Sträuße
+Wasserwechsel, Stiele schräg anschneiden, Blätter unter Wasser entfernen. Blumen verbinden mit **Festen** (Muttertag, Ostern, Erntedank), **Farben** und **Bedeutungen**.
+
 ## Typische Fehler
 - Tulpen im Frühling säen (die Zwiebeln werden im Herbst gesteckt).
 - Alle Blumen seien gut für Bienen.
@@ -51,8 +66,34 @@ Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen (Zwiebel berührt das Wass
 - **Zwiebelblumen-Aktion** im Herbst: Muster oder Schullogo aus Zwiebeln stecken.
 - **Blühstreifen** für Insekten anlegen.
 - **Pflanzenverkauf** von vorgezogenen Sommerblumen beim Schulfest.
+- **Zwiebelblumen-Aktion im Herbst:** Tulpen, Narzissen, Krokusse pflanzen.
+- **Blühstreifen für Insekten anlegen.**
+- **Pflanzenverkauf von vorgezogenen Sommerblumen beim Schulfest.**
+- **Blumenpressen und Herbarium.**
+- **Duftgarten:** Lavendel, Minze, Thymian, Rosen.
+- **Farbkreis-Beet:** Blumen nach Farben.
+- **Sonnenblumen-Wettbewerb:** Wer wird am höchsten?
+- **Blumenstrauß binden zum Muttertag oder Tag der Lehrkräfte.**
+
+## Spiele und Methoden
+- **Blumen-Memory.**
+- **Blüte ertasten und riechen:** Fühl- und Riechspiel.
+- **Wer bin ich? (Blume).**
+- **Blumen-Quiz: essbar oder giftig?**
+- **Blumen-Bingo im Garten.**
+
+## Differenzierung
+- **Hilfen:** Bildkarten, Pflanzenschilder, Bestimmungskarten.
+- **Fördern:** Drei Blumen sicher kennen, Pflege lernen.
+- **Fordern:** Lebensdauer unterscheiden, Insektenpflanzen auswählen, Blütenaufbau.
+- **Sicherheit:** Giftpflanzen besprechen; Allergien (Pollen, Kontaktallergien) beachten.
 
 ## Wortschatz
 - einjährig: lebt nur ein Jahr
 - Staude: Pflanze, die jedes Jahr neu austreibt
 - Zwiebel: Speicherorgan unter der Erde
+- Staude: Mehrjährige Pflanze
+- Nektar: Süßer Saft der Blüte
+- gefüllt: Blüte mit vielen Blütenblättern
+- Herbarium: Sammlung gepresster Pflanzen
+
