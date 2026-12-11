@@ -18,6 +18,24 @@ Kombinatorische Aufgaben fragen: **Wie viele Möglichkeiten gibt es?** Kinder l�
 
 > Die Kunst ist das **Ordnen**: Wer systematisch vorgeht, vergisst keine Möglichkeit und zählt keine doppelt.
 
+### Systematisch zählen
+Kombinatorik beantwortet: **Wie viele Möglichkeiten gibt es?** Beispiele: Wie viele Kleidungskombinationen (3 T-Shirts, 2 Hosen)? Wie viele Reihenfolgen für 3 Kinder? Wie viele Eissorten-Paare? Kinder sollen **systematisch** vorgehen, um keine Möglichkeit zu vergessen oder doppelt zu zählen.
+
+### Darstellungsformen
+- **Handeln:** Mit Papierfiguren und Kleidung legen.
+- **Tabelle:** Zeilen und Spalten für zwei Merkmale.
+- **Baumdiagramm:** Verzweigungen zeigen alle Wege.
+- **Mal-Aufgabe:** 3 · 2 = 6 Möglichkeiten (Produktregel).
+
+### Typische Fragestellungen
+- **Anordnungen:** Wie viele Reihenfolgen gibt es für 3 Dinge? (3 · 2 · 1 = 6)
+- **Kombinationen:** Wie viele Möglichkeiten bei zwei Auswahlen?
+- **Paare:** Wie viele Händedrücke bei 5 Personen?
+Das **Systematisieren** („immer zuerst das rote Shirt“) ist die Kernkompetenz.
+
+### Mathematisches Denken
+Kombinatorik schult **Strukturieren, Begründen und Beweisen**: „Wir haben alle Möglichkeiten gefunden, weil …“ Sie bereitet Wahrscheinlichkeit vor.
+
 ## Typische Fehler
 - Möglichkeiten werden doppelt gezählt (Erdbeere–Vanille und Vanille–Erdbeere im Becher).
 - Unsystematisches Probieren, einige Fälle fehlen.
@@ -45,11 +63,36 @@ Ordne deine Lösungen – dann vergisst du keine.
 - **Anziehpuppen** mit Papierkleidung – alle Kombinationen finden.
 - **Eiscafé:** Becher mit zwei Kugeln aus Papier gestalten.
 - **Klassenfoto-Reihenfolge** für 3 Kinder spielen.
+- **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen.
+- **Eiscafé:** Eissorten und Soßen kombinieren.
+- **Klassenfoto-Reihenfolgen:** Wie viele Aufstellungen gibt es für 3 Kinder?
+- **Fahnen gestalten:** Mit drei Farben dreistreifige Fahnen – wie viele?
+- **Zahlenschlösser:** Mit Ziffernkarten zwei- und dreistellige Zahlen bilden.
+- **Menü-Planung:** Vorspeise, Hauptgericht, Nachtisch kombinieren.
+- **Händedruck-Experiment:** Alle Kinder geben sich die Hand – wie viele Händedrücke?
+- **Mathe-Eiscreme:** Becher aus Kugeln mit Material zusammenstellen.
+
+## Spiele und Methoden
+- **Kombi-Memory:** Kombinationen als Karten.
+- **Möglichkeiten-Jagd:** Wer findet in einer Minute die meisten Möglichkeiten?
+- **Würfel-Kombis:** Mit zwei Würfeln alle Summen und ihre Häufigkeit.
+- **Rate die Reihenfolge:** Drei Kinder stellen sich auf, wer findet alle Aufstellungen?
+- **Zahlenschloss knacken:** Möglichkeiten systematisch durchprobieren.
+
+## Differenzierung
+- **Hilfen:** Material zum Legen, Baumdiagramm-Vorlagen, Tabellen.
+- **Fördern:** Mit 2 mal 2 Möglichkeiten beginnen, dann 3 mal 2.
+- **Fordern:** Anordnungen mit 4 oder 5 Elementen, Fakultät als Ausblick, Wahrscheinlichkeit aus Kombinationen.
+- **Hinweis:** Systematisches Vorgehen thematisieren, nicht nur Ergebnisse.
 
 ## Wortschatz
 - Kombination: Zusammenstellung
 - systematisch: geordnet, Schritt für Schritt
 - Baumdiagramm: verzweigte Zeichnung, die alle Möglichkeiten zeigt
+- Kombination: Zusammenstellung
+- systematisch: planvoll und vollständig
+- Baumdiagramm: Verzweigtes Schaubild
+- Möglichkeit: Mögliches Ergebnis
 
 ## Bücher und Medien
 - PIKAS: „Kombinatorik – Anzahlen bestimmen“

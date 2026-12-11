@@ -17,9 +17,9 @@ const FAECHER = {
 };
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
-const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "wortschatz", "medien", "lehrplan"];
+const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", wortschatz: "Wortschatz", medien: "Bücher und Medien", lehrplan: "Lehrplan" };
+  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", lehrplan: "Lehrplan" };
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -174,7 +174,7 @@ async function zeigeThema(fach, id) {
         <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
         <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>` });
     else for (const a of abschnitte.filter(a => a.key === key)) {
-      const lang = a.html.length > 1600 && (key === "sachinfo" || key === "ideen");
+      const lang = a.html.length > 1600 && (key === "sachinfo" || key === "ideen" || key === "spiele");
       const inner = key === "bilder" ? `<div class="bilder">${a.html}</div>` : `<div class="text ${lang ? "spalten" : ""}">${a.html}</div>`;
       teile.push({ key, land: a.land, html: inner });
     }

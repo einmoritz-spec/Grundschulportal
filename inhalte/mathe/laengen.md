@@ -26,6 +26,18 @@ Messen heißt **vergleichen mit einer Einheit**. Kinder durchlaufen typischerwei
 
 > Beim Messen mit dem Lineal immer bei der **0** anfangen, nicht am Rand des Lineals.
 
+### Messen als Vergleichen
+Messen heißt, eine Größe mit einer **Einheit** zu vergleichen. Kinder beginnen mit **Körpermaßen** (Spanne, Elle, Schritt, Fuß), erleben die Probleme (jeder hat andere Maße) und erkennen den Sinn **genormter Einheiten**: Millimeter, Zentimeter, Dezimeter, Meter, Kilometer.
+
+### Umrechnen
+1 m = 100 cm = 10 dm = 1000 mm; 1 km = 1000 m. Das Dezimalsystem macht Umrechnen leicht: Es sind **Zehnerübergänge**. Hilfreich ist eine **Umrechnungstabelle** (km | m | cm | mm) und das Notieren in der **Stellenwerttafel**.
+
+### Stützpunktvorstellungen
+Kinder verbinden Einheiten mit **Alltagsgrößen**: 1 mm = Dicke einer Münze, 1 cm = Fingerbreite, 1 dm = Handbreite, 1 m = großer Schritt, 1 km = 10 Minuten zu Fuß. So können sie **schätzen** und Ergebnisse auf Plausibilität prüfen.
+
+### Messen und Rechnen
+Typische Aufgaben: Messen mit Lineal und Maßband, Schätzen, Vergleichen, Addieren und Subtrahieren von Längen, Sachaufgaben (Schulweg, Sprungweite). Kommaschreibweise (1,50 m) wird in Klasse 4 vertieft.
+
 ## Typische Fehler
 - Messen beginnt am Linealrand oder bei 1.
 - Einheiten werden weggelassen („Der Tisch ist 80 lang“).
@@ -55,11 +67,36 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - **Körpermaße-Tag:** Tisch mit Spannen, Klassenraum mit Schritten messen – warum kommen verschiedene Zahlen heraus?
 - **Meterband-Ausstellung:** Gegenstände sammeln, die etwa 1 m, 10 cm, 1 cm lang sind.
 - **Weitsprung-Messung** auf dem Sportplatz.
+- **Körpermaße-Tag:** Mit Spanne, Elle und Fuß messen, Messergebnisse vergleichen und Probleme entdecken.
+- **Meterband-Ausstellung:** Ein Meterband mit selbst gebastelten Stützpunkten an die Wand hängen.
+- **Weitsprung-Messung:** Sprungweiten messen und in Tabellen eintragen.
+- **Schulweg messen:** Wie viele Schritte, wie viele Meter?
+- **Größen-Detektive:** Gegenstände im Raum schätzen, dann messen.
+- **Rekordbuch:** Größen von Tieren, Gebäuden und Fahrzeugen sammeln.
+- **Zeichnen nach Maß:** Linien und Figuren genau nach Vorgabe zeichnen.
+- **Messen im Schulgarten:** Beetlängen, Pflanzenhöhen und Wuchs im Jahr.
+
+## Spiele und Methoden
+- **Schätzduell:** Länge eines Gegenstands schätzen, wer am besten liegt, gewinnt.
+- **Maß-Memory:** Gegenstand und passende Maßangabe.
+- **Stationenlauf:** Messen von Längen im Raum.
+- **Zielwurf mit Maß:** Mit Bällen auf Ziele werfen und Abstände messen.
+- **Einheiten-Quiz:** „Ist ein Auto 4 cm, 4 dm oder 4 m lang?“
+
+## Differenzierung
+- **Hilfen:** Lineal mit Markierungen, Umrechnungstabelle, Maßband.
+- **Fördern:** Erst cm und m, dann mm und km; viel handelnd messen.
+- **Fordern:** Umrechnen mit Komma, Kartenmaßstäbe, Messen mit verschiedenen Skalen, Schätzaufgaben mit Begründung.
+- **Fehler:** Lineal nicht bei 0 angelegt, Einheiten falsch (cm statt m).
 
 ## Wortschatz
 - messen: mit einer Einheit vergleichen
 - Zentimeter (cm), Meter (m), Kilometer (km), Millimeter (mm): Längeneinheiten
 - schätzen: ungefähr angeben, ohne zu messen
+- Spanne: Abstand zwischen gespreiztem Daumen und kleinem Finger
+- Elle: Länge vom Ellbogen bis zur Fingerspitze
+- Maßband: Flexibler Streifen zum Messen
+- Einheit: Festgelegte Größe zum Messen
 
 ## Bücher und Medien
 - *Wie lang ist ein Meter?* Sachgeschichte der Sendung mit der Maus

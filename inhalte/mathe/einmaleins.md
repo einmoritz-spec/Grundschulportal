@@ -22,6 +22,18 @@ In Deutschland ist üblich: **erster Faktor = Anzahl der Gruppen**, zweiter Fakt
 
 > Am Ende von Klasse 2 sollen die Kernaufgaben sicher sein; das ganze Einmaleins wird in Klasse 3 automatisiert.
 
+### Von der Struktur zum Auswendigwissen
+Das Einmaleins wird nicht als 100 einzelne Aufgaben gelernt, sondern über **Strukturen**: Punktefeld, Kernaufgaben (1er, 2er, 5er, 10er), Tauschaufgaben, Nachbaraufgaben (7 · 6 → 7 · 5 + 7) und Quadratzahlen. Erst wenn Kinder diese Zusammenhänge verstehen, kann das **Automatisieren** gelingen.
+
+### Reihenfolge der Erarbeitung
+Üblich: 10er, 5er, 2er (leicht, Kernaufgaben), dann 4er (Verdoppeln der 2er), 8er (Verdoppeln der 4er), dann 3er, 6er (Verdoppeln der 3er), 9er (10er minus 1er) und zuletzt 7er (bleiben als Rest übrig, weil die meisten schon bekannt sind). So bleibt immer weniger Neues.
+
+### Muster am Hunderterfeld
+Wenn man die Reihen im Hunderterfeld farbig markiert, entstehen **Muster**: Die 5er-Reihe bildet zwei Spalten, die 9er-Reihe eine Diagonale, die 3er und 6er Zickzack. Quersummen der 9er-Reihe ergeben immer 9. Das fördert das Zahlverständnis.
+
+### Auswendigwissen und Verstehen
+Es genügt nicht, Reihen aufzusagen. Wichtig ist der **freie Abruf** („7 · 8?“), die **Umkehrung** („Wie oft passt 8 in 56?“) und das **Ableiten** unbekannter Aufgaben. Spiele, tägliches kurzes Üben und Kartenspiele sind besser als langes Pauken.
+
 ## Typische Fehler
 - Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8).
 - 0 · n wird als n gerechnet.
@@ -55,12 +67,38 @@ Ein schwieriges Einmaleins? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5
 - **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen?
 - **Einmaleins-Domino** und Partnerkartei (Vorderseite Aufgabe, Rückseite Punktefeld).
 - **Malwinkel:** Mit einem Papierwinkel am 10×10-Feld Aufgaben abdecken.
+- **Einmaleins-Plakate:** Jede Reihe in Zeichnungen: 4 · 3 = vier Dreiergruppen mit Äpfeln.
+- **Rhythmische Reihen:** Reihen mit Klatschen und Stampfen aufsagen (3er: klatsch-klatsch-stampf).
+- **Einmaleins-Kartei:** Jedes Kind hat eine Kartei mit Fächern „gekonnt / noch üben / neu“.
+- **Malaufgaben-Detektive:** Im Alltag Rechtecke entdecken (Fliesen, Eierkartons, Schokoladentafel) und als Malaufgabe aufschreiben.
+- **Eigenes Einmaleinsbuch:** Zu jeder Reihe eine Seite mit Bildern, Tricks und Merkhilfen.
+- **Bilder-Geschichten:** Kinder erfinden zu 3 · 4 eine Geschichte („3 Kinder haben je 4 Murmeln“).
+- **Einmaleins-Tafel selbst bauen:** Die 10 × 10-Tafel ausfüllen; Muster markieren.
+- **Kopfrechen-Rituale:** Täglich fünf Aufgaben, Lieblingsreihe der Woche.
+
+## Spiele und Methoden
+- **Einmaleins-Domino:** Aufgaben- und Ergebniskarten.
+- **Würfel-Einmaleins:** Zwei Würfel, Produkt berechnen; mit zwei Zehnerwürfeln bis 100.
+- **Kartenduell:** Zwei Kinder decken je eine Karte auf, wer zuerst das Produkt nennt, gewinnt beide Karten.
+- **Einmaleins-Bingo:** Karte mit Ergebnissen, Aufgaben werden genannt.
+- **Wer bin ich?** „Ich bin 24, ich stehe in der 3er- und in der 4er-Reihe.“ Zahlen erraten.
+- **Gummitwist-Reihen:** Beim Springen die Reihe sprechen.
+
+## Differenzierung
+- **Hilfen:** Einmaleins-Tafel und Punktefeld als Nachschlagehilfe; Reihen langsam aufbauen, Kernaufgaben sichern; Malaufgaben mit Material legen.
+- **Fördern:** Zuerst die leichten Reihen (1, 2, 5, 10), dann Verdoppeln und Ableiten; kleine Übungen täglich, nicht lange am Stück.
+- **Fordern:** Umkehraufgaben (Teilen), Aufgaben mit mehreren Faktoren (2 · 3 · 4), Zahlen mit allen möglichen Malaufgaben finden, Einmaleins im Zahlenraum 1000 (3 · 400).
+- **Fehleranalyse:** Welche Aufgaben sind schwer? Meist 6 · 7, 7 · 8, 6 · 8, 7 · 7, 8 · 8 – hier gezielt Ableitungsstrategien üben.
 
 ## Wortschatz
 - Faktor: Zahl, die malgenommen wird
 - Produkt: Ergebnis einer Malaufgabe
 - Kernaufgabe: leichte Aufgabe (1·, 2·, 5·, 10·), von der man andere ableitet
 - Einmaleinsreihe: alle Vielfachen einer Zahl bis 10 ·
+- Quadratzahl: Produkt einer Zahl mit sich selbst (zum Beispiel 4 · 4)
+- Vielfaches: Zahl, die in der Reihe einer anderen Zahl vorkommt
+- Tauschaufgabe: gleiche Aufgabe mit vertauschten Faktoren
+- malnehmen, multiplizieren: wiederholt dieselbe Zahl addieren
 
 ## Bücher und Medien
 - *Blitzrechnen* (Klett) – Einmaleins-Übungen

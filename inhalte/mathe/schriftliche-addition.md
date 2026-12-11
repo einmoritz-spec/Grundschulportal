@@ -22,6 +22,21 @@ Das Verfahren sollte am **Material** (Stellenwerttafel, Dienes) begründet werde
 
 > In Sachsen-Anhalt werden bis zu drei Summanden schriftlich addiert.
 
+### Vom Material zum Verfahren
+Die schriftliche Addition entwickelt sich aus dem Rechnen mit Material: Einer, Zehner und Hunderter werden **stellenweise** addiert; wenn eine Stelle mehr als 9 ergibt, wird **gebündelt** (10 Einer = 1 Zehner) und der **Übertrag** in die nächste Stelle notiert. Kinder, die das am Material gesehen haben, verstehen den Übertrag.
+
+### Ablauf
+Zahlen **stellengerecht** untereinander schreiben (Einer unter Einer), von rechts beginnen, jede Spalte addieren, Übertrag klein notieren, Ergebnis unten eintragen. Wichtig: Strich unter die Zahlen, Rechenzeichen links.
+
+### Überschlag und Probe
+Vor dem Rechnen wird das Ergebnis **überschlagen** (457 + 368 ≈ 500 + 400 = 900). Nach dem Rechnen kann man mit der **Umkehraufgabe** prüfen (Subtraktion) oder die Reihenfolge der Summanden tauschen.
+
+### Häufige Fehlerquellen
+- Ziffern nicht stellengerecht untereinander
+- Übertrag vergessen oder in die falsche Spalte geschrieben
+- Bei Zahlen mit Null (305 + 98) verrutscht die Spaltenordnung
+- Fehler bei Einspluseins-Aufgaben (unsichere Basis)
+
 ## Typische Fehler
 - Zahlen nicht stellengerecht notiert (besonders bei unterschiedlich langen Zahlen).
 - Übertrag vergessen oder doppelt addiert.
@@ -51,12 +66,36 @@ Fang **rechts** an. Ist das Ergebnis 10 oder mehr, schreibst du die **kleine 1**
 - **Vom Material zur Notation:** Rechnung zuerst an der Stellenwerttafel mit Plättchen legen und den Übertrag als Bündeln erleben.
 - **Fehlerdetektive:** Falsch gelöste Aufgaben untersuchen.
 - **Ziffernkarten-Knobelei:** Mit sechs Karten möglichst große, kleine oder runde Summen bilden.
+- **Mit Geld rechnen:** Scheine und Münzen im Stellenwertspiel – Bündeln und Tauschen sichtbar machen.
+- **Stellenwerttafel mit Material:** Dienes-Material und Plättchen auf der Tafel zusammenschieben.
+- **Rechengeschichten:** Aus Alltagssituationen (Einkauf, Reisewege) Aufgaben bilden.
+- **Karten mit Spalten:** Spaltenfarben (Einer blau, Zehner rot, Hunderter grün) anwenden.
+- **Zahlenzauber:** Ziffernkarten mischen, größte Summe bilden.
+- **Fehler-Werkstatt:** Falsch gerechnete Aufgaben von „Rechenroboter Rudi“ korrigieren.
+- **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten.
+
+## Spiele und Methoden
+- **Ziffernkarten-Duell:** Jeder zieht 6 Karten und bildet zwei dreistellige Zahlen, deren Summe möglichst groß/klein ist.
+- **Summen-Bingo:** Karten mit Summen, Aufgaben werden genannt.
+- **Spaltenspiel:** Mit Wäscheklammern auf einer Kartonkarte die Spalten markieren und Überträge anzeigen.
+- **Zielzahl:** Gegeben sind 3 Summanden, die Summe soll möglichst nahe an 1000 kommen.
+- **Rechenstaffel:** Gruppen lösen eine Kette von schriftlichen Aufgaben.
+
+## Differenzierung
+- **Hilfen:** Stellenwerttafel, Spaltenfarben, kariertes Heft (je Ziffer ein Kästchen); Aufgaben ohne Übertrag zuerst.
+- **Fördern:** Aufgaben mit einem Übertrag, dann mit zwei; Kontrolle durch Überschlag.
+- **Fordern:** Mehrere Summanden, Zahlen größer als 1000, Rätsel mit fehlenden Ziffern (3 _ 7 + 2 5 _ = 6 0 1).
+- **Dyskalkulie-Hinweis:** Bei großen Unsicherheiten Material einsetzen und Zahlverständnis klären, nicht nur das Verfahren wiederholen.
 
 ## Wortschatz
 - Summand: Zahl, die addiert wird
 - Summe: Ergebnis der Addition
 - Übertrag: gebündelter Zehner, der in die nächste Spalte wandert
 - Überschlag: grobe Rechnung mit gerundeten Zahlen
+- stellengerecht: Einer unter Einer, Zehner unter Zehner
+- Übertrag: Zehner, die in die nächste Stelle weitergegeben werden
+- Probe: Kontrolle mit der Umkehraufgabe
+- Spalte: Stelle in der schriftlichen Rechnung
 
 ## Bücher und Medien
 - PIKAS: „Schriftliche Addition verstehen“

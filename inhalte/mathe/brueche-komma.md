@@ -21,6 +21,18 @@ Die Kommaschreibweise ist eine andere Notation für zusammengesetzte Größen: 3
 
 > Rechnen mit Kommazahlen: am sichersten durch Umwandeln in die kleinere Einheit.
 
+### Bruchzahlen verstehen
+Ein **Bruch** beschreibt einen Teil eines Ganzen: ½ (die Hälfte), ¼ (ein Viertel), ¾ (drei Viertel). Der **Nenner** gibt an, in wie viele gleich große Teile das Ganze geteilt ist, der **Zähler**, wie viele davon gemeint sind. Wichtig: Die Teile müssen **gleich groß** sein.
+
+### Darstellungen
+Brüche lassen sich als Teile von Flächen (Kreis, Rechteck), Strecken (Zahlenstrahl) und Mengen („Ein Viertel von 12 Murmeln“) darstellen. Der **Zahlenstrahl** zeigt: Brüche sind Zahlen zwischen den ganzen Zahlen. Gleichwertige Brüche (½ = 2/4) werden an Flächen sichtbar.
+
+### Dezimalzahlen
+Die Kommaschreibweise setzt das Stellenwertsystem fort: Zehntel, Hundertstel. 0,5 = ½; 0,25 = ¼; 1,50 € = 1 € und 50 Cent. In Klasse 4 sind der Bezug zu **Geld** und **Größen** (1,5 m) sowie das Lesen und Ordnen einfacher Dezimalzahlen im Mittelpunkt.
+
+### Typische Fehlvorstellungen
+Viele Kinder denken, ein Bruch mit größerem Nenner sei größer (⅛ > ¼). Mit Papierstreifen und Kreisen sieht man: Je mehr Teile, desto kleiner jedes Teil.
+
 ## Typische Fehler
 - Teile werden nicht gleich groß geteilt.
 - 1,5 kg wird als 1 kg 5 g verstanden.
@@ -49,11 +61,36 @@ Teilst du eine Pizza in **4 gleich große Stücke**, ist jedes Stück **ein Vier
 - **Pizza- und Kuchenbruchteile** aus Papier.
 - **Rezepte umrechnen** für die Klassenfeier.
 - **Kommajagd im Supermarktprospekt.**
+- **Pizza- und Kuchenbruchteile:** Papierkreise falten und Brüche zeigen.
+- **Rezepte umrechnen:** Zutaten halbieren, Viertel nehmen, verdoppeln.
+- **Kommajagd:** Dezimalzahlen im Supermarktprospekt suchen.
+- **Bruchstreifen:** Streifen in Halbe, Drittel, Viertel, Sechstel teilen und vergleichen.
+- **Bruchteile in der Menge:** Smarties oder Murmeln in Gruppen aufteilen („Ein Drittel von 12“).
+- **Sport und Bruchteile:** Halbzeit, Viertelfinale – wo kommen Brüche vor?
+- **Musik:** Notenwerte (Ganze, Halbe, Viertel) als Brüche erleben.
+- **Zahlenstrahl mit Brüchen:** Auf dem Boden Brüche und Dezimalzahlen markieren.
+
+## Spiele und Methoden
+- **Bruch-Domino:** Bild und Bruch zuordnen.
+- **Bruchstreifen-Wettlauf:** Wer legt zuerst ein Ganzes aus verschiedenen Teilen?
+- **Memory:** Bruch, Bild, Dezimalzahl.
+- **Teilen im Kreis:** Kinder in einem Kreis teilen sich in Gruppen (Hälfte, Viertel).
+- **Fußball-Brüche:** „Die Hälfte der Tore schoss Anna.“
+
+## Differenzierung
+- **Hilfen:** Bruchstreifen, Kreise zum Falten, Zahlenstrahl mit Brüchen, Stellenwerttafel mit Komma.
+- **Fördern:** Erst Halbe, Viertel, Drittel; Teilen mit Faltpapier.
+- **Fordern:** Gleichwertige Brüche, Brüche vergleichen und ordnen, Dezimalzahlen und Brüche verbinden, Brüche addieren (gleiche Nenner).
+- **Hinweis:** Fachbegriffe (Zähler, Nenner) erst nach dem Erleben einführen.
 
 ## Wortschatz
 - Bruch: Anteil eines Ganzen
 - Viertel: eines von vier gleich großen Teilen
 - Kommaschreibweise: Größenangabe mit Komma, z. B. 2,50 €
+- Zähler: Zahl über dem Bruchstrich
+- Nenner: Zahl unter dem Bruchstrich
+- Dezimalzahl: Zahl mit Komma
+- gleichwertig: Brüche mit dem gleichen Wert
 
 ## Bücher und Medien
 - PIKAS: „Größen und Messen – Bruchzahlen im Alltag“

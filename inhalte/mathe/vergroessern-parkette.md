@@ -18,6 +18,18 @@ Ein **Bandornament** ist ein Muster, das sich in einer Richtung immer wiederholt
 
 > Bei einer Vergrößerung mit 2 : 1 wird die Fläche viermal so groß!
 
+### Vergrößern und Verkleinern
+Beim **Vergrößern** werden alle Längen mit demselben Faktor multipliziert; die Form bleibt gleich, nur die Größe ändert sich (**Ähnlichkeit**). Der **Maßstab** gibt den Faktor an (1 : 100: 1 cm auf dem Plan sind 100 cm in Wirklichkeit). Bei Landkarten und Plänen ist das alltäglich.
+
+### Parkette
+Ein **Parkett** (Pflasterung) füllt eine Fläche lückenlos und überlappungsfrei mit Formen. Regelmäßige Vielecke eignen sich nur zum Teil: Dreiecke, Vierecke und Sechsecke lassen sich lückenlos legen, Fünfecke nicht. Kinder entdecken: Winkelsummen an einem Punkt müssen 360° ergeben.
+
+### Bandornamente
+Ein **Bandornament** entsteht, wenn ein Motiv in einer Richtung **wiederholt** wird (Verschieben, Spiegeln, Drehen). Sie finden sich an Gebäuden, Stoffen, Zäunen und Bordüren. Es gibt genau sieben Grundtypen.
+
+### Kunst und Mathematik
+M. C. Escher hat Parkette mit Tieren, Vögeln und Fischen gestaltet. Kinder können mit einer einfachen Methode (Ausschneiden und Ansetzen) eigene Parkette erfinden.
+
 ## Typische Fehler
 - Nur eine Seite wird verdoppelt, die Form verzerrt sich.
 - Beim Vergrößern werden Abstände nicht mitvergrößert.
@@ -46,11 +58,36 @@ Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinand
 - **Parkettwerkstatt** mit Moosgummi-Formen.
 - **Fotojagd nach Bandornamenten** an Gebäuden und Kleidung.
 - **Escher-Bilder** betrachten und selbst eine Parkettfigur durch Verschieben entwerfen.
+- **Parkettwerkstatt:** Mit Moosgummi-Formen Parkette legen und aufkleben.
+- **Fotojagd:** Bandornamente an Gebäuden und Kleidung fotografieren.
+- **Escher-Parkette:** Kinder verändern eine Seite eines Quadrats und setzen sie gegenüber an.
+- **Vergrößern mit Gitter:** Ein Bild auf ein größeres Gitter übertragen.
+- **Maßstab erleben:** Zimmer im Maßstab 1 : 20 zeichnen oder Modelle bauen.
+- **Fliesenmuster entwerfen:** Eigene Muster mit Farben und Formen für einen Boden.
+- **Bandornament-Stempel:** Mit Kartoffel- oder Moosgummistempeln Bordüren drucken.
+- **Karten lesen:** Maßstab von Karten untersuchen und Entfernungen bestimmen.
+
+## Spiele und Methoden
+- **Parkett-Puzzle:** Formen so legen, dass keine Lücken entstehen.
+- **Zeichen-Staffel:** Eine Gruppe beginnt ein Muster, die nächste setzt es fort.
+- **Vergrößerungs-Rätsel:** Original und vergrößertes Bild zuordnen.
+- **Muster-Memory:** Bandornamente und Typen.
+- **Weiterzeichnen:** Ein Anfangsmotiv wird nach Regeln wiederholt.
+
+## Differenzierung
+- **Hilfen:** Schablonen, Gitterpapier, Vorlagen zum Nachfahren.
+- **Fördern:** Einfache Muster mit Verschiebung, Vergrößerung im Verhältnis 2:1.
+- **Fordern:** Maßstabsrechnen, Parkette mit mehreren Formen, Escher-Muster mit komplexem Motiv.
+- **Hinweis:** Fächerverbindung Kunst: Escher, Islamische Ornamente, Mosaike.
 
 ## Wortschatz
 - Maßstab: Verhältnis der Vergrößerung oder Verkleinerung
 - Parkett: lückenlose Fläche aus Figuren
 - Bandornament: sich wiederholendes Muster in einer Reihe
+- Maßstab: Verhältnis zwischen Zeichnung und Wirklichkeit
+- Parkett: Lückenlose Pflasterung einer Fläche
+- Bandornament: Wiederholung eines Motivs in einer Richtung
+- Vergrößern: Alle Längen mit demselben Faktor multiplizieren
 
 ## Bücher und Medien
 - PIKAS: „Parkette und Bandornamente“

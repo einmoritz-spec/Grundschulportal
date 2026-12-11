@@ -21,6 +21,18 @@ Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m. Solc
 
 > Bei Rezepten für mehr Personen werden alle Zutaten mit derselben Zahl multipliziert.
 
+### Was ist eine Zuordnung?
+Eine **Zuordnung** verbindet zwei Größen: Anzahl Hefte → Preis, Zeit → Strecke. Sie wird als **Tabelle**, **Pfeildiagramm**, **Text** oder **Graph** dargestellt. Zuordnungen sind Vorbereitung auf die Funktionen der Sekundarstufe.
+
+### Proportionale Zuordnungen
+Wenn die doppelte Menge den doppelten Preis kostet, ist die Zuordnung **proportional**. In der Tabelle: Vervielfachen und Teilen. Hilfsmittel: Preis für 1 (Einheitspreis) bestimmen. Dreisatz-Denken („Wenn 3 Hefte 6 € kosten, wie viel kosten 5?“).
+
+### Nicht alles ist proportional
+Das Alter und die Körpergröße eines Kindes: Doppelt so alt heißt nicht doppelt so groß. Auch bei Rabatten, Fahrpreisen mit Grundgebühr oder Schlangen vor einer Kasse gilt keine Proportionalität. Gerade solche **Gegenbeispiele** schärfen das Verständnis.
+
+### Graphen
+Werte in einem **Koordinatensystem** eintragen und verbinden. Proportionale Zuordnungen liefern **Geraden durch den Ursprung**. Kinder lernen: Graphen lesen, Werte ablesen, Verläufe beschreiben.
+
 ## Typische Fehler
 - Es wird addiert statt vervielfacht (3 Hefte 6 €, 6 Hefte 9 €).
 - Jede Zuordnung wird für proportional gehalten.
@@ -47,11 +59,36 @@ Eine **Tabelle** hilft dir, den Überblick zu behalten.
 - **Rezepte hochrechnen** für eine Klassenfeier.
 - **Einkaufszettel mit Tabelle** planen.
 - **Proportional oder nicht?** Kartensortierung mit Alltagssituationen.
+- **Rezepte hochrechnen:** Für 4, 8, 12 Personen Rezepte berechnen.
+- **Einkaufszettel mit Tabelle:** Preise pro Stück, pro Kilo, Gesamtpreis.
+- **Tabellen aus dem Alltag:** Fahrpläne, Handytarife, Eintrittspreise.
+- **Proportional oder nicht?** Karten sortieren und begründen.
+- **Graphen zeichnen:** Wachstum einer Pflanze, Wassermenge pro Zeit.
+- **Reiseplanung:** Entfernung und Dauer berechnen.
+- **Geschwindigkeit erfahren:** Mit Schritten messen: Wie weit in 10 Sekunden?
+- **Rechenbäume:** Mit Zuordnungen Mehrfachaufgaben lösen.
+
+## Spiele und Methoden
+- **Zuordnungs-Memory:** Tabelle, Graph und Situation zuordnen.
+- **Ratespiel:** „Wenn 5 Eis 7,50 € kosten, was kosten 3?“
+- **Quiz-Rallye:** Aufgaben an Stationen.
+- **Schätzen und Prüfen:** Zusammenhänge schätzen und mit Messung prüfen.
+- **Tabellen-Detektive:** Fehler in Tabellen finden.
+
+## Differenzierung
+- **Hilfen:** Tabellen mit Pfeilen, Einheitspreise vorgeben, Graphenpapier mit Skala.
+- **Fördern:** Erst Verdoppeln, Halbieren, dann Zehnerschritte.
+- **Fordern:** Nicht-proportionale Zuordnungen, Graphen interpretieren, eigene Zusammenhänge erforschen.
+- **Hinweis:** Sprache beachten: „pro“, „je“, „für jeden“.
 
 ## Wortschatz
 - Zuordnung: Jedem Wert gehört ein anderer Wert
 - proportional: verdoppelt sich das eine, verdoppelt sich das andere
 - Tabelle: Darstellung in Zeilen und Spalten
+- Zuordnung: Verbindung von zwei Größen
+- proportional: doppelte Menge, doppelter Preis
+- Einheitspreis: Preis für eine Einheit
+- Graph: Zeichnung der Zuordnung im Koordinatensystem
 
 ## Bücher und Medien
 - PIKAS: „Funktionaler Zusammenhang“

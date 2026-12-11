@@ -17,6 +17,8 @@ ABSCHNITTE = {
     "aufgaben": "Aufgaben",
     "versuche": "Versuche",
     "ideen": "Unterrichtsideen",
+    "spiele": "Spiele und Methoden",
+    "differenzierung": "Differenzierung",
     "wortschatz": "Wortschatz",
     "medien": "Bücher und Medien",
 }

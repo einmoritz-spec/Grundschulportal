@@ -20,6 +20,24 @@ Voraussetzung ist ein sicheres **Einmaleins**. Vorher sollte das Verfahren halbs
 
 > In Sachsen-Anhalt ist ein Faktor höchstens zweistellig.
 
+### Vom Malkreuz zur Normalform
+Die schriftliche Multiplikation baut auf dem **Malkreuz** (Zerlegen in Hunderter, Zehner, Einer und Teilprodukte) auf. Im Normalverfahren werden die **Teilprodukte** untereinander **versetzt** notiert und addiert. Wer das Malkreuz verstanden hat, versteht warum man beim Zehner eine Null (oder Stelle) „einrückt“.
+
+### Ablauf (Beispiel 243 · 21)
+1. Mit der Zehnerziffer des zweiten Faktors beginnen: 243 · 2 = 486, eine Stelle nach links versetzen → 4860.
+2. Mit der Einerziffer: 243 · 1 = 243.
+3. Teilprodukte addieren: 4860 + 243 = 5103.
+Beim ersten Teilprodukt entspricht die nach links verschobene Stelle einer Null (**Stellenwert beachten**).
+
+### Überschlag
+Vorher überschlagen: 243 · 21 ≈ 250 · 20 = 5000. So erkennt man grobe Fehler wie Stellenverschiebungen.
+
+### Fehlerquellen
+- Teilprodukt nicht versetzt
+- Übertrag in der Multiplikation vergessen oder falsch addiert
+- Einmaleins-Fehler (Basiswissen unsicher)
+- Faktoren mit Null (305 · 4) – Null in der Mitte wird vergessen
+
 ## Typische Fehler
 - Teilprodukte nicht stellengerecht versetzt.
 - Übertrag bei der Multiplikation vergessen oder mit dem Übertrag der Addition vermischt.
@@ -49,11 +67,35 @@ Zum Schluss zählst du die beiden Zeilen zusammen.
 - **Malkreuz → Normalverfahren:** Beide Darstellungen nebeneinander und Teilprodukte farbig markieren.
 - **Ergebnis-Bingo:** Kinder rechnen Aufgaben, Treffer werden auf dem Bingofeld markiert.
 - **Zahlenzauber mit 37:** 37 · 3, 37 · 6, 37 · 9 … welches Muster entsteht?
+- **Rechteck-Modell:** Multiplikation als Flächeninhalt (24 · 13 als Rechteck mit Teilflächen).
+- **Malkreuz-Plakat:** Kinder zeichnen ein Malkreuz und zeigen Stellenwerte in Farben.
+- **Verfahren vergleichen:** Aufgaben erst mit Malkreuz, dann schriftlich lösen und Gemeinsamkeiten finden.
+- **Fehlersuche:** Rechenwege mit Fehlern korrigieren („Wo ist das Teilprodukt verrutscht?“).
+- **Spiel „Kleiner Gauß“:** Zahlen mit besonderem Ergebnis (z. B. 37 · 3 = 111) entdecken.
+- **Anwendungen:** Preise, Wegstrecken, Verpackungseinheiten (Ein Karton mit 24 Dosen, 36 Kartons?).
+- **Kopfrechnen als Kontrolle:** Wer überschlägt, bevor er rechnet?
+
+## Spiele und Methoden
+- **Ergebnis-Bingo:** Karten mit Produkten.
+- **Würfel-Multiplikation:** Zwei Würfel für Faktoren, zwei weitere für die zweite Zahl.
+- **Schatzkarte:** Rechenaufgaben führen zur nächsten Station.
+- **Rechenstaffel:** Teams lösen nacheinander Teilaufgaben.
+- **Multiplikations-Memory:** Aufgabe und Ergebnis mit Malkreuz.
+
+## Differenzierung
+- **Hilfen:** Malkreuz-Vorlage, kariertes Heft, Einmaleins-Tafel; zuerst einstellige Multiplikatoren.
+- **Fördern:** Erst Aufgaben mit zweistelligem Multiplikator ohne Übertrag, dann mit Übertrag.
+- **Fordern:** Dreistellige Multiplikatoren, Aufgaben mit Nullen, Rechenvorteile (25 · 4 · 8), Sachaufgaben mit mehreren Schritten.
+- **Achtung:** Einmaleins sichern, sonst scheitern Kinder am Verfahren statt am Verständnis.
 
 ## Wortschatz
 - Teilprodukt: Ergebnis mit einer einzelnen Ziffer
 - versetzt: eine Stelle nach links verschoben notiert
 - Produkt: Ergebnis der Multiplikation
+- Teilprodukt: Ergebnis einer Teilmultiplikation
+- versetzt: Eine Stelle nach links verschoben
+- Faktor: Zahl, die multipliziert wird
+- Malkreuz: Schema zur Zerlegung bei der Multiplikation
 
 ## Bücher und Medien
 - KIRA: „Schriftliche Multiplikation“

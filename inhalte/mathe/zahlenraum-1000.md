@@ -22,6 +22,18 @@ Kinder lernen Nachbarhunderter und Nachbarzehner zu bestimmen, Zahlen am Strahl 
 
 > Die Null ist ein Platzhalter: In 305 gibt es keine Zehner – trotzdem muss die Stelle besetzt werden.
 
+### Erweiterung des Stellenwertsystems
+Der Hunderter ist die neue Bündelungseinheit: 10 Zehner = 1 Hunderter. Kinder erkennen, dass das System sich **wiederholt**: Aus Einern werden Zehner, aus Zehnern Hunderter, aus Hundertern Tausender. Diese Einsicht ist wichtiger als jedes einzelne Zahlbild.
+
+### Stellenwerttafel und Platzhalter-Null
+In der **Stellenwerttafel** (H | Z | E) steht jede Ziffer auf ihrem Platz. Die **Null** ist der Platzhalter für „keine Zehner“ oder „keine Einer“: 305 hat 3 H, 0 Z, 5 E. Typischer Fehler: 305 wird als „dreihundertfünf“ gesprochen, aber „3005“ geschrieben (Zahlwort wird 1 zu 1 hingeschrieben).
+
+### Zahlbeziehungen
+Zahlen werden verglichen, geordnet, nachbarn gebildet und auf Hunderter gerundet. **Nachbarhunderter** und **Nachbarzehner** unterstützen Schätzen und Überschlagen. Wichtig: Strukturen wie „Die Hunderterzahl 400 liegt zwischen 300 und 500“ übertragen das Wissen aus dem Hunderterraum.
+
+### Zahlenstrahl als zentrales Bild
+Der Zahlenstrahl bis 1000 wird mit Unterteilungen (Hunderter, Fünfziger, Zehner) gelesen und beschriftet. Zahlen können geschätzt eingeordnet werden („Wo ungefähr liegt 640?“). Das stärkt das Zahlverständnis.
+
 ## Typische Fehler
 - Null als Platzhalter wird weggelassen (35 statt 305).
 - Zahlwörter wie „dreihundertfünf“ werden als 3005 notiert.
@@ -53,12 +65,36 @@ Steht eine **0** in der Zahl, ist an dieser Stelle nichts. Bei **305** gibt es k
 - **Tausend sammeln:** Die Klasse sammelt 1000 Dinge (Kronkorken, Büroklammern) und bündelt sie in Zehnerbecher und Hunderterkisten.
 - **Schätzglas:** Wöchentlich schätzen, wie viele Bohnen im Glas sind, dann bündelnd zählen.
 - **Zahlenstrahl im Flur:** Ein 10 m langer Strahl, jeder Meter ein Hunderter.
+- **Tausender-Buch:** Ein Buch mit 1000 Punkten – zehn Seiten zu je 100. Wie lange würde es dauern, alle zu zählen?
+- **Hunderter-Hüpfen:** Auf dem Schulhof einen Zahlenstrahl in Hunderter- und Zehnerschritten abschreiten.
+- **Zahlenrätsel für den Nachbarn:** „Ich liege zwischen 400 und 500, meine Einer sind 4 und meine Zehner 7.“
+- **Stellenwertkarten legen:** Mit großen Karten (100, 10, 1) Zahlen legen und „zusammenschieben“.
+- **Zahlen im Alltag:** Entfernungen, Seitenzahlen, Gewichte, Eintrittspreise bis 1000 sammeln.
+- **Schätzen und Zählen:** Mit Erbsen, Büroklammern oder Perlen Mengen von 100 und 1000 erfahrbar machen.
+- **Zahlenzauberer-Tricks:** „Denk dir eine dreistellige Zahl …“ – Zahlen verwandeln.
+
+## Spiele und Methoden
+- **Zahlenjagd:** Zahlenkarten im Raum verstecken, Aufgaben wie „Finde die Zahl 758“.
+- **Wer ist näher dran?** Eine Zielzahl, Schätzwerte der Kinder, wer liegt am nächsten.
+- **Kartenspiel „Größte Zahl“:** Aus drei Ziffernkarten die größte oder kleinste Zahl legen.
+- **Stellenwert-Bingo:** „Eine Zahl mit 4 Hundertern und 0 Zehnern“.
+- **Zahlenfangen am Zahlenstrahl:** Ein Kind ist „Zahl“, die anderen raten durch Ja/Nein-Fragen.
+
+## Differenzierung
+- **Hilfen:** Dienes-Material, Stellenwerttafel, Zahlenstrahl mit Zehnerstrichen; zuerst Zahlen ohne Null, dann mit Null.
+- **Fördern:** Zahlen am Material legen, schreiben, sprechen; Zahlbilder und Zahlwort immer zusammen üben.
+- **Fordern:** Zahlen mit Bedingungen, Rundungsregeln, Zahlen über 1000 entdecken, Zahlenfolgen mit Mustern.
+- **Beobachten:** Die Platzhalter-Null und Zahlen wie 700, 070 prüfen, ob Kinder den Stellenwert verstanden haben.
 
 ## Wortschatz
 - Hunderter: Bündel aus 10 Zehnern
 - Tausender: Bündel aus 10 Hundertern
 - Nachbarhunderter: die Hunderterzahlen davor und danach
 - Platzhalter-Null: zeigt, dass eine Stelle leer ist
+- dreistellig: Zahl mit Hundertern, Zehnern, Einern
+- Stellenwerttafel: Tabelle für H, Z, E
+- Nachbarhunderter: Hunderter vor und nach einer Zahl
+- runden: Auf einen Stellenwert annähern
 
 ## Bücher und Medien
 - PIKAS: „Zahlvorstellungen im Tausenderraum“

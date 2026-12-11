@@ -18,6 +18,18 @@ Ein Quadernetz besteht aus 3 Paaren gleicher Rechtecke.
 
 > Fünf Quadrate in einer Reihe oder ein 2×2-Block (4 Quadrate im Quadrat) können nie Teil eines Würfelnetzes sein.
 
+### Von der Fläche zum Körper
+Ein **Netz** ist die auseinandergeklappte Oberfläche eines Körpers. Faltet man es richtig, entsteht der Körper. Netze verbinden **Fläche und Raum**: Kinder erkennen, dass ein Körper aus Flächen besteht und wie sie zusammenhängen.
+
+### Würfelnetze
+Es gibt genau **11 verschiedene Würfelnetze** (aus 6 Quadraten). Nicht jede Anordnung funktioniert: Vier Quadrate in einer Reihe plus je eines oben und unten ist ein Netz; vier Quadrate in einer 2×2-Anordnung nicht. Beim Prüfen hilft die Frage: Welche Flächen liegen **gegenüber**?
+
+### Quader und andere Körper
+Quadernetze haben Rechtecke in drei Paaren. Weitere Netze: Pyramide, Prisma, Zylinder (Rechteck und zwei Kreise). Kinder können Netze **ausprobieren**, **vorhersagen** und **begründen**.
+
+### Netze in der Praxis
+Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufschneidet, sieht, wie ein Netz entsteht. Das ist ein praxisnaher Anlass zum Experimentieren.
+
 ## Typische Fehler
 - Netze mit 4 Quadraten im Block werden für Würfelnetze gehalten.
 - Gegenüberliegende Flächen werden falsch bestimmt.
@@ -46,11 +58,36 @@ Es gibt **11** verschiedene Würfelnetze. Findest du sie alle?
 - **Netz-Werkstatt:** Polydron- oder Klickquadrate zusammenstecken und falten.
 - **Verpackungen aufschneiden** und Netze vergleichen.
 - **Galerie der 11:** Klasse sammelt alle Netze auf einem Plakat.
+- **Netz-Werkstatt:** Würfelnetze ausschneiden, falten, prüfen, welche Formen funktionieren.
+- **Verpackungen aufschneiden:** Schachteln zerlegen und Netze vergleichen.
+- **Galerie der 11:** Alle Würfelnetze sammeln und an die Wand hängen.
+- **Netze entwerfen:** Eigene Körper (Haus, Zelt) mit Netzen konstruieren.
+- **Geschenkschachteln bauen:** Aus Karton Verpackungen entwerfen und gestalten.
+- **Netz-Detektive:** Fehlerhafte Netze erkennen und korrigieren.
+- **Würfel bemalen:** Punkte wie auf einem Spielwürfel auf das Netz zeichnen und prüfen (Summe gegenüber 7).
+- **Kalender-Würfel:** Ein Netz mit Zahlen gestalten.
+
+## Spiele und Methoden
+- **Netz oder nicht?** Karten mit Netzen vorlegen, Kinder entscheiden und begründen.
+- **Würfelnetz-Wettlauf:** Wer findet zuerst ein neues Netz?
+- **Netz-Memory:** Körper und passendes Netz.
+- **Wo liegt die rote Fläche?** Im Netz ist eine Fläche markiert; welche liegt gegenüber?
+- **Würfelfalten im Kopf:** Netze im Kopf falten und Antworten abgeben.
+
+## Differenzierung
+- **Hilfen:** Netze zum Ausschneiden und Falten, Klebelaschen markiert, Schritt-für-Schritt-Anleitungen.
+- **Fördern:** Erst bekannte Netze falten, dann Netze erkennen.
+- **Fordern:** Netze vorhersagen, Würfelnetze ordnen, Quadernetze mit Maßen konstruieren, Oberflächeninhalt berechnen.
+- **Hinweis:** Vorstellungskraft wächst durch Probieren; Fehlversuche gehören dazu.
 
 ## Wortschatz
 - Netz: aufgeklappter Körper
 - gegenüberliegend: Flächen, die sich nicht berühren
 - falten: entlang einer Linie knicken
+- Netz: Aufgeklappte Oberfläche eines Körpers
+- gegenüberliegend: Flächen, die sich nicht berühren
+- falten: Papier an Kanten knicken
+- Klebelasche: Streifen zum Zusammenkleben
 
 ## Bücher und Medien
 - PIKAS: „Würfelnetze“

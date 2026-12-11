@@ -18,6 +18,18 @@ Fortgeschrittene Aufgaben werden **ohne Material** gelöst: „Wie viele Würfel
 
 > Baupläne immer von oben lesen – die Zahl im Feld sagt, wie hoch der Turm an dieser Stelle ist.
 
+### Räumliche Vorstellung trainieren
+Würfelgebäude bestehen aus gleich großen Würfeln. Kinder lernen, sie aus **verschiedenen Ansichten** (Draufsicht, Vorderansicht, Seitenansicht) zu beschreiben und zu **bauen** – eine wichtige Übung für räumliches Denken.
+
+### Baupläne
+Ein **Bauplan** zeigt die Draufsicht mit **Zahlen** für die Höhe der Türme. Wer einen Bauplan lesen kann, kann das Gebäude nachbauen. Umgekehrt zeichnen Kinder Baupläne zu eigenen Gebäuden.
+
+### Ansichten und Kopfgeometrie
+Aus Ansichten ein Gebäude **vorstellen** und **im Kopf** drehen ist anspruchsvoll. Hilfreich ist das **schrittweise Abbauen** der Hilfen: Zuerst bauen und anschauen, dann mit Skizze, dann im Kopf.
+
+### Mehrere Lösungen
+Zu einer Ansicht passen oft **verschiedene** Gebäude. Das führt zur Frage: Wie viele Würfel braucht man mindestens, wie viele höchstens? So üben Kinder systematisches Denken und Begründen.
+
 ## Typische Fehler
 - Versteckte Würfel werden nicht mitgezählt.
 - Vorder- und Seitenansicht werden verwechselt.
@@ -44,11 +56,36 @@ Ein **Bauplan** zeigt das Gebäude **von oben**. Die Zahl im Kästchen sagt dir,
 - **Baumeister-Diktat:** Ein Kind beschreibt, das andere baut.
 - **Soma-Würfel** zusammensetzen.
 - **Ansichten-Memory:** Gebäudefoto und passende Ansicht finden.
+- **Baumeister-Diktat:** Ein Kind beschreibt sein Gebäude, das andere baut nach.
+- **Soma-Würfel:** Sieben Teile zu einem Würfel zusammenbauen.
+- **Ansichten-Memory:** Gebäude und passende Ansichten zuordnen.
+- **Baupläne zeichnen:** Kinder zeichnen Baupläne und tauschen.
+- **Mindestens – höchstens:** Zu einer Ansicht kleinstes und größtes Gebäude bauen.
+- **Fotografieren:** Gebäude von vorn, rechts, oben fotografieren und zuordnen.
+- **Bauen mit Zahlenplan:** Vorgegebene Zahlenpläne umsetzen.
+- **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen.
+
+## Spiele und Methoden
+- **Blindbauen:** Ein Kind baut hinter einem Sichtschutz, das andere beschreibt.
+- **Würfelgebäude-Quartett:** Karten mit Ansichten.
+- **Wo steht der Betrachter?** Ansicht zuordnen.
+- **Gebäude-Rätsel:** „Mein Gebäude hat 6 Würfel und sieht von oben aus wie ein L.“
+- **Zugbauer:** Aus Würfeln einen Plan legen, der Partner baut nach.
+
+## Differenzierung
+- **Hilfen:** Echtes Material zum Bauen, Pläne mit Farben, Bauanleitungen in Schritten.
+- **Fördern:** Gebäude mit wenigen Würfeln und nur zwei Etagen; erst Draufsicht, später weitere Ansichten.
+- **Fordern:** Gebäude mit vielen Würfeln, drei Ansichten, nur Teilinformationen, Würfelanzahl berechnen.
+- **Hinweis:** Räumliches Denken trainiert man durch **Bauen, Betrachten, Skizzieren**; nicht nur Zeichnen.
 
 ## Wortschatz
 - Bauplan: Draufsicht mit Zahlen für die Höhe
 - Ansicht: wie etwas von einer Seite aussieht
 - Draufsicht: Blick von oben
+- Bauplan: Plan mit Zahlen für die Höhe der Türme
+- Draufsicht: Ansicht von oben
+- Vorderansicht: Ansicht von vorn
+- Seitenansicht: Ansicht von der Seite
 
 ## Bücher und Medien
 - PIKAS: „Würfelgebäude und Baupläne“

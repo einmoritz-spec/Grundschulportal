@@ -24,6 +24,25 @@ Halbschriftlich rechnen heißt: Man rechnet im Kopf, notiert aber **Zwischenerge
 
 > Gute Rechner wählen den Weg passend zur Aufgabe. 999 + 457 rechnet man mit Hilfsaufgabe, nicht stellenweise.
 
+### Was bedeutet halbschriftlich?
+Beim halbschriftlichen Rechnen werden **Zwischenschritte notiert**, die man im Kopf nicht sicher behalten könnte. Es steht zwischen Kopfrechnen und schriftlichen Normalverfahren. Ziel: Kinder rechnen **verstehend** und flexibel, bevor sie Normalverfahren nutzen.
+
+### Strategien bei Plus und Minus
+- **Stellenwerte getrennt:** 346 + 128 = 300 + 100, 40 + 20, 6 + 8 = 474
+- **Schrittweise:** 346 + 100 = 446, + 20 = 466, + 8 = 474
+- **Hilfsaufgabe:** 346 + 128 = 346 + 130 − 2
+- **Ergänzen:** 502 − 487: 487 + 3 = 490, + 10 = 500, + 2 = 502 → 15
+
+### Strategien bei Mal und Geteilt
+- **Zerlegen:** 7 · 24 = 7 · 20 + 7 · 4
+- **Verdoppeln und Halbieren:** 25 · 18 = 50 · 9
+- **Vom Einfacheren ableiten:** 9 · 23 = 10 · 23 − 23
+- **Teilen in Schritten:** 156 : 6 = (120 : 6) + (36 : 6)
+- Das **Malkreuz** unterstützt die Zerlegung bei Multiplikationen.
+
+### Warum nicht gleich schriftlich?
+Halbschriftliches Rechnen schult **Zahlverständnis** und **Stellenwertdenken**. Kinder, die Zahlen nur als Ziffernfolgen sehen, machen später bei schriftlichen Verfahren mehr Fehler. Außerdem kann man viele Aufgaben schneller und sicherer im Kopf mit Zwischenschritten lösen.
+
 ## Typische Fehler
 - Beim Zerlegen der Multiplikation wird ein Teilprodukt vergessen (7 · 46 = 280 + 6).
 - Bei Hilfsaufgaben wird in die falsche Richtung korrigiert.
@@ -53,11 +72,35 @@ Schreib dir die Zwischenergebnisse auf – dann verlierst du nichts!
 - **Rechenkonferenz:** Kinder lösen eine Aufgabe, vergleichen Wege in Kleingruppen und stellen den „geschicktesten“ vor.
 - **Aufgaben sortieren:** Kartenstapel nach bevorzugter Strategie ordnen und begründen.
 - **Zahlenzauber:** Mit Hilfsaufgaben überraschend schnell rechnen (99 + 99 + 99).
+- **Rechenwege-Plakate:** Zu einer Aufgabe verschiedene Wege an die Wand schreiben, Kinder kommentieren.
+- **Die schnellste Idee:** Welcher Weg braucht die wenigsten Schritte?
+- **Rechenweg-Kärtchen:** Kärtchen mit Teilschritten in die richtige Reihenfolge bringen.
+- **Gute Aufgaben:** Aufgabenpäckchen mit Mustern (27 · 4, 27 · 40, 27 · 400).
+- **Strategie-Wegweiser:** Plakat mit Strategien und Symbolen („Zerlegen“, „Hilfsaufgabe“, „Verdoppeln“).
+- **Rechenwege vorrechnen:** Ein Kind spielt Lehrer und erklärt seinen Weg.
+- **Rechenweg-Rallye:** Stationen mit verschiedenen Aufgabentypen.
+
+## Spiele und Methoden
+- **Rechenwege raten:** Ein Kind rechnet, die anderen raten, welche Strategie benutzt wurde.
+- **Aufgaben sortieren:** Kärtchen nach geschickter Strategie sortieren (Hilfsaufgabe, Zerlegen …).
+- **Fehlerjäger:** Rechenwege mit Fehlern finden und korrigieren.
+- **Würfelaufgaben:** Würfel bilden Zahlen, die in einer Aufgabe halbschriftlich gelöst werden.
+- **Zahlenzauber:** Verwandlungen („Aus 9 · 12 wird 10 · 12 − 12“).
+
+## Differenzierung
+- **Hilfen:** Rechenstrich, Stellenwerttafel, Malkreuz als Vorlage; vorgegebene Wege zum Nachverfolgen.
+- **Fördern:** Erst Stellenwerte getrennt, dann schrittweise; nur eine Strategie pro Woche.
+- **Fordern:** Mehrere Wege vergleichen, Aufgaben schwerer wählen (Zahlen über 1000), eigene Aufgaben mit „Rechenvorteil“ erfinden.
+- **Hinweis:** Nicht alle Kinder müssen alle Strategien nutzen – wichtig ist, dass sie **einen sicheren Weg** haben und andere verstehen.
 
 ## Wortschatz
 - halbschriftlich: mit notierten Zwischenschritten rechnen
 - Malkreuz: Tabelle zum Zerlegen von Malaufgaben
 - Zwischenergebnis: Ergebnis eines Teilschritts
+- Rechenweg: Zwischenschritte beim Rechnen
+- Malkreuz: Schema zum Zerlegen bei der Multiplikation
+- Zerlegen: Eine Zahl in leichter zu rechnende Teile zerlegen
+- Hilfsaufgabe: Einfache Aufgabe, die beim Lösen hilft
 
 ## Bücher und Medien
 - KIRA: „Halbschriftliches Multiplizieren“

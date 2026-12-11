@@ -22,6 +22,18 @@ Der Würfel ist ein **besonderer Quader**. Mit Kanten- und Flächenmodellen (Kne
 
 > Merkhilfe: Eine Kante entsteht, wo zwei Flächen zusammenstoßen; eine Ecke, wo mehrere Kanten zusammentreffen.
 
+### Körper und Flächen
+Körper sind dreidimensional (Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide, Prisma). Sie unterscheiden sich in **Flächen, Kanten und Ecken**: Würfel und Quader haben 6 Flächen, 12 Kanten, 8 Ecken. Kugel, Zylinder und Kegel haben **gekrümmte** Flächen und rollen.
+
+### Merkmale beschreiben
+Kinder lernen, Körper nach Eigenschaften zu ordnen: Rollt er? Kann man ihn stapeln? Hat er Spitzen? Welche Flächen hat er? So entstehen **Begriffe** und Beschreibungsfähigkeit.
+
+### Körper im Alltag
+Verpackungen (Quader, Zylinder), Bälle (Kugel), Dächer (Prisma), Eistüten (Kegel). Das Suchen im Alltag macht Geometrie sichtbar und stärkt das Raumverständnis.
+
+### Wege zum Körperverständnis
+Bauen, abtasten, mit Knete und Stäbchen Kantenmodelle erstellen, Abdrücke von Flächen machen, Netze aufschneiden. Erst Handlung, dann Beschreibung, dann Begriff.
+
 ## Typische Fehler
 - Würfel wird „Quadrat“ genannt.
 - Beim Zählen der Kanten werden welche doppelt gezählt.
@@ -51,12 +63,37 @@ Die **Kugel** rollt in alle Richtungen. Der **Zylinder** rollt nur geradeaus –
 - **Körperausstellung:** Verpackungen aus dem Alltag sammeln und sortieren.
 - **Kantenmodelle bauen** mit Knete und Zahnstochern oder Strohhalmen.
 - **Körper-Detektiv:** Ein Körper im Fühlsack, Kinder raten nach Fragen („Hat er Ecken?“).
+- **Körper-Ausstellung:** Verpackungen sammeln, sortieren und beschriften.
+- **Kantenmodelle bauen:** Mit Zahnstochern und Knete oder Strohhalmen Würfel und Pyramiden bauen.
+- **Körper-Detektiv:** Gegenstände im Haus als Körper bestimmen.
+- **Fühlen und Beschreiben:** Körper im Fühlsack ertasten, beschreiben und raten.
+- **Bauen mit Körpern:** Türme und Städte bauen, dabei Stabilität und Standfestigkeit erleben.
+- **Abdrücke:** Mit Farbe oder Knete Flächen von Körpern abdrucken und zuordnen.
+- **Körper-Plakate:** Merkmale mit Skizzen festhalten.
+- **Eigene Verpackung entwerfen:** Aus Karton eine Verpackung für ein Geschenk bauen.
+
+## Spiele und Methoden
+- **Rollt oder rutscht?** Körper auf einer schiefen Ebene prüfen.
+- **Körper-Rätsel:** „Ich habe 6 Flächen, die alle Quadrate sind.“
+- **Körper-Memory:** Körper und Name oder Abdruck.
+- **Bauen nach Anweisung:** Ein Kind baut ein Bauwerk, das andere beschreibt es.
+- **Sortierspiel:** Körper nach Eigenschaften (rollt, hat Ecken) in Gruppen legen.
+
+## Differenzierung
+- **Hilfen:** Echte Körper zum Anfassen, Karten mit Bildern und Namen, Zählen von Flächen am Modell.
+- **Fördern:** Erst Würfel, Quader, Kugel, Zylinder; dann Pyramide, Kegel, Prisma.
+- **Fordern:** Zahl der Flächen, Kanten und Ecken systematisch vergleichen, Beziehungen entdecken (Eulerscher Polyedersatz als Ausblick), Körper aus Netzen bauen.
+- **Hinweis:** Verwechslung von Körper und Fläche (Quadrat – Würfel) bewusst ansprechen.
 
 ## Wortschatz
 - Körper: dreidimensionale Form
 - Kante: Linie, an der zwei Flächen zusammenstoßen
 - Ecke: Punkt, an dem Kanten zusammentreffen
 - Fläche: Seite eines Körpers
+- Kugel, Zylinder, Kegel: Körper mit gekrümmten Flächen
+- Pyramide: Körper mit Spitze und Grundfläche
+- Prisma: Körper mit zwei parallelen gleichen Flächen
+- Quader: Körper aus sechs Rechtecken
 
 ## Bücher und Medien
 - *Das Zahlenbuch 2* (Klett) – Körper bauen

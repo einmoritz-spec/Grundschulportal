@@ -19,6 +19,18 @@ Wichtig ist, Figuren auch in **ungewohnter Lage** zu erkennen: Ein auf der Spitz
 
 > Figuren und Körper auseinanderhalten: Der Würfel ist ein Körper, seine Seitenflächen sind Quadrate.
 
+### Eigenschaften statt Namen
+Kinder lernen ebene Figuren über **Eigenschaften** kennen: Zahl der Ecken und Seiten, gerade oder krumme Linien, gleiche Seitenlängen, rechte Winkel, parallele Seiten. Wer nur Namen lernt, erkennt Figuren in ungewohnter Lage (gedrehtes Quadrat, schiefes Dreieck) oft nicht.
+
+### Dreiecke, Vierecke, Kreis
+Dreiecke haben 3 Ecken und 3 Seiten. **Vierecke** haben 4 Ecken: Quadrat, Rechteck, Raute, Parallelogramm, Trapez, Drachen. Das **Quadrat** ist ein Spezialfall des Rechtecks. Der **Kreis** hat keine Ecken und besteht aus Punkten mit gleichem Abstand zum Mittelpunkt.
+
+### Handelnd entdecken
+Figuren legen (Tangram), auf dem **Geobrett** spannen, mit Streichhölzern bauen, falten, ausschneiden und zerlegen. Dabei entdecken Kinder: Zwei Dreiecke ergeben ein Viereck, ein Rechteck lässt sich in zwei Dreiecke zerlegen.
+
+### Erste Begriffe
+Ecke, Seite, Winkel (rechter Winkel), parallel, senkrecht, Umfang, Fläche. Fachbegriffe werden durch **Gebrauch** gelernt, nicht durch Auswendiglernen.
+
 ## Typische Fehler
 - Ein gedrehtes Quadrat wird nicht als Quadrat erkannt.
 - Nur gleichseitige Dreiecke werden als Dreiecke anerkannt.
@@ -49,12 +61,37 @@ Ein **Quadrat** hat 4 gleich lange Seiten – auch wenn es auf der Spitze steht.
 - **Fühlsäckchen:** Formen ertasten und beschreiben.
 - **Tangram** und Legeplättchen: Figuren nach Vorlage legen.
 - **Geobrett:** Mit Gummis Figuren spannen.
+- **Formen-Fotosafari:** Im Schulgelände Formen fotografieren und ordnen.
+- **Tangram-Werkstatt:** Figuren nachlegen und eigene Bilder entwerfen.
+- **Geobrett-Bilder:** Figuren spannen, abzeichnen und beschreiben.
+- **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften.
+- **Formen-Collage:** Bilder (Haus, Stadt, Tier) nur aus Formen kleben.
+- **Falten und Schneiden:** Aus Papier Dreiecke, Rechtecke und Quadrate falten und die Eigenschaften prüfen.
+- **Formen mit dem Körper:** Gruppen bilden mit den Körpern ein Dreieck oder Quadrat.
+- **Formenrätsel:** „Ich habe vier Ecken, alle Seiten gleich lang, aber keine rechten Winkel.“
+
+## Spiele und Methoden
+- **Fühlsack:** Formen aus Holz oder Pappe ertasten und benennen.
+- **Formen-Bingo:** Karten mit Formen, Eigenschaften werden genannt.
+- **Wer bin ich?** Quartettspiel mit Eigenschaften.
+- **Formen-Staffel:** Gruppen holen Formen nach Eigenschaften.
+- **Tangram-Wettbewerb:** Wer legt eine Figur zuerst?
+
+## Differenzierung
+- **Hilfen:** Formenkarten mit Namen, Schablonen zum Nachfahren, Material zum Anfassen.
+- **Fördern:** Zuerst Kreis, Dreieck, Quadrat, Rechteck, dann weitere Vierecke; Eigenschaften in Alltagssprache.
+- **Fordern:** Figuren zerlegen und neu zusammensetzen, Vierecke systematisch ordnen, Eigenschaften begründen („Ist jedes Quadrat ein Rechteck?“).
+- **Hinweis:** Drehung und Lage variieren (Quadrat auf der Ecke), damit die Formen unabhängig von der Position erkannt werden.
 
 ## Wortschatz
 - Ecke: Punkt, an dem zwei Seiten zusammentreffen
 - Seite: gerade Linie zwischen zwei Ecken
 - Quadrat: Viereck mit 4 gleichen Seiten und 4 rechten Winkeln
 - Rechteck: Viereck mit 4 rechten Winkeln
+- Winkel: Ecke, an der zwei Seiten zusammenstoßen
+- rechter Winkel: Winkel wie bei einer Quadratecke
+- parallel: gleiche Richtung, nie treffend
+- Raute: Viereck mit vier gleich langen Seiten
 
 ## Bücher und Medien
 - *Das kleine Blau und das kleine Gelb* (Leo Lionni) – Formen und Farben

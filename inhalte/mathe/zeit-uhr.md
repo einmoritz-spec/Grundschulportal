@@ -24,6 +24,18 @@ Am besten am **Zeitstrahl** in Schritten: von 7:45 Uhr bis 9:10 Uhr → 15 min b
 
 > Achtung: Zeit wird nicht im Zehnersystem gerechnet – 1 h 30 min sind nicht 1,30 h!
 
+### Zeit als Größe
+Zeit ist unsichtbar und schwer greifbar. Kinder unterscheiden **Zeitpunkte** (Uhrzeit, Datum) und **Zeitspannen** (Dauer). Beides wird mit **Uhr und Kalender** erfasst. Erste Zugänge sind Rhythmen: Tagesablauf, Wochentage, Jahreszeiten.
+
+### Die Uhr lesen lernen
+Die Reihenfolge ist wichtig: erst **volle Stunden**, dann **halbe**, dann **Viertelstunden**, dann **Fünf-Minuten-Schritte** und zuletzt **genaue Minuten**. Der kleine Zeiger zeigt die Stunde, der große die Minuten. Typische Fehler: Zeiger verwechselt, bei „Viertel vor / nach“ falsch gezählt, bei **halb drei** wird 2:30 und 3:30 vertauscht (halb drei = eine halbe Stunde vor drei).
+
+### Digital und analog
+**Analoge Uhren** zeigen den Zeitverlauf anschaulich, **digitale Uhren** liefern genaue Zahlen. Kinder sollen beide Zeitangaben kennen, ineinander umrechnen und die **24-Stunden-Angabe** (15:30 Uhr = halb vier nachmittags) verstehen.
+
+### Rechnen mit Zeit
+Zeitspannen werden durch **Ergänzen** berechnet („Von 8:45 bis 10:15 sind es 1 h 30 min“) oder mit dem **Zeitstrahl**. Wichtig: 1 h = 60 min, nicht 100. Im Kalender: 12 Monate, 7 Tage, **Schaltjahr** alle vier Jahre.
+
 ## Typische Fehler
 - „Halb 4“ wird als 4:30 Uhr verstanden.
 - Stunden- und Minutenzeiger werden verwechselt.
@@ -54,12 +66,37 @@ Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten.
 - **Tagesablauf-Zeitstrahl:** Eigenen Tag mit Uhrzeiten darstellen.
 - **Eine Minute schätzen:** Augen zu, aufstehen, wenn man glaubt, eine Minute ist um.
 - **Klassenkalender** mit Geburtstagen.
+- **Lernuhr basteln:** Mit Papptellern, Klammern und Zeigern eine eigene Uhr bauen.
+- **Tagesablauf-Zeitstrahl:** Kinder zeichnen ihren Tag mit Uhrzeiten und Tätigkeiten.
+- **Zeit schätzen:** „Eine Minute“ fühlen, dann mit Stoppuhr prüfen; wie viel schafft man in einer Minute (Hampelmänner, Seilspringen, Wörter schreiben)?
+- **Klassenkalender:** Geburtstage, Feiertage, Ferien; Wochen- und Monatspläne.
+- **Stundenplan-Rechnen:** Wie lange dauert Schule? Wie viele Minuten Pause?
+- **Zeit in der Geschichte:** Sonnenuhr, Sanduhr, Kerzenuhr, Wasseruhr bauen und vergleichen.
+- **Zeitzonen:** Uhrzeiten in anderen Ländern (Telefonat mit einer Partnerklasse).
+- **Fahrplan lesen:** Bus- und Zugfahrpläne, Abfahrt und Ankunft, Wartezeit berechnen.
+
+## Spiele und Methoden
+- **Uhr-Memory:** Analoge und digitale Uhren, Zeitwort und Uhr.
+- **Uhrzeit-Bingo:** „Es ist Viertel nach drei.“
+- **Zeigerstellen mit dem Körper:** Arme als Zeiger – „Zeige 6:15 Uhr“.
+- **Zeitspannen-Duell:** Karten mit Start- und Endzeit, wer die Dauer zuerst nennt, gewinnt.
+- **Zeit-Rallye:** Stationen mit Uhrenaufgaben (Zeit lesen, Spannen berechnen, Fahrpläne).
+
+## Differenzierung
+- **Hilfen:** Lernuhr mit farbigen Zeigern, Zifferblatt mit Minutenzahlen, Zeitstrahl-Vorlagen.
+- **Fördern:** Volle Stunden und halbe Stunden sichern, bevor Viertelstunden kommen; Uhrzeit täglich im Klassenraum benennen.
+- **Fordern:** 24-Stunden-Zeit, Zeitspannen über Mitternacht, Fahrpläne mit Umstiegen, Geschwindigkeit und Zeit als Ausblick.
+- **Beobachten:** Kinder, die digitale Uhren gewohnt sind, haben mit Zeigern oft Schwierigkeiten – analog üben.
 
 ## Wortschatz
 - Zeitpunkt: Wann passiert etwas?
 - Zeitspanne: Wie lange dauert etwas?
 - Stunde (h), Minute (min), Sekunde (s): Zeiteinheiten
 - Schaltjahr: Jahr mit 366 Tagen
+- Uhrzeit: Zeitpunkt am Tag
+- halb, Viertel: Teile einer Stunde
+- Fahrplan: Tabelle mit Abfahrts- und Ankunftszeiten
+- Mitternacht: 24 Uhr beziehungsweise 0 Uhr
 
 ## Bücher und Medien
 - *Die kleine Raupe Nimmersatt* (Eric Carle) – Wochentage

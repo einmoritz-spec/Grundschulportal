@@ -22,6 +22,18 @@ Ob in eine hohe, schmale Flasche mehr passt als in eine breite Schüssel, lässt
 
 > 1 Liter passt genau in einen Würfel mit 10 cm Kantenlänge.
 
+### Hohlmaße
+Hohlmaße messen **Rauminhalte von Flüssigkeiten und Gefäßen**: Liter (l) und Milliliter (ml). 1 l = 1000 ml. Auch 1 l = 1 dm³ (ein Würfel mit 10 cm Kantenlänge). Das **Umfüllen** macht Vergleiche sichtbar: Zwei Gefäße können verschieden aussehen und gleich viel fassen.
+
+### Erhaltung der Menge
+Kinder müssen verstehen: Beim Umgießen bleibt die Menge **gleich**, auch wenn das Gefäß anders aussieht (hoch und schmal oder niedrig und breit). Das ist ein Kernpunkt des Größenverständnisses (Invarianz).
+
+### Stützpunkte
+1 ml = ein Tropfen (ungefähr 20 Tropfen), 5 ml = Teelöffel, 250 ml = Tasse, 1 l = Milchtüte, 10 l = Eimer. So können Kinder schätzen und messen.
+
+### Messen
+Mit **Messbecher**, Messzylinder und Literflasche. Auf die **Skala** achten: Wie viele Striche entsprechen wie vielen ml? Ablesen auf Augenhöhe.
+
 ## Typische Fehler
 - Höhere Gefäße werden automatisch für größer gehalten.
 - Umrechnungen mit Komma: 1,5 l = 150 ml.
@@ -50,11 +62,36 @@ Ein Trinkpäckchen hat 200 ml. Wie viele Trinkpäckchen braucht man für einen L
 - **Umfüllstation** mit unterschiedlich geformten Gefäßen – erst schätzen, dann prüfen.
 - **Litersammlung:** Verpackungen mit Mengenangaben ordnen.
 - **Wasser sparen:** Verbrauch beim Zähneputzen mit laufendem Wasserhahn messen.
+- **Umfüllstation:** Gefäße unterschiedlicher Form füllen und vergleichen.
+- **Litersammlung:** Alle Gefäße sammeln, die genau 1 Liter fassen.
+- **Wasser sparen:** Wie viele Liter verbraucht man beim Zähneputzen, Duschen, Waschen?
+- **Rezepte:** Kochen mit Messbechern, Flüssigkeiten abmessen.
+- **Wasserstandsbeobachtungen:** Regenmesser bauen und Regenmengen sammeln.
+- **Schwimmen und Sinken:** Wasserverdrängung mit Steinen messen.
+- **Zimmerpflanzen gießen:** Wie viel Wasser braucht eine Pflanze?
+- **Verpackungen sammeln:** Flaschen, Dosen, Tüten mit Füllmenge sortieren.
+
+## Spiele und Methoden
+- **Schätzen und Messen:** Wie viel passt in den Becher? Zuerst schätzen, dann messen.
+- **Zielgießen:** Eine bestimmte Menge einschenken, Abweichung messen.
+- **Gefäße-Memory:** Gefäß und Rauminhalt.
+- **Wasserstaffel:** Mit Löffeln Wasser über eine Strecke transportieren, Mengen vergleichen.
+- **Liter-Rallye:** Aufgaben zu Litermengen an Stationen.
+
+## Differenzierung
+- **Hilfen:** Messbecher mit großer Skala, Umrechnungstabelle, Stützpunkte im Klassenraum.
+- **Fördern:** Erst Vergleichen und Umfüllen, dann Messen mit Zahlen.
+- **Fordern:** Umrechnen, Kommaschreibweise (1,5 l = 1500 ml), Sachaufgaben, Volumen und Rauminhalt (1 l = 1 dm³).
+- **Hinweis:** Umgang mit Wasser gut planen (Handtücher, Wannen, Schürzen).
 
 ## Wortschatz
 - Liter (l), Milliliter (ml): Einheiten für Hohlmaße
 - Messbecher: Gefäß mit Skala
 - umfüllen: Flüssigkeit von einem Gefäß ins andere gießen
+- Liter, Milliliter: Einheiten für Flüssigkeiten
+- Messbecher: Gefäß mit Skala
+- umfüllen: Flüssigkeit in anderes Gefäß gießen
+- Fassungsvermögen: Wie viel in ein Gefäß passt
 
 ## Bücher und Medien
 - Planet Schule: Experimente mit Wasser

@@ -22,6 +22,22 @@ Was ist am häufigsten? Wie viele mehr? Ab Klasse 4 auch: Ist die Darstellung fa
 
 > Gute Diagramme haben eine Überschrift, beschriftete Achsen und gleich breite Säulen.
 
+### Daten erheben und darstellen
+Der Weg: **Fragestellung** → **Daten sammeln** (Umfrage, Messung, Zählung) → **ordnen** (Strichliste, Tabelle) → **darstellen** (Säulendiagramm, Piktogramm, Liniendiagramm) → **auswerten** („Was fällt auf?“). Kinder erleben den ganzen Prozess an eigenen Daten.
+
+### Diagrammarten
+- **Strichliste/Tabelle:** Urliste ordnen.
+- **Piktogramm:** Symbole stehen für Mengen.
+- **Säulen-/Balkendiagramm:** Häufigkeiten vergleichen.
+- **Liniendiagramm:** Verlauf über Zeit (Temperatur, Wachstum).
+- **Kreisdiagramm:** Anteile – meist erst in der Sekundarstufe.
+
+### Auswerten und kritisch lesen
+Fragen: Was ist am häufigsten? Wie viele insgesamt? Wie groß ist der Unterschied? Sind die Achsen vollständig? Diagramme können **täuschen** (abgeschnittene Achsen, ungleiche Skalen). Kritisches Lesen gehört zur Medienbildung.
+
+### Kenngrößen
+Als Ausblick: **Häufigster Wert (Modus)**, **Größter/kleinster Wert**, **Spannweite**, **Mittelwert**. Der Mittelwert wird in Klasse 4 erarbeitet („Alle sollen gleich viele haben“).
+
 ## Typische Fehler
 - Strichlisten ohne Fünferbündel sind schwer zu zählen.
 - Achsen sind ungleichmäßig eingeteilt.
@@ -50,12 +66,37 @@ Im **Säulendiagramm** zeigt die höchste Säule, was am häufigsten vorkommt.
 - **Klassenstatistik:** Geburtsmonate, Haustiere, Schuhgrößen.
 - **Wetterbeobachtung** über einen Monat mit Diagramm.
 - **Diagramme aus Zeitungen** kritisch betrachten.
+- **Klassenstatistik:** Haustiere, Lieblingsessen, Verkehrsmittel zur Schule.
+- **Wetterbeobachtung:** Einen Monat Temperatur messen und als Liniendiagramm zeichnen.
+- **Diagramme aus Zeitungen:** Kritisch betrachten, Aussagen prüfen.
+- **Würfelexperimente:** Häufigkeiten notieren und darstellen.
+- **Eigene Umfragen:** Fragebogen entwerfen, Mitschüler befragen, auswerten.
+- **Schulweg-Verkehrszählung:** Autos, Fahrräder, Fußgänger zählen (mit Sicherheit).
+- **Körpergrößen messen:** Ordnen, Mittelwert, Spannweite.
+- **Daten im Schulgarten:** Pflanzenhöhen, Ernteerträge.
+
+## Spiele und Methoden
+- **Raten mit Daten:** „Welches Diagramm gehört zu dieser Umfrage?“
+- **Diagramm-Memory:** Daten, Tabelle und Diagramm.
+- **Fehler im Diagramm:** Fehler finden (fehlende Beschriftung, falsche Skala).
+- **Schätzspiel:** Wie viele Kinder mögen Pizza? Schätzen, dann umfragen.
+- **Daten-Bingo:** Fragen zur Klassenumfrage.
+
+## Differenzierung
+- **Hilfen:** Vorgedruckte Diagramme, Tabellen mit Beschriftung, Raster.
+- **Fördern:** Erst Strichliste und Piktogramm, später Säulendiagramm.
+- **Fordern:** Selbstgewählte Fragestellungen, Mittelwert, Vergleich von Diagrammen, Aufgaben mit Skalen.
+- **Medienkritik:** Manipulierte Diagramme in Werbung und Nachrichten untersuchen.
 
 ## Wortschatz
 - Strichliste: Zählen mit Strichen
 - Säulendiagramm: Darstellung mit senkrechten Säulen
 - Häufigkeit: wie oft etwas vorkommt
 - Umfrage: Befragung vieler Personen
+- Häufigkeit: Wie oft etwas vorkommt
+- Piktogramm: Diagramm mit Symbolen
+- Liniendiagramm: Diagramm mit Linie über die Zeit
+- Mittelwert: Durchschnitt
 
 ## Bücher und Medien
 - PIKAS: „Daten, Häufigkeit und Wahrscheinlichkeit“

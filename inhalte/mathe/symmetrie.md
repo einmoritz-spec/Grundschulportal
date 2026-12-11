@@ -20,6 +20,18 @@ Falten, Klecksbilder, Faltschnitte, Spiegeln mit dem Taschenspiegel, Nachzeichne
 
 > Symmetrie ist überall: Schmetterlinge, Blätter, Gesichter, Verkehrszeichen, Buchstaben (A, H, M, O …).
 
+### Spiegelsymmetrie
+Eine Figur ist **achsensymmetrisch**, wenn man sie so falten kann, dass beide Hälften genau aufeinanderliegen. Die Faltlinie ist die **Symmetrieachse**. Manche Figuren haben mehrere Achsen (Quadrat 4, Kreis unendlich viele), andere keine (Parallelogramm).
+
+### Spiegeln und Ergänzen
+Beim **Spiegeln** entsteht zu jedem Punkt ein Bildpunkt mit gleichem Abstand zur Achse auf der anderen Seite. Das lässt sich mit Spiegel, Faltpapier, Pauspapier und am Gitter üben. Typischer Fehler: Die Figur wird einfach **verschoben** statt gespiegelt.
+
+### Weitere Symmetrien
+**Drehsymmetrie** (Figur passt nach einer Drehung auf sich selbst, z. B. Windrad), **Punktsymmetrie** und **Verschiebung** (Muster) sind Ausblicke für Klasse 4.
+
+### Symmetrie im Alltag
+Schmetterlinge, Blätter, Gebäude, Logos, Buchstaben (A, H, M, O) – Symmetrie ist überall. Sie verbindet Mathematik mit Kunst, Natur und Technik.
+
 ## Typische Fehler
 - Beim Spiegeln wird verschoben statt gespiegelt.
 - Abstände zur Achse werden nicht eingehalten.
@@ -48,12 +60,37 @@ Die Faltlinie heißt **Spiegelachse**. Halte einen Spiegel daran – du siehst w
 - **Klecksbilder** mit Wasserfarben.
 - **Spiegelbuch:** Zwei Spiegel im Winkel, ein Muster darunter – wie viele Bilder siehst du?
 - **Symmetrie-Fotojagd** im Schulgelände.
+- **Klecksbilder:** Farbe auf Papier, falten, öffnen – symmetrische Bilder.
+- **Spiegelbuch:** Mit dem Spiegel Figuren ergänzen und Achsen finden.
+- **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren.
+- **Faltschnitte:** Aus gefaltetem Papier Sterne, Herzen oder Girlanden schneiden.
+- **Buchstaben-Forschung:** Welche Buchstaben sind symmetrisch (waagerecht, senkrecht)?
+- **Gesichter spiegeln:** Fotos in der Mitte teilen, Hälften spiegeln.
+- **Mandalas:** Muster mit Dreh- und Spiegelsymmetrie zeichnen.
+- **Wörter spiegeln:** Mit dem Spiegel „MAMA“, „OTTO“, „ANNA“ untersuchen.
+
+## Spiele und Methoden
+- **Spiegelbild-Tanz:** Ein Kind bewegt sich, das andere spiegelt.
+- **Spiegelbilder legen:** Mit Plättchen oder Pattern Blocks symmetrische Muster legen.
+- **Wo ist die Achse?** Bilder zeigen, Achsen einzeichnen.
+- **Symmetrie-Memory:** Figur und passende Spiegelfigur.
+- **Gitterbilder spiegeln:** Partner ergänzt die Hälfte.
+
+## Differenzierung
+- **Hilfen:** Taschenspiegel, Faltpapier, vorgedruckte Gitter mit Achse.
+- **Fördern:** Erst Figuren falten, dann Achsen einzeichnen; einfache Muster am Gitter spiegeln.
+- **Fordern:** Mehrere Achsen finden, Figuren mit Drehsymmetrie, eigene Symmetriemuster, Achsen schräg.
+- **Hinweis:** Unsymmetrische Beispiele (Parallelogramm) bewusst zeigen, um Fehlvorstellungen zu klären.
 
 ## Wortschatz
 - symmetrisch: beide Hälften sind gleich
 - Spiegelachse: Linie, an der gespiegelt wird
 - spiegeln: eine Figur genau gegenüber abbilden
 - deckungsgleich: passt genau aufeinander
+- Symmetrieachse: Linie, an der man falten kann
+- spiegeln: Figur auf die andere Seite der Achse abbilden
+- Spiegelbild: Bild, das durch Spiegeln entsteht
+- Drehsymmetrie: Figur passt nach Drehung auf sich selbst
 
 ## Bücher und Medien
 - *Spiegelbilder*-Werkstätten, Mira-Spiegel
